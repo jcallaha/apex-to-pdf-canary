@@ -1,0 +1,272 @@
+# CSS generic and system keywords
+serif
+sans-serif
+monospace
+cursive
+fantasy
+system-ui
+ui-serif
+ui-sans-serif
+ui-monospace
+ui-rounded
+emoji
+math
+fangsong
+# Java logical names and JDK-bundled families
+Dialog
+DialogInput
+Serif
+SansSerif
+Monospaced
+Lucida Sans
+Lucida Bright
+Lucida Sans Typewriter
+Lucida Sans Unicode
+Lucida Console
+# PDF base-14 / PostScript names
+Times-Roman
+Times-Bold
+Times-Italic
+Times
+Helvetica
+Helvetica-Bold
+Helvetica-Oblique
+Courier
+Courier-Bold
+Symbol
+ZapfDingbats
+Zapf Dingbats
+TimesNewRomanPSMT
+TimesNewRoman
+Times New Roman
+CourierStd
+Courier Std
+ArialUnicodeMS
+Arial Unicode MS
+ArialMT
+Arial
+Arial Bold
+Arial Narrow
+Arial Black
+Courier New
+CourierNewPSMT
+# Adobe-shipped
+Minion Pro
+Myriad Pro
+Adobe Garamond Pro
+Kozuka Gothic Pro
+Kozuka Mincho Pro
+Adobe Song Std
+Adobe Ming Std
+Adobe Myungjo Std
+Adobe Heiti Std
+Adobe Fangsong Std
+Adobe Kaiti Std
+Adobe Gothic Std
+Source Sans Pro
+Source Sans 3
+Source Serif Pro
+Source Serif 4
+Source Code Pro
+Source Han Sans
+Source Han Serif
+# Linux
+DejaVu Sans
+DejaVu Serif
+DejaVu Sans Mono
+Liberation Sans
+Liberation Serif
+Liberation Mono
+Liberation Sans Narrow
+FreeSans
+FreeSerif
+FreeMono
+Nimbus Sans
+Nimbus Roman
+Nimbus Mono PS
+Nimbus Sans L
+URW Gothic
+Bitstream Vera Sans
+Bitstream Charter
+Cantarell
+Ubuntu
+Ubuntu Mono
+Droid Sans
+Droid Serif
+Droid Sans Mono
+Droid Sans Fallback
+WenQuanYi Zen Hei
+WenQuanYi Micro Hei
+AR PL UMing
+AR PL UKai
+IPAGothic
+IPAMincho
+IPAexGothic
+Takao Gothic
+UnDotum
+Baekmuk Gulim
+Lohit Devanagari
+Lohit Tamil
+Lohit Bengali
+Gargi
+Waree
+Loma
+Garuda
+Norasi
+Kinnari
+Khmer OS
+# Google / Noto
+Noto Sans
+Noto Serif
+Noto Sans Mono
+Noto Sans CJK SC
+Noto Sans CJK TC
+Noto Sans CJK JP
+Noto Sans CJK KR
+Noto Serif CJK SC
+Noto Sans SC
+Noto Sans JP
+Noto Sans KR
+Noto Sans Arabic
+Noto Naskh Arabic
+Noto Sans Hebrew
+Noto Sans Devanagari
+Noto Sans Thai
+Noto Sans Armenian
+Noto Sans Georgian
+Noto Sans Symbols
+Noto Sans Symbols 2
+Noto Sans Math
+Noto Color Emoji
+Noto Emoji
+Roboto
+Roboto Mono
+Roboto Slab
+Roboto Condensed
+Open Sans
+Lato
+Montserrat
+Poppins
+Inter
+Oswald
+Raleway
+Merriweather
+Playfair Display
+PT Sans
+PT Serif
+Fira Sans
+Fira Mono
+Fira Code
+IBM Plex Sans
+IBM Plex Serif
+IBM Plex Mono
+JetBrains Mono
+Public Sans
+Work Sans
+Nunito
+Crimson Text
+EB Garamond
+Libre Baskerville
+# Salesforce
+Salesforce Sans
+SalesforceSans
+Salesforce Sans Mono
+SF Pro
+ITC Avant Garde
+Avant Garde
+Trailhead
+# Windows
+Calibri
+Cambria
+Cambria Math
+Candara
+Consolas
+Constantia
+Corbel
+Segoe UI
+Segoe UI Symbol
+Segoe UI Emoji
+Segoe Print
+Tahoma
+Verdana
+Georgia
+Trebuchet MS
+Palatino Linotype
+Book Antiqua
+Century Gothic
+Garamond
+Impact
+Comic Sans MS
+Franklin Gothic Medium
+Gill Sans MT
+Lucida Handwriting
+MS Sans Serif
+MS Serif
+Microsoft Sans Serif
+MS Gothic
+MS Mincho
+MS PGothic
+Meiryo
+Yu Gothic
+SimSun
+SimHei
+NSimSun
+Microsoft YaHei
+Microsoft JhengHei
+PMingLiU
+MingLiU
+Batang
+Gulim
+Dotum
+Malgun Gothic
+Mangal
+Nirmala UI
+Leelawadee UI
+Tahoma Bold
+Wingdings
+Wingdings 2
+Webdings
+Marlett
+Sylfaen
+Ebrima
+Gadugi
+# Apple
+Helvetica Neue
+Lucida Grande
+Geneva
+Monaco
+Menlo
+Courier Prime
+Avenir
+Avenir Next
+Futura
+Optima
+Palatino
+Baskerville
+Didot
+Hoefler Text
+American Typewriter
+Gill Sans
+San Francisco
+SF Pro Text
+PingFang SC
+Hiragino Sans
+Hiragino Mincho ProN
+Apple SD Gothic Neo
+Apple Color Emoji
+STHeiti
+Songti SC
+# Other classic
+Bookman
+Bookman Old Style
+New Century Schoolbook
+Century Schoolbook
+Utopia
+Charter
+ITC Zapf Chancery
+Zapf Chancery
+Frutiger
+Univers
+Akzidenz Grotesk
+Proxima Nova
+Neue Haas Grotesk
