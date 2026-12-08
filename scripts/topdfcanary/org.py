@@ -88,6 +88,22 @@ RETRY_STATUSES = {502, 503, 504}
 RETRY_DELAYS = (5, 20)  # seconds before the 2nd and 3rd attempt
 
 
+def looks_like_token(token: str) -> bool:
+    """A Salesforce session id is '<15-char org id>!<secret>'; a redacted one is masked or empty."""
+    return bool(re.fullmatch(r"00D\w{12,15}![\w.]{20,}", token or ""))
+
+
+def token_from_json(result) -> str:
+    """`sf org auth show-access-token --json` result: a string, or an object holding the token."""
+    if isinstance(result, str):
+        return result
+    if isinstance(result, dict):
+        for key in ("accessToken", "token", "access_token"):
+            if isinstance(result.get(key), str):
+                return result[key]
+    return ""
+
+
 class OrgSession:
     def __init__(self, instance_url: str, access_token: str):
         self.instance_url = instance_url.rstrip("/")
@@ -134,12 +150,19 @@ class OrgSession:
         sf = shutil.which("sf")
         if not sf:
             raise SystemExit("Need the Salesforce CLI (sf) or SF_ACCESS_TOKEN + SF_INSTANCE_URL.")
-        cmd = [sf, "org", "display", "--json"]
-        if target_org:
-            cmd += ["--target-org", target_org]
-        out = subprocess.run(cmd, check=True, capture_output=True, text=True).stdout
+        org = ["--target-org", target_org] if target_org else []
+        out = subprocess.run([sf, "org", "display", "--json", *org], check=True, capture_output=True, text=True).stdout
         result = json.loads(out)["result"]
-        return cls(result["instanceUrl"], result["accessToken"])
+        token = result.get("accessToken") or ""
+        if not looks_like_token(token):
+            # sf CLI releases from mid-2026 redact the token in `org display`; this command still returns it.
+            out = subprocess.run([sf, "org", "auth", "show-access-token", "--json", *org],
+                                 check=True, capture_output=True, text=True).stdout
+            token = token_from_json(json.loads(out).get("result"))
+        if not looks_like_token(token):
+            raise SystemExit("The sf CLI did not return a usable access token for the org "
+                             "(tried `sf org display` and `sf org auth show-access-token`).")
+        return cls(result["instanceUrl"], token)
 
     def _request(self, method: str, path: str, body: bytes | None = None, timeout: int = 300,
                  retries: int = len(RETRY_DELAYS)):

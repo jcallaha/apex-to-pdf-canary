@@ -116,3 +116,14 @@ def test_cleanup_deletes_only_temporary_files(monkeypatch):
     q = urllib.parse.unquote(queries[0])
     assert "'topdfcanary-tmp-%'" in q and "topdfcanary-file-" not in q and "CreatedDate <" in q
     assert deleted == ["/services/data/v68.0/sobjects/ContentDocument/069A"]
+
+
+def test_redacted_token_is_detected():
+    from topdfcanary.org import looks_like_token, token_from_json
+    good = "00D" + "A" * 12 + "!" + "x" * 40
+    assert looks_like_token(good)
+    for bad in ("", "*" * 60, "00D" + "A" * 12 + "!REDACTED", "[REDACTED]"):
+        assert not looks_like_token(bad)
+    assert token_from_json({"accessToken": good}) == good
+    assert token_from_json(good) == good
+    assert token_from_json(None) == ""
