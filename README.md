@@ -328,6 +328,18 @@ is valid.", and a few got no response for over a minute; one at a time, none fai
 Salesforce: [docs/PARALLEL-RENDERS.md](docs/PARALLEL-RENDERS.md). `--fail-on-error` exits 2 when a parallel
 render failed. Like `bench`, it is not part of the GitHub Action.
 
+### Font coverage
+
+```bash
+.venv/bin/python scripts/topdfcanary.py coverage --target-org topdfcanary   # 248 renders, a few minutes
+```
+
+renders every assigned character of 47 Unicode blocks (40,066 characters) in serif, sans-serif, monospace and
+Arial Unicode MS, and reads the PDF glyph by glyph: a character counts only when a real glyph (not .notdef, not
+an empty slot) is painted for it, and the font that painted it is recorded. Results go to
+`coverage/<engine>.json` and [docs/FONT-COVERAGE.md](docs/FONT-COVERAGE.md), which compares the engines side by
+side. Run it on each engine (switch the release update's test run on and off). Not part of the GitHub Action.
+
 ## Size limits
 
 Salesforce documents these for the Visualforce PDF service that `Blob.toPdf()` has used since Spring '26

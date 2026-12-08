@@ -9,6 +9,7 @@
   accept   Copy the current observations into baselines/ (review the diff before committing).
   html     Rebuild out/report.html: each case's pages beside the baseline, changes in red.
   bench    Render each case many times for performance data (kept outside the repo; run locally).
+  coverage Which characters of each Unicode block each font family draws (docs/FONT-COVERAGE.md).
   parallel Render one trivial page many times at once; does Blob.toPdf() fail under concurrency?
   perf-summary  Summarise that data into perf/SUMMARY.md and flag slowdowns since the last summary.
   apiversions  Render the probe cases through Apex classes saved at other API versions; compare with the run.
@@ -421,6 +422,26 @@ def cmd_parallel(args) -> int:
     return 0
 
 
+def cmd_coverage(args) -> int:
+    """Per-character font coverage (see topdfcanary/coverage.py): coverage/<engine>.json + docs/FONT-COVERAGE.md."""
+    from topdfcanary import coverage
+    if not args.report_only:
+        from topdfcanary.org import OrgSession, describe_run
+        session = OrgSession.from_env_or_cli(args.target_org)
+        info = describe_run(session.run_info())
+        blocks = [b.strip() for b in args.blocks.split(",")] if args.blocks else None
+        families = [f.strip() for f in args.families.split(",")] if args.families else None
+        result = coverage.run(session, blocks, families, args.workers, args.out / "coverage")
+        if blocks or families:
+            print(json.dumps(result, indent=1, ensure_ascii=False)[:20000])
+            return 0
+        path = coverage.save(result, info, REPO / "coverage")
+        print(f"Wrote {path}")
+    coverage.write_markdown(REPO / "coverage", REPO / "docs" / "FONT-COVERAGE.md")
+    print(f"Wrote {REPO / 'docs' / 'FONT-COVERAGE.md'}")
+    return 0
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--cases", type=Path, default=REPO / "cases")
@@ -465,6 +486,12 @@ def main(argv=None) -> int:
     ps = sub.add_parser("perf-summary", help="summarise the raw timings into perf/SUMMARY.md (committed)")
     ps.add_argument("--data", type=Path, default=perf.DEFAULT_DATA_DIR)
     ps.add_argument("--fail-on-change", action="store_true", help="exit 2 when the summary flags a slowdown")
+    cv = sub.add_parser("coverage", help="which characters of each Unicode block each font family draws")
+    cv.add_argument("--target-org", help="sf CLI alias or username (default: CLI default org)")
+    cv.add_argument("--workers", type=int, default=2)
+    cv.add_argument("--blocks", help="only these blocks (comma-separated names); prints instead of saving")
+    cv.add_argument("--families", help="only these CSS families (comma-separated); prints instead of saving")
+    cv.add_argument("--report-only", action="store_true", help="rebuild docs/FONT-COVERAGE.md from coverage/*.json")
     pa = sub.add_parser("parallel", help="render one trivial page many times at once (out/parallel.md)")
     pa.add_argument("--target-org", help="sf CLI alias or username (default: CLI default org)")
     pa.add_argument("--levels", default="1,20",
@@ -479,7 +506,7 @@ def main(argv=None) -> int:
         args.only = [o.strip() for item in args.only for o in item.split(",") if o.strip()]
     return {"run": cmd_run, "analyze": cmd_analyze, "compare": cmd_compare, "accept": cmd_accept, "list": cmd_list, "html": cmd_html,
             "fingerprint": cmd_fingerprint, "matrix": cmd_matrix, "apiversions": cmd_apiversions,
-            "bench": cmd_bench, "perf-summary": cmd_perf_summary, "parallel": cmd_parallel}[args.cmd](args)
+            "bench": cmd_bench, "perf-summary": cmd_perf_summary, "parallel": cmd_parallel, "coverage": cmd_coverage}[args.cmd](args)
 
 
 if __name__ == "__main__":

@@ -1,6 +1,11 @@
 import json
 
-from topdfcanary import parallel
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+
+from topdfcanary import parallel  # noqa: E402
 
 
 class FakeSession:

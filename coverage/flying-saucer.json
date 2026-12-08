@@ -1,0 +1,1833 @@
+{
+ "engine": "flying-saucer",
+ "rows": [
+  {
+   "block": "Basic Latin",
+   "family": "serif",
+   "total": 94,
+   "drawn": 94,
+   "fonts": {
+    "Times-Roman": 94
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Basic Latin",
+   "family": "sans-serif",
+   "total": 94,
+   "drawn": 94,
+   "fonts": {
+    "Helvetica": 94
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Basic Latin",
+   "family": "monospace",
+   "total": 94,
+   "drawn": 94,
+   "fonts": {
+    "Courier": 94
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Basic Latin",
+   "family": "Arial Unicode MS",
+   "total": 94,
+   "drawn": 94,
+   "fonts": {
+    "ArialUnicodeMS": 94
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Latin-1 Supplement",
+   "family": "serif",
+   "total": 94,
+   "drawn": 94,
+   "fonts": {
+    "Times-Roman": 94
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Latin-1 Supplement",
+   "family": "sans-serif",
+   "total": 94,
+   "drawn": 94,
+   "fonts": {
+    "Helvetica": 94
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Latin-1 Supplement",
+   "family": "monospace",
+   "total": 94,
+   "drawn": 94,
+   "fonts": {
+    "Courier": 94
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Latin-1 Supplement",
+   "family": "Arial Unicode MS",
+   "total": 94,
+   "drawn": 94,
+   "fonts": {
+    "ArialUnicodeMS": 94
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended-A",
+   "family": "serif",
+   "total": 128,
+   "drawn": 7,
+   "fonts": {
+    "Times-Roman": 7
+   },
+   "missing": "U+0100-0151, U+0154-015F, U+0162-0177, U+0179-017C, U+017F",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended-A",
+   "family": "sans-serif",
+   "total": 128,
+   "drawn": 7,
+   "fonts": {
+    "Helvetica": 7
+   },
+   "missing": "U+0100-0151, U+0154-015F, U+0162-0177, U+0179-017C, U+017F",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended-A",
+   "family": "monospace",
+   "total": 128,
+   "drawn": 7,
+   "fonts": {
+    "Courier": 7
+   },
+   "missing": "U+0100-0151, U+0154-015F, U+0162-0177, U+0179-017C, U+017F",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended-A",
+   "family": "Arial Unicode MS",
+   "total": 128,
+   "drawn": 128,
+   "fonts": {
+    "ArialUnicodeMS": 128
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended-B",
+   "family": "serif",
+   "total": 208,
+   "drawn": 1,
+   "fonts": {
+    "Times-Roman": 1
+   },
+   "missing": "U+0180-0191, U+0193-024F",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended-B",
+   "family": "sans-serif",
+   "total": 208,
+   "drawn": 1,
+   "fonts": {
+    "Helvetica": 1
+   },
+   "missing": "U+0180-0191, U+0193-024F",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended-B",
+   "family": "monospace",
+   "total": 208,
+   "drawn": 1,
+   "fonts": {
+    "Courier": 1
+   },
+   "missing": "U+0180-0191, U+0193-024F",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended-B",
+   "family": "Arial Unicode MS",
+   "total": 208,
+   "drawn": 148,
+   "fonts": {
+    "ArialUnicodeMS": 148
+   },
+   "missing": "U+01F6-01F9, U+0218-024F",
+   "errors": []
+  },
+  {
+   "block": "IPA Extensions",
+   "family": "serif",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0250-02AF",
+   "errors": []
+  },
+  {
+   "block": "IPA Extensions",
+   "family": "sans-serif",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0250-02AF",
+   "errors": []
+  },
+  {
+   "block": "IPA Extensions",
+   "family": "monospace",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0250-02AF",
+   "errors": []
+  },
+  {
+   "block": "IPA Extensions",
+   "family": "Arial Unicode MS",
+   "total": 96,
+   "drawn": 89,
+   "fonts": {
+    "ArialUnicodeMS": 89
+   },
+   "missing": "U+02A9-02AF",
+   "errors": []
+  },
+  {
+   "block": "Spacing Modifier Letters",
+   "family": "serif",
+   "total": 80,
+   "drawn": 2,
+   "fonts": {
+    "Times-Roman": 2
+   },
+   "missing": "U+02B0-02C5, U+02C7-02DB, U+02DD-02FF",
+   "errors": []
+  },
+  {
+   "block": "Spacing Modifier Letters",
+   "family": "sans-serif",
+   "total": 80,
+   "drawn": 2,
+   "fonts": {
+    "Helvetica": 2
+   },
+   "missing": "U+02B0-02C5, U+02C7-02DB, U+02DD-02FF",
+   "errors": []
+  },
+  {
+   "block": "Spacing Modifier Letters",
+   "family": "monospace",
+   "total": 80,
+   "drawn": 2,
+   "fonts": {
+    "Courier": 2
+   },
+   "missing": "U+02B0-02C5, U+02C7-02DB, U+02DD-02FF",
+   "errors": []
+  },
+  {
+   "block": "Spacing Modifier Letters",
+   "family": "Arial Unicode MS",
+   "total": 80,
+   "drawn": 57,
+   "fonts": {
+    "ArialUnicodeMS": 57
+   },
+   "missing": "U+02DF, U+02EA-02FF",
+   "errors": []
+  },
+  {
+   "block": "Combining Diacritical Marks",
+   "family": "serif",
+   "total": 112,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0300-036F",
+   "errors": []
+  },
+  {
+   "block": "Combining Diacritical Marks",
+   "family": "sans-serif",
+   "total": 112,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0300-036F",
+   "errors": []
+  },
+  {
+   "block": "Combining Diacritical Marks",
+   "family": "monospace",
+   "total": 112,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0300-036F",
+   "errors": []
+  },
+  {
+   "block": "Combining Diacritical Marks",
+   "family": "Arial Unicode MS",
+   "total": 112,
+   "drawn": 72,
+   "fonts": {
+    "ArialUnicodeMS": 72
+   },
+   "missing": "U+0346-035F, U+0362-036F",
+   "errors": []
+  },
+  {
+   "block": "Greek and Coptic",
+   "family": "serif",
+   "total": 135,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF",
+   "errors": []
+  },
+  {
+   "block": "Greek and Coptic",
+   "family": "sans-serif",
+   "total": 135,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF",
+   "errors": []
+  },
+  {
+   "block": "Greek and Coptic",
+   "family": "monospace",
+   "total": 135,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF",
+   "errors": []
+  },
+  {
+   "block": "Greek and Coptic",
+   "family": "Arial Unicode MS",
+   "total": 135,
+   "drawn": 105,
+   "fonts": {
+    "ArialUnicodeMS": 105
+   },
+   "missing": "U+0370-0373, U+0376-0377, U+037B-037D, U+037F, U+03CF, U+03D7-03D9, U+03DB, U+03DD, U+03DF, U+03E1, U+03F4-03FF",
+   "errors": []
+  },
+  {
+   "block": "Cyrillic",
+   "family": "serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0400-04FF",
+   "errors": []
+  },
+  {
+   "block": "Cyrillic",
+   "family": "sans-serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0400-04FF",
+   "errors": []
+  },
+  {
+   "block": "Cyrillic",
+   "family": "monospace",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0400-04FF",
+   "errors": []
+  },
+  {
+   "block": "Cyrillic",
+   "family": "Arial Unicode MS",
+   "total": 256,
+   "drawn": 226,
+   "fonts": {
+    "ArialUnicodeMS": 226
+   },
+   "missing": "U+0400, U+040D, U+0450, U+045D, U+0487-048F, U+04C5-04C6, U+04C9-04CA, U+04CD-04CF, U+04EC-04ED, U+04F6-04F7, U+04FA-04FF",
+   "errors": []
+  },
+  {
+   "block": "Armenian",
+   "family": "serif",
+   "total": 91,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0531-0556, U+0559-058A, U+058D-058F",
+   "errors": []
+  },
+  {
+   "block": "Armenian",
+   "family": "sans-serif",
+   "total": 91,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0531-0556, U+0559-058A, U+058D-058F",
+   "errors": []
+  },
+  {
+   "block": "Armenian",
+   "family": "monospace",
+   "total": 91,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0531-0556, U+0559-058A, U+058D-058F",
+   "errors": []
+  },
+  {
+   "block": "Armenian",
+   "family": "Arial Unicode MS",
+   "total": 91,
+   "drawn": 85,
+   "fonts": {
+    "ArialUnicodeMS": 85
+   },
+   "missing": "U+0560, U+0588, U+058A, U+058D-058F",
+   "errors": []
+  },
+  {
+   "block": "Hebrew",
+   "family": "serif",
+   "total": 88,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0591-05C7, U+05D0-05EA, U+05EF-05F4",
+   "errors": []
+  },
+  {
+   "block": "Hebrew",
+   "family": "sans-serif",
+   "total": 88,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0591-05C7, U+05D0-05EA, U+05EF-05F4",
+   "errors": []
+  },
+  {
+   "block": "Hebrew",
+   "family": "monospace",
+   "total": 88,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0591-05C7, U+05D0-05EA, U+05EF-05F4",
+   "errors": []
+  },
+  {
+   "block": "Hebrew",
+   "family": "Arial Unicode MS",
+   "total": 88,
+   "drawn": 82,
+   "fonts": {
+    "ArialUnicodeMS": 82
+   },
+   "missing": "U+05A2, U+05BA, U+05C5-05C7, U+05EF",
+   "errors": []
+  },
+  {
+   "block": "Arabic",
+   "family": "serif",
+   "total": 247,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0606-061B, U+061E-06DC, U+06DE-06FF",
+   "errors": []
+  },
+  {
+   "block": "Arabic",
+   "family": "sans-serif",
+   "total": 247,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0606-061B, U+061E-06DC, U+06DE-06FF",
+   "errors": []
+  },
+  {
+   "block": "Arabic",
+   "family": "monospace",
+   "total": 247,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0606-061B, U+061E-06DC, U+06DE-06FF",
+   "errors": []
+  },
+  {
+   "block": "Arabic",
+   "family": "Arial Unicode MS",
+   "total": 247,
+   "drawn": 193,
+   "fonts": {
+    "ArialUnicodeMS": 193
+   },
+   "missing": "U+0606-060B, U+060D-061A, U+061E, U+0620, U+063B-063F, U+0653-065F, U+066E-066F, U+06B8-06B9, U+06BF, U+06CF, U+06EE-06EF, U+06FA-06FF",
+   "errors": []
+  },
+  {
+   "block": "Devanagari",
+   "family": "serif",
+   "total": 128,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0900-097F",
+   "errors": []
+  },
+  {
+   "block": "Devanagari",
+   "family": "sans-serif",
+   "total": 128,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0900-097F",
+   "errors": []
+  },
+  {
+   "block": "Devanagari",
+   "family": "monospace",
+   "total": 128,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0900-097F",
+   "errors": []
+  },
+  {
+   "block": "Devanagari",
+   "family": "Arial Unicode MS",
+   "total": 128,
+   "drawn": 104,
+   "fonts": {
+    "ArialUnicodeMS": 104
+   },
+   "missing": "U+0900, U+0904, U+093A-093B, U+094E-094F, U+0955-0957, U+0971-097F",
+   "errors": []
+  },
+  {
+   "block": "Bengali",
+   "family": "serif",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0980-0983, U+0985-098C, U+098F-0990, U+0993-09A8, U+09AA-09B0, U+09B2, U+09B6-09B9, U+09BC-09C4, U+09C7-09C8, U+09CB-09CE, U+09D7, U+09DC-09DD, U+09DF-09E3, U+09E6-09FE",
+   "errors": []
+  },
+  {
+   "block": "Bengali",
+   "family": "sans-serif",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0980-0983, U+0985-098C, U+098F-0990, U+0993-09A8, U+09AA-09B0, U+09B2, U+09B6-09B9, U+09BC-09C4, U+09C7-09C8, U+09CB-09CE, U+09D7, U+09DC-09DD, U+09DF-09E3, U+09E6-09FE",
+   "errors": []
+  },
+  {
+   "block": "Bengali",
+   "family": "monospace",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0980-0983, U+0985-098C, U+098F-0990, U+0993-09A8, U+09AA-09B0, U+09B2, U+09B6-09B9, U+09BC-09C4, U+09C7-09C8, U+09CB-09CE, U+09D7, U+09DC-09DD, U+09DF-09E3, U+09E6-09FE",
+   "errors": []
+  },
+  {
+   "block": "Bengali",
+   "family": "Arial Unicode MS",
+   "total": 96,
+   "drawn": 89,
+   "fonts": {
+    "ArialUnicodeMS": 89
+   },
+   "missing": "U+0980, U+09BD, U+09CE, U+09FB-09FE",
+   "errors": []
+  },
+  {
+   "block": "Tamil",
+   "family": "serif",
+   "total": 72,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0B82-0B83, U+0B85-0B8A, U+0B8E-0B90, U+0B92-0B95, U+0B99-0B9A, U+0B9C, U+0B9E-0B9F, U+0BA3-0BA4, U+0BA8-0BAA, U+0BAE-0BB9, U+0BBE-0BC2, U+0BC6-0BC8, U+0BCA-0BCD, U+0BD0, U+0BD7, U+0BE6-0BFA",
+   "errors": []
+  },
+  {
+   "block": "Tamil",
+   "family": "sans-serif",
+   "total": 72,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0B82-0B83, U+0B85-0B8A, U+0B8E-0B90, U+0B92-0B95, U+0B99-0B9A, U+0B9C, U+0B9E-0B9F, U+0BA3-0BA4, U+0BA8-0BAA, U+0BAE-0BB9, U+0BBE-0BC2, U+0BC6-0BC8, U+0BCA-0BCD, U+0BD0, U+0BD7, U+0BE6-0BFA",
+   "errors": []
+  },
+  {
+   "block": "Tamil",
+   "family": "monospace",
+   "total": 72,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0B82-0B83, U+0B85-0B8A, U+0B8E-0B90, U+0B92-0B95, U+0B99-0B9A, U+0B9C, U+0B9E-0B9F, U+0BA3-0BA4, U+0BA8-0BAA, U+0BAE-0BB9, U+0BBE-0BC2, U+0BC6-0BC8, U+0BCA-0BCD, U+0BD0, U+0BD7, U+0BE6-0BFA",
+   "errors": []
+  },
+  {
+   "block": "Tamil",
+   "family": "Arial Unicode MS",
+   "total": 72,
+   "drawn": 61,
+   "fonts": {
+    "ArialUnicodeMS": 61
+   },
+   "missing": "U+0BB6, U+0BD0, U+0BE6, U+0BF3-0BFA",
+   "errors": []
+  },
+  {
+   "block": "Thai",
+   "family": "serif",
+   "total": 87,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0E01-0E3A, U+0E3F-0E5B",
+   "errors": []
+  },
+  {
+   "block": "Thai",
+   "family": "sans-serif",
+   "total": 87,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0E01-0E3A, U+0E3F-0E5B",
+   "errors": []
+  },
+  {
+   "block": "Thai",
+   "family": "monospace",
+   "total": 87,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+0E01-0E3A, U+0E3F-0E5B",
+   "errors": []
+  },
+  {
+   "block": "Thai",
+   "family": "Arial Unicode MS",
+   "total": 87,
+   "drawn": 87,
+   "fonts": {
+    "ArialUnicodeMS": 87
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Georgian",
+   "family": "serif",
+   "total": 88,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+10A0-10C5, U+10C7, U+10CD, U+10D0-10FF",
+   "errors": []
+  },
+  {
+   "block": "Georgian",
+   "family": "sans-serif",
+   "total": 88,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+10A0-10C5, U+10C7, U+10CD, U+10D0-10FF",
+   "errors": []
+  },
+  {
+   "block": "Georgian",
+   "family": "monospace",
+   "total": 88,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+10A0-10C5, U+10C7, U+10CD, U+10D0-10FF",
+   "errors": []
+  },
+  {
+   "block": "Georgian",
+   "family": "Arial Unicode MS",
+   "total": 88,
+   "drawn": 78,
+   "fonts": {
+    "ArialUnicodeMS": 78
+   },
+   "missing": "U+10C7, U+10CD, U+10F7-10FA, U+10FC-10FF",
+   "errors": []
+  },
+  {
+   "block": "Hangul Jamo",
+   "family": "serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1100-11FF",
+   "errors": []
+  },
+  {
+   "block": "Hangul Jamo",
+   "family": "sans-serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1100-11FF",
+   "errors": []
+  },
+  {
+   "block": "Hangul Jamo",
+   "family": "monospace",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1100-11FF",
+   "errors": []
+  },
+  {
+   "block": "Hangul Jamo",
+   "family": "Arial Unicode MS",
+   "total": 256,
+   "drawn": 238,
+   "fonts": {
+    "ArialUnicodeMS": 238
+   },
+   "missing": "U+115A-1160, U+11A3-11A7, U+11FA-11FF",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended Additional",
+   "family": "serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1E00-1EFF",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended Additional",
+   "family": "sans-serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1E00-1EFF",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended Additional",
+   "family": "monospace",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1E00-1EFF",
+   "errors": []
+  },
+  {
+   "block": "Latin Extended Additional",
+   "family": "Arial Unicode MS",
+   "total": 256,
+   "drawn": 246,
+   "fonts": {
+    "ArialUnicodeMS": 246
+   },
+   "missing": "U+1E9C-1E9F, U+1EFA-1EFF",
+   "errors": []
+  },
+  {
+   "block": "Greek Extended",
+   "family": "serif",
+   "total": 233,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+   "errors": []
+  },
+  {
+   "block": "Greek Extended",
+   "family": "sans-serif",
+   "total": 233,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+   "errors": []
+  },
+  {
+   "block": "Greek Extended",
+   "family": "monospace",
+   "total": 233,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+   "errors": []
+  },
+  {
+   "block": "Greek Extended",
+   "family": "Arial Unicode MS",
+   "total": 233,
+   "drawn": 233,
+   "fonts": {
+    "ArialUnicodeMS": 233
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "General Punctuation",
+   "family": "serif",
+   "total": 71,
+   "drawn": 15,
+   "fonts": {
+    "Times-Roman": 15
+   },
+   "missing": "U+2010-2012, U+2015-2017, U+201B, U+201F, U+2023-2025, U+2027, U+2031-2038, U+203B-205E",
+   "errors": []
+  },
+  {
+   "block": "General Punctuation",
+   "family": "sans-serif",
+   "total": 71,
+   "drawn": 15,
+   "fonts": {
+    "Helvetica": 15
+   },
+   "missing": "U+2010-2012, U+2015-2017, U+201B, U+201F, U+2023-2025, U+2027, U+2031-2038, U+203B-205E",
+   "errors": []
+  },
+  {
+   "block": "General Punctuation",
+   "family": "monospace",
+   "total": 71,
+   "drawn": 15,
+   "fonts": {
+    "Courier": 15
+   },
+   "missing": "U+2010-2012, U+2015-2017, U+201B, U+201F, U+2023-2025, U+2027, U+2031-2038, U+203B-205E",
+   "errors": []
+  },
+  {
+   "block": "General Punctuation",
+   "family": "Arial Unicode MS",
+   "total": 71,
+   "drawn": 47,
+   "fonts": {
+    "ArialUnicodeMS": 47
+   },
+   "missing": "U+2047-205E",
+   "errors": []
+  },
+  {
+   "block": "Superscripts and Subscripts",
+   "family": "serif",
+   "total": 42,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2070-2071, U+2074-208E, U+2090-209C",
+   "errors": []
+  },
+  {
+   "block": "Superscripts and Subscripts",
+   "family": "sans-serif",
+   "total": 42,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2070-2071, U+2074-208E, U+2090-209C",
+   "errors": []
+  },
+  {
+   "block": "Superscripts and Subscripts",
+   "family": "monospace",
+   "total": 42,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2070-2071, U+2074-208E, U+2090-209C",
+   "errors": []
+  },
+  {
+   "block": "Superscripts and Subscripts",
+   "family": "Arial Unicode MS",
+   "total": 42,
+   "drawn": 28,
+   "fonts": {
+    "ArialUnicodeMS": 28
+   },
+   "missing": "U+2071, U+2090-209C",
+   "errors": []
+  },
+  {
+   "block": "Currency Symbols",
+   "family": "serif",
+   "total": 32,
+   "drawn": 1,
+   "fonts": {
+    "Times-Roman": 1
+   },
+   "missing": "U+20A0-20AB, U+20AD-20BF",
+   "errors": []
+  },
+  {
+   "block": "Currency Symbols",
+   "family": "sans-serif",
+   "total": 32,
+   "drawn": 1,
+   "fonts": {
+    "Helvetica": 1
+   },
+   "missing": "U+20A0-20AB, U+20AD-20BF",
+   "errors": []
+  },
+  {
+   "block": "Currency Symbols",
+   "family": "monospace",
+   "total": 32,
+   "drawn": 1,
+   "fonts": {
+    "Courier": 1
+   },
+   "missing": "U+20A0-20AB, U+20AD-20BF",
+   "errors": []
+  },
+  {
+   "block": "Currency Symbols",
+   "family": "Arial Unicode MS",
+   "total": 32,
+   "drawn": 13,
+   "fonts": {
+    "ArialUnicodeMS": 13
+   },
+   "missing": "U+20AD-20BF",
+   "errors": []
+  },
+  {
+   "block": "Letterlike Symbols",
+   "family": "serif",
+   "total": 80,
+   "drawn": 1,
+   "fonts": {
+    "Times-Roman": 1
+   },
+   "missing": "U+2100-2121, U+2123-214F",
+   "errors": []
+  },
+  {
+   "block": "Letterlike Symbols",
+   "family": "sans-serif",
+   "total": 80,
+   "drawn": 1,
+   "fonts": {
+    "Helvetica": 1
+   },
+   "missing": "U+2100-2121, U+2123-214F",
+   "errors": []
+  },
+  {
+   "block": "Letterlike Symbols",
+   "family": "monospace",
+   "total": 80,
+   "drawn": 1,
+   "fonts": {
+    "Courier": 1
+   },
+   "missing": "U+2100-2121, U+2123-214F",
+   "errors": []
+  },
+  {
+   "block": "Letterlike Symbols",
+   "family": "Arial Unicode MS",
+   "total": 80,
+   "drawn": 57,
+   "fonts": {
+    "ArialUnicodeMS": 57
+   },
+   "missing": "U+2139-214F",
+   "errors": []
+  },
+  {
+   "block": "Number Forms",
+   "family": "serif",
+   "total": 60,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2150-218B",
+   "errors": []
+  },
+  {
+   "block": "Number Forms",
+   "family": "sans-serif",
+   "total": 60,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2150-218B",
+   "errors": []
+  },
+  {
+   "block": "Number Forms",
+   "family": "monospace",
+   "total": 60,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2150-218B",
+   "errors": []
+  },
+  {
+   "block": "Number Forms",
+   "family": "Arial Unicode MS",
+   "total": 60,
+   "drawn": 48,
+   "fonts": {
+    "ArialUnicodeMS": 48
+   },
+   "missing": "U+2150-2152, U+2183-218B",
+   "errors": []
+  },
+  {
+   "block": "Arrows",
+   "family": "serif",
+   "total": 112,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2190-21FF",
+   "errors": []
+  },
+  {
+   "block": "Arrows",
+   "family": "sans-serif",
+   "total": 112,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2190-21FF",
+   "errors": []
+  },
+  {
+   "block": "Arrows",
+   "family": "monospace",
+   "total": 112,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2190-21FF",
+   "errors": []
+  },
+  {
+   "block": "Arrows",
+   "family": "Arial Unicode MS",
+   "total": 112,
+   "drawn": 91,
+   "fonts": {
+    "ArialUnicodeMS": 91
+   },
+   "missing": "U+21EB-21FF",
+   "errors": []
+  },
+  {
+   "block": "Mathematical Operators",
+   "family": "serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2200-22FF",
+   "errors": []
+  },
+  {
+   "block": "Mathematical Operators",
+   "family": "sans-serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2200-22FF",
+   "errors": []
+  },
+  {
+   "block": "Mathematical Operators",
+   "family": "monospace",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2200-22FF",
+   "errors": []
+  },
+  {
+   "block": "Mathematical Operators",
+   "family": "Arial Unicode MS",
+   "total": 256,
+   "drawn": 242,
+   "fonts": {
+    "ArialUnicodeMS": 242
+   },
+   "missing": "U+22F2-22FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Technical",
+   "family": "serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2300-23FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Technical",
+   "family": "sans-serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2300-23FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Technical",
+   "family": "monospace",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2300-23FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Technical",
+   "family": "Arial Unicode MS",
+   "total": 256,
+   "drawn": 123,
+   "fonts": {
+    "ArialUnicodeMS": 123
+   },
+   "missing": "U+2301, U+237B-2394, U+2396-23FF",
+   "errors": []
+  },
+  {
+   "block": "Enclosed Alphanumerics",
+   "family": "serif",
+   "total": 160,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2460-24FF",
+   "errors": []
+  },
+  {
+   "block": "Enclosed Alphanumerics",
+   "family": "sans-serif",
+   "total": 160,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2460-24FF",
+   "errors": []
+  },
+  {
+   "block": "Enclosed Alphanumerics",
+   "family": "monospace",
+   "total": 160,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2460-24FF",
+   "errors": []
+  },
+  {
+   "block": "Enclosed Alphanumerics",
+   "family": "Arial Unicode MS",
+   "total": 160,
+   "drawn": 139,
+   "fonts": {
+    "ArialUnicodeMS": 139
+   },
+   "missing": "U+24EB-24FF",
+   "errors": []
+  },
+  {
+   "block": "Box Drawing",
+   "family": "serif",
+   "total": 128,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2500-257F",
+   "errors": []
+  },
+  {
+   "block": "Box Drawing",
+   "family": "sans-serif",
+   "total": 128,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2500-257F",
+   "errors": []
+  },
+  {
+   "block": "Box Drawing",
+   "family": "monospace",
+   "total": 128,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2500-257F",
+   "errors": []
+  },
+  {
+   "block": "Box Drawing",
+   "family": "Arial Unicode MS",
+   "total": 128,
+   "drawn": 128,
+   "fonts": {
+    "ArialUnicodeMS": 128
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Block Elements",
+   "family": "serif",
+   "total": 32,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2580-259F",
+   "errors": []
+  },
+  {
+   "block": "Block Elements",
+   "family": "sans-serif",
+   "total": 32,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2580-259F",
+   "errors": []
+  },
+  {
+   "block": "Block Elements",
+   "family": "monospace",
+   "total": 32,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2580-259F",
+   "errors": []
+  },
+  {
+   "block": "Block Elements",
+   "family": "Arial Unicode MS",
+   "total": 32,
+   "drawn": 22,
+   "fonts": {
+    "ArialUnicodeMS": 22
+   },
+   "missing": "U+2596-259F",
+   "errors": []
+  },
+  {
+   "block": "Geometric Shapes",
+   "family": "serif",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+25A0-25FF",
+   "errors": []
+  },
+  {
+   "block": "Geometric Shapes",
+   "family": "sans-serif",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+25A0-25FF",
+   "errors": []
+  },
+  {
+   "block": "Geometric Shapes",
+   "family": "monospace",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+25A0-25FF",
+   "errors": []
+  },
+  {
+   "block": "Geometric Shapes",
+   "family": "Arial Unicode MS",
+   "total": 96,
+   "drawn": 80,
+   "fonts": {
+    "ArialUnicodeMS": 80
+   },
+   "missing": "U+25F0-25FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Symbols",
+   "family": "serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2600-26FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Symbols",
+   "family": "sans-serif",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2600-26FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Symbols",
+   "family": "monospace",
+   "total": 256,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2600-26FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Symbols",
+   "family": "Arial Unicode MS",
+   "total": 256,
+   "drawn": 106,
+   "fonts": {
+    "ArialUnicodeMS": 106
+   },
+   "missing": "U+2614-2619, U+2670-26FF",
+   "errors": []
+  },
+  {
+   "block": "Dingbats",
+   "family": "serif",
+   "total": 192,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2700-27BF",
+   "errors": []
+  },
+  {
+   "block": "Dingbats",
+   "family": "sans-serif",
+   "total": 192,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2700-27BF",
+   "errors": []
+  },
+  {
+   "block": "Dingbats",
+   "family": "monospace",
+   "total": 192,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+2700-27BF",
+   "errors": []
+  },
+  {
+   "block": "Dingbats",
+   "family": "Arial Unicode MS",
+   "total": 192,
+   "drawn": 160,
+   "fonts": {
+    "ArialUnicodeMS": 160
+   },
+   "missing": "U+2700, U+2705, U+270A-270B, U+2728, U+274C, U+274E, U+2753-2755, U+2757, U+275F-2760, U+2768-2775, U+2795-2797, U+27B0, U+27BF",
+   "errors": []
+  },
+  {
+   "block": "CJK Symbols and Punctuation",
+   "family": "serif",
+   "total": 63,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+3001-303F",
+   "errors": []
+  },
+  {
+   "block": "CJK Symbols and Punctuation",
+   "family": "sans-serif",
+   "total": 63,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+3001-303F",
+   "errors": []
+  },
+  {
+   "block": "CJK Symbols and Punctuation",
+   "family": "monospace",
+   "total": 63,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+3001-303F",
+   "errors": []
+  },
+  {
+   "block": "CJK Symbols and Punctuation",
+   "family": "Arial Unicode MS",
+   "total": 63,
+   "drawn": 56,
+   "fonts": {
+    "ArialUnicodeMS": 56
+   },
+   "missing": "U+3038-303E",
+   "errors": []
+  },
+  {
+   "block": "Hiragana",
+   "family": "serif",
+   "total": 93,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+3041-3096, U+3099-309F",
+   "errors": []
+  },
+  {
+   "block": "Hiragana",
+   "family": "sans-serif",
+   "total": 93,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+3041-3096, U+3099-309F",
+   "errors": []
+  },
+  {
+   "block": "Hiragana",
+   "family": "monospace",
+   "total": 93,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+3041-3096, U+3099-309F",
+   "errors": []
+  },
+  {
+   "block": "Hiragana",
+   "family": "Arial Unicode MS",
+   "total": 93,
+   "drawn": 90,
+   "fonts": {
+    "ArialUnicodeMS": 90
+   },
+   "missing": "U+3095-3096, U+309F",
+   "errors": []
+  },
+  {
+   "block": "Katakana",
+   "family": "serif",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+30A0-30FF",
+   "errors": []
+  },
+  {
+   "block": "Katakana",
+   "family": "sans-serif",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+30A0-30FF",
+   "errors": []
+  },
+  {
+   "block": "Katakana",
+   "family": "monospace",
+   "total": 96,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+30A0-30FF",
+   "errors": []
+  },
+  {
+   "block": "Katakana",
+   "family": "Arial Unicode MS",
+   "total": 96,
+   "drawn": 94,
+   "fonts": {
+    "ArialUnicodeMS": 94
+   },
+   "missing": "U+30A0, U+30FF",
+   "errors": []
+  },
+  {
+   "block": "Bopomofo",
+   "family": "serif",
+   "total": 43,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+3105-312F",
+   "errors": []
+  },
+  {
+   "block": "Bopomofo",
+   "family": "sans-serif",
+   "total": 43,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+3105-312F",
+   "errors": []
+  },
+  {
+   "block": "Bopomofo",
+   "family": "monospace",
+   "total": 43,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+3105-312F",
+   "errors": []
+  },
+  {
+   "block": "Bopomofo",
+   "family": "Arial Unicode MS",
+   "total": 43,
+   "drawn": 40,
+   "fonts": {
+    "ArialUnicodeMS": 40
+   },
+   "missing": "U+312D-312F",
+   "errors": []
+  },
+  {
+   "block": "CJK Unified Ideographs",
+   "family": "serif",
+   "total": 20989,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+4E00-9FFC",
+   "errors": []
+  },
+  {
+   "block": "CJK Unified Ideographs",
+   "family": "sans-serif",
+   "total": 20989,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+4E00-9FFC",
+   "errors": []
+  },
+  {
+   "block": "CJK Unified Ideographs",
+   "family": "monospace",
+   "total": 20989,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+4E00-9FFC",
+   "errors": []
+  },
+  {
+   "block": "CJK Unified Ideographs",
+   "family": "Arial Unicode MS",
+   "total": 20989,
+   "drawn": 20902,
+   "fonts": {
+    "ArialUnicodeMS": 20902
+   },
+   "missing": "U+9FA6-9FFC",
+   "errors": []
+  },
+  {
+   "block": "Hangul Syllables",
+   "family": "serif",
+   "total": 11172,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+AC00-D7A3",
+   "errors": []
+  },
+  {
+   "block": "Hangul Syllables",
+   "family": "sans-serif",
+   "total": 11172,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+AC00-D7A3",
+   "errors": []
+  },
+  {
+   "block": "Hangul Syllables",
+   "family": "monospace",
+   "total": 11172,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+AC00-D7A3",
+   "errors": []
+  },
+  {
+   "block": "Hangul Syllables",
+   "family": "Arial Unicode MS",
+   "total": 11172,
+   "drawn": 11172,
+   "fonts": {
+    "ArialUnicodeMS": 11172
+   },
+   "missing": "",
+   "errors": []
+  },
+  {
+   "block": "Alphabetic Presentation Forms",
+   "family": "serif",
+   "total": 58,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+FB00-FB06, U+FB13-FB17, U+FB1D-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+   "errors": []
+  },
+  {
+   "block": "Alphabetic Presentation Forms",
+   "family": "sans-serif",
+   "total": 58,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+FB00-FB06, U+FB13-FB17, U+FB1D-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+   "errors": []
+  },
+  {
+   "block": "Alphabetic Presentation Forms",
+   "family": "monospace",
+   "total": 58,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+FB00-FB06, U+FB13-FB17, U+FB1D-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+   "errors": []
+  },
+  {
+   "block": "Alphabetic Presentation Forms",
+   "family": "Arial Unicode MS",
+   "total": 58,
+   "drawn": 57,
+   "fonts": {
+    "ArialUnicodeMS": 57
+   },
+   "missing": "U+FB1D",
+   "errors": []
+  },
+  {
+   "block": "Arabic Presentation Forms-A",
+   "family": "serif",
+   "total": 611,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+FB50-FBC1, U+FBD3-FD3F, U+FD50-FD8F, U+FD92-FDC7, U+FDF0-FDFD",
+   "errors": []
+  },
+  {
+   "block": "Arabic Presentation Forms-A",
+   "family": "sans-serif",
+   "total": 611,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+FB50-FBC1, U+FBD3-FD3F, U+FD50-FD8F, U+FD92-FDC7, U+FDF0-FDFD",
+   "errors": []
+  },
+  {
+   "block": "Arabic Presentation Forms-A",
+   "family": "monospace",
+   "total": 611,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+FB50-FBC1, U+FBD3-FD3F, U+FD50-FD8F, U+FD92-FDC7, U+FDF0-FDFD",
+   "errors": []
+  },
+  {
+   "block": "Arabic Presentation Forms-A",
+   "family": "Arial Unicode MS",
+   "total": 611,
+   "drawn": 593,
+   "fonts": {
+    "ArialUnicodeMS": 593
+   },
+   "missing": "U+FBB2-FBC1, U+FDFC-FDFD",
+   "errors": []
+  },
+  {
+   "block": "Halfwidth and Fullwidth Forms",
+   "family": "serif",
+   "total": 225,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+FF01-FFBE, U+FFC2-FFC7, U+FFCA-FFCF, U+FFD2-FFD7, U+FFDA-FFDC, U+FFE0-FFE6, U+FFE8-FFEE",
+   "errors": []
+  },
+  {
+   "block": "Halfwidth and Fullwidth Forms",
+   "family": "sans-serif",
+   "total": 225,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+FF01-FFBE, U+FFC2-FFC7, U+FFCA-FFCF, U+FFD2-FFD7, U+FFDA-FFDC, U+FFE0-FFE6, U+FFE8-FFEE",
+   "errors": []
+  },
+  {
+   "block": "Halfwidth and Fullwidth Forms",
+   "family": "monospace",
+   "total": 225,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+FF01-FFBE, U+FFC2-FFC7, U+FFCA-FFCF, U+FFD2-FFD7, U+FFDA-FFDC, U+FFE0-FFE6, U+FFE8-FFEE",
+   "errors": []
+  },
+  {
+   "block": "Halfwidth and Fullwidth Forms",
+   "family": "Arial Unicode MS",
+   "total": 225,
+   "drawn": 222,
+   "fonts": {
+    "ArialUnicodeMS": 222
+   },
+   "missing": "U+FF5F-FF60, U+FFA0",
+   "errors": []
+  },
+  {
+   "block": "Mathematical Alphanumeric Symbols",
+   "family": "serif",
+   "total": 996,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1D400-1D454, U+1D456-1D49C, U+1D49E-1D49F, U+1D4A2, U+1D4A5-1D4A6, U+1D4A9-1D4AC, U+1D4AE-1D4B9, U+1D4BB, U+1D4BD-1D4C3, U+1D4C5-1D505, U+1D507-1D50A, U+1D50D-1D514, U+1D516-1D51C, U+1D51E-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D6A5, U+1D6A8-1D7CB, U+1D7CE-1D7FF",
+   "errors": []
+  },
+  {
+   "block": "Mathematical Alphanumeric Symbols",
+   "family": "sans-serif",
+   "total": 996,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1D400-1D454, U+1D456-1D49C, U+1D49E-1D49F, U+1D4A2, U+1D4A5-1D4A6, U+1D4A9-1D4AC, U+1D4AE-1D4B9, U+1D4BB, U+1D4BD-1D4C3, U+1D4C5-1D505, U+1D507-1D50A, U+1D50D-1D514, U+1D516-1D51C, U+1D51E-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D6A5, U+1D6A8-1D7CB, U+1D7CE-1D7FF",
+   "errors": []
+  },
+  {
+   "block": "Mathematical Alphanumeric Symbols",
+   "family": "monospace",
+   "total": 996,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1D400-1D454, U+1D456-1D49C, U+1D49E-1D49F, U+1D4A2, U+1D4A5-1D4A6, U+1D4A9-1D4AC, U+1D4AE-1D4B9, U+1D4BB, U+1D4BD-1D4C3, U+1D4C5-1D505, U+1D507-1D50A, U+1D50D-1D514, U+1D516-1D51C, U+1D51E-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D6A5, U+1D6A8-1D7CB, U+1D7CE-1D7FF",
+   "errors": []
+  },
+  {
+   "block": "Mathematical Alphanumeric Symbols",
+   "family": "Arial Unicode MS",
+   "total": 996,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1D400-1D454, U+1D456-1D49C, U+1D49E-1D49F, U+1D4A2, U+1D4A5-1D4A6, U+1D4A9-1D4AC, U+1D4AE-1D4B9, U+1D4BB, U+1D4BD-1D4C3, U+1D4C5-1D505, U+1D507-1D50A, U+1D50D-1D514, U+1D516-1D51C, U+1D51E-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D6A5, U+1D6A8-1D7CB, U+1D7CE-1D7FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Symbols and Pictographs",
+   "family": "serif",
+   "total": 768,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F300-1F5FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Symbols and Pictographs",
+   "family": "sans-serif",
+   "total": 768,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F300-1F5FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Symbols and Pictographs",
+   "family": "monospace",
+   "total": 768,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F300-1F5FF",
+   "errors": []
+  },
+  {
+   "block": "Miscellaneous Symbols and Pictographs",
+   "family": "Arial Unicode MS",
+   "total": 768,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F300-1F5FF",
+   "errors": []
+  },
+  {
+   "block": "Emoticons",
+   "family": "serif",
+   "total": 80,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F600-1F64F",
+   "errors": []
+  },
+  {
+   "block": "Emoticons",
+   "family": "sans-serif",
+   "total": 80,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F600-1F64F",
+   "errors": []
+  },
+  {
+   "block": "Emoticons",
+   "family": "monospace",
+   "total": 80,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F600-1F64F",
+   "errors": []
+  },
+  {
+   "block": "Emoticons",
+   "family": "Arial Unicode MS",
+   "total": 80,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F600-1F64F",
+   "errors": []
+  },
+  {
+   "block": "Supplemental Symbols and Pictographs",
+   "family": "serif",
+   "total": 254,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F900-1F978, U+1F97A-1F9CB, U+1F9CD-1F9FF",
+   "errors": []
+  },
+  {
+   "block": "Supplemental Symbols and Pictographs",
+   "family": "sans-serif",
+   "total": 254,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F900-1F978, U+1F97A-1F9CB, U+1F9CD-1F9FF",
+   "errors": []
+  },
+  {
+   "block": "Supplemental Symbols and Pictographs",
+   "family": "monospace",
+   "total": 254,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F900-1F978, U+1F97A-1F9CB, U+1F9CD-1F9FF",
+   "errors": []
+  },
+  {
+   "block": "Supplemental Symbols and Pictographs",
+   "family": "Arial Unicode MS",
+   "total": 254,
+   "drawn": 0,
+   "fonts": {},
+   "missing": "U+1F900-1F978, U+1F97A-1F9CB, U+1F9CD-1F9FF",
+   "errors": []
+  }
+ ],
+ "org": "Winter '27 Patch 14.3 / 264.14.3 (API 68.0, instance USA1044)",
+ "when": "2026-12-08T07:41:18+00:00"
+}
