@@ -1,7 +1,7 @@
 <!--topdfcanary
 {
-  "title": "Arial Unicode MS: the embedded font is version 1.01 (50,377 glyphs)",
-  "notes": "Identifies the font Salesforce uses for extended characters by the glyph count of the embedded file (a subset keeps the original count). 1.01 has 50,377 glyphs, 0.84 has 51,180. A fail means the font was swapped. https://en.wikipedia.org/wiki/Arial_Unicode_MS",
+  "title": "Arial Unicode MS: the embedded font is the same build (head modified 2009-04-14T17:15:24)",
+  "notes": "Identifies the font Salesforce uses for extended characters by the head table's modified date, which both engines copy into the embedded subset. Until 2026-12-08 this case used the glyph count (50,377 = version 1.01; 0.84 has 51,180): Flying Saucer's subset keeps every glyph slot (empty except the ones used), but the accessible engine renumbers to only the glyphs used (12 here), so the count no longer identifies it. Both engines' subsets have the same head dates and identical outlines for the glyphs used (checked 2026-12-08). A fail means the font was swapped. https://en.wikipedia.org/wiki/Arial_Unicode_MS",
   "expect": {
     "ok": true,
     "fonts_include": [
@@ -18,7 +18,7 @@
       {
         "type": "embedded_font",
         "name": "ArialUnicodeMS",
-        "glyphs": 50377
+        "head_modified": "2009-04-14T17:15:24"
       }
     ],
     "sentinel": [

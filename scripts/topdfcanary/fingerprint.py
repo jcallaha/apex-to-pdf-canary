@@ -31,7 +31,9 @@ Check types (coordinates are inches from the top-left corner of the page):
    "left_in": [lo, hi], "top_in": [lo, hi],
    "page": n, "mode": "all"|"any"}                             # word edges: left/right, top/bottom
   {"type": "tagged"}                                           # StructTreeRoot + MarkInfo/Marked
-  {"type": "embedded_font", "name": re, "glyphs": n}           # glyph count (maxp) of the embedded font file
+  {"type": "embedded_font", "name": re, "glyphs": n, "head_modified": iso}
+                                                               # glyph count (maxp) and/or head.modified date
+                                                               # of the embedded font file
   {"type": "producer"}                                         # report only: classify the PDF library
   {"type": "font", "name": re, "present": true|false}          # any /BaseFont on any page matches
   {"type": "catalog", "key": "Lang", "pattern": re}            # document catalog entry, e.g. /Lang
@@ -68,6 +70,7 @@ Results: pass | fail | inconclusive (render failed or a sentinel did not hold) |
 """
 from __future__ import annotations
 
+import datetime as dt
 import html
 import json
 import re
@@ -213,6 +216,18 @@ def _glyph_count(ttf: bytes) -> int | None:
         tag, _, off, _ = struct.unpack(">4sIII", ttf[12 + 16 * i:28 + 16 * i])
         if tag == b"maxp":
             return struct.unpack(">H", ttf[off + 4:off + 6])[0]
+    return None
+
+
+def _head_modified(ttf: bytes) -> str | None:
+    """The 'modified' date of the head table (UTC, ISO). Subsetters copy head, so it identifies the font
+    build even when the embedded file keeps only the glyphs used (the accessible engine renumbers them)."""
+    import struct
+    for i in range(struct.unpack(">H", ttf[4:6])[0]):
+        tag, _, off, _ = struct.unpack(">4sIII", ttf[12 + 16 * i:28 + 16 * i])
+        if tag == b"head":
+            secs = struct.unpack(">q", ttf[off + 28:off + 36])[0]
+            return (dt.datetime(1904, 1, 1) + dt.timedelta(seconds=secs)).isoformat()
     return None
 
 
@@ -382,9 +397,10 @@ def run_check(chk: dict, ev: Evidence) -> tuple[bool, str]:
                 if ff is None:
                     continue
                 data = ff.get_object().get_data()
-                n = _glyph_count(data)
-                found.append(f"{base.lstrip('/')} has {n} glyphs")
-                if n == chk["glyphs"]:
+                n, mod = _glyph_count(data), _head_modified(data)
+                found.append(f"{base.lstrip('/')} has {n} glyphs, head modified {mod}")
+                if ("glyphs" not in chk or n == chk["glyphs"]) and \
+                        ("head_modified" not in chk or mod == chk["head_modified"]):
                     return True, found[-1]
             if found:
                 break
