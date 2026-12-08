@@ -1,0 +1,47 @@
+PROBE h5-article <article>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-aside <aside>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-footer <footer>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-header <header>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-nav <nav>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-section <section>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-main <main>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-hgroup <hgroup>
+
+CTRL control
+
+BEFORE TARGET AFTER

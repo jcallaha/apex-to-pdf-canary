@@ -1,0 +1,6 @@
+PW-02 file inserted in the same transaction
+
+
+
+
+TXFILE: left = inserted this transaction (red), right = committed earlier (blue).

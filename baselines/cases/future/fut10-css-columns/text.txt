@@ -1,0 +1,45 @@
+FUT-10 columns
+
+
+
+
+        COLW01
+        COLW02
+        COLW03
+        COLW04
+        COLW05
+        COLW06
+        COLW07
+        COLW08
+        COLW09
+        COLW10
+        COLW11
+        COLW12
+        COLW13
+        COLW14
+        COLW15
+        COLW16
+        COLW17
+        COLW18
+        COLW19
+        COLW20
+        COLW21
+        COLW22
+        COLW23
+        COLW24
+        COLW25
+        COLW26
+        COLW27
+        COLW28
+        COLW29
+        COLW30
+        COLW31
+        COLW32
+        COLW33
+        COLW34
+        COLW35
+        COLW36
+        COLW37
+        COLW38
+        COLW39
+        COLW40

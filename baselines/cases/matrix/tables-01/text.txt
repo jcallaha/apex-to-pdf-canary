@@ -1,0 +1,50 @@
+PROBE tb-table <table> / <tr> / <td>
+
+CTRL control
+
+BEFORE
+TARGET CELLB
+AFTER
+
+PROBE tb-th <th>
+
+CTRL control
+
+BEFORE
+TARGET
+AFTER
+
+PROBE tb-caption <caption>
+
+CTRL control
+
+BEFORE
+                             TARGET
+CELLB
+AFTER
+
+PROBE tb-sections <thead> / <tfoot> / <tbody>
+
+CTRL control
+
+BEFORE
+TARGET
+BODYROW
+FOOT
+AFTER
+
+PROBE tb-col <col>
+
+CTRL control
+
+BEFORE
+TARGET               CELLB
+AFTER
+
+PROBE tb-colgroup <colgroup>
+
+CTRL control
+
+BEFORE
+TARGET                         CELLB
+AFTER

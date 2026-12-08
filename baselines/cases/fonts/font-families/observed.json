@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "error": null,
+  "pdfHeader": "%PDF-1.4",
+  "pageCount": 1,
+  "pageSizes": [
+    {
+      "size": [
+        612.0,
+        792.0,
+        0
+      ],
+      "count": 1
+    }
+  ],
+  "fonts": [
+    "ArialUnicodeMS (Type0)",
+    "Courier (Type1)",
+    "Courier-Bold (Type1)",
+    "Courier-BoldOblique (Type1)",
+    "Courier-Oblique (Type1)",
+    "Helvetica (Type1)",
+    "Helvetica-Bold (Type1)",
+    "Helvetica-BoldOblique (Type1)",
+    "Helvetica-Oblique (Type1)",
+    "Times-Bold (Type1)",
+    "Times-BoldItalic (Type1)",
+    "Times-Italic (Type1)",
+    "Times-Roman (Type1)"
+  ],
+  "imageXObjects": 0,
+  "links": [],
+  "linkCount": 0,
+  "outline": [],
+  "info": {
+    "Producer": "iText 2.0.8 (by lowagie.com)"
+  },
+  "encrypted": false
+}

@@ -1,0 +1,3071 @@
+{
+  "estimate": {
+    "summary": "Behaves like Flying Saucer R8 (2009-04) or later, but older than 9.0.0 (2012-07).",
+    "lower": "R8",
+    "upper": "9.0.0",
+    "outOfOrder": [
+      "PM-05"
+    ]
+  },
+  "changes": [],
+  "futurePassing": [],
+  "enginePassing": [],
+  "ideaPassing": [],
+  "quirksGone": [],
+  "knownIssuePassing": [
+    "KI-03",
+    "KI-04",
+    "KI-05",
+    "KI-06"
+  ],
+  "regressionPassing": [
+    "RG-01",
+    "RG-02",
+    "RG-03",
+    "RG-04",
+    "RG-05",
+    "RG-06",
+    "RG-P01",
+    "RG-P02",
+    "RG-P03",
+    "RG-P04",
+    "RG-P05",
+    "RG-P06",
+    "RG-P07",
+    "RG-P08"
+  ],
+  "cases": [
+    {
+      "id": "AX-01",
+      "case": "accessibility/ax01-headings",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Headings h1 to h6 become H1 to H6 structure elements",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /AX01/ found",
+        "no: 0 /H1 element(s) (tags seen: none)",
+        "no: 0 /H2 element(s) (tags seen: none)",
+        "no: 0 /H3 element(s) (tags seen: none)",
+        "no: 0 /H4 element(s) (tags seen: none)",
+        "no: 0 /H5 element(s) (tags seen: none)",
+        "no: 0 /H6 element(s) (tags seen: none)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AX-02",
+      "case": "accessibility/ax02-lists",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Ordered and unordered lists become L / LI / Lbl / LBody",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /AX02/ found",
+        "no: 0 /L element(s) (tags seen: none)",
+        "no: 0 /LI element(s) (tags seen: none)",
+        "no: 0 /LBody element(s) (tags seen: none)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AX-03",
+      "case": "accessibility/ax03-table-scope",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Table header cells are TH with Scope Column / Row",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /AX03/ found",
+        "no: 0 /Table element(s) (tags seen: none)",
+        "no: 0 /TH element(s) (tags seen: none)",
+        "no: 0 /TD element(s) (tags seen: none)",
+        "no: 0 /TH with /Scope /Column/ (values: none)",
+        "no: 0 /TH with /Scope /Row/ (values: none)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AX-04",
+      "case": "accessibility/ax04-link-tags",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "External and internal links get Link structure elements",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /AX04/ found",
+        "no: 0 /Link element(s) (tags seen: none)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AX-05",
+      "case": "accessibility/ax05-image-alt",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "An image's alt attribute becomes /Alt on its Figure",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /AX05/ found",
+        "no: 0 /Figure element(s) (tags seen: none)",
+        "no: /Alt texts: none"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AX-06",
+      "case": "accessibility/ax06-empty-and-decorative-alt",
+      "kind": "inventory",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Images with empty, missing, role=presentation and aria-hidden alt: which become Figures",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /AX06/ found",
+        "0 /Figure element(s) (tags seen: none)",
+        "/Alt texts: none"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AX-07",
+      "case": "accessibility/ax07-lang-page",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "The html lang attribute becomes the catalog /Lang",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /AX07/ found",
+        "no: /Lang = ''"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AX-08",
+      "case": "accessibility/ax08-lang-elements",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "lang on an element becomes /Lang on its structure element",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /AX08/ found",
+        "no: 0 elements with /Lang /(?i)^de/ (values: none)",
+        "no: 0 elements with /Lang /(?i)^es/ (values: none)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AX-09",
+      "case": "accessibility/ax09-order-floats",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Reading order follows the HTML when a float moves content to the right",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /AX09/ found",
+        "no: /Alt order: none"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AX-10",
+      "case": "accessibility/ax10-order-absolute",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Reading order follows the HTML when absolute positioning draws content first",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /AX10/ found",
+        "no: /Alt order: none"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AX-11",
+      "case": "accessibility/ax11-order-columns",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Reading order goes down the first column before the second (floated columns)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /AX11/ found",
+        "no: /Alt order: none"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AX-12",
+      "case": "accessibility/ax12-pdfua-metadata",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "The PDF claims PDF/UA-1 in its XMP metadata and shows the title in the viewer",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /AX12/ found",
+        "no: MarkInfo/Marked=False, StructTreeRoot=False",
+        "no: XMP /<pdfuaid:part>1</pdfuaid:part>/: no XMP metadata",
+        "no: /ViewerPreferences = ''"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "DP-01",
+      "case": "accessibility/dp01-title",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "The title element becomes the PDF Title",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /DP01/ found",
+        "no: Title = ''"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "DP-02",
+      "case": "accessibility/dp02-subject-keywords-author",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "meta subject, keywords and author fill the PDF document properties",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /DP02/ found",
+        "no: Subject = ''",
+        "no: Keywords = ''",
+        "no: Author = ''"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "DP-03",
+      "case": "accessibility/dp03-no-title",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "With no title element the PDF Title is the 'Generated PDF' default",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /DP03/ found",
+        "no: Title = ''"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "DP-04",
+      "case": "accessibility/dp04-non-ascii-title",
+      "kind": "accessibility",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "A non-ASCII title survives into the PDF Title and the XMP dc:title",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /DP04/ found",
+        "no: Title = ''",
+        "no: XMP /Zürich – 東京 – Ελληνικά/: no XMP metadata"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-01",
+      "case": "fingerprint/fp01-pdf-producer",
+      "kind": "report",
+      "since": "",
+      "date": "",
+      "guess": "blank or a Salesforce string",
+      "title": "PDF Producer field names the PDF library",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /PRODUCERCHECK/ found",
+        "Producer = 'iText 2.0.8 (by lowagie.com)': iText 2.0.x: Flying Saucer R8 era (2008 to 2011)"
+      ],
+      "value": "iText 2.0.8 (by lowagie.com)",
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-02",
+      "case": "fingerprint/fp02-running-header-paginate",
+      "kind": "fingerprint",
+      "since": "R8",
+      "date": "2009-04",
+      "guess": "pass",
+      "title": "Running header and -fs-table-paginate header repeat",
+      "result": "pass",
+      "details": [
+        "sentinel ok: 4 page(s)",
+        "ok: text /RUNHEAD/ found 4x (need 2)",
+        "ok: text /THEADREPEAT/ found 4x (need 2)"
+      ],
+      "value": null,
+      "ideas": [
+        {
+          "url": "https://ideas.salesforce.com/s/idea/a0B8W00000GddVmUAJ",
+          "title": "PDF rendering and Flying Saucer library",
+          "status": "Open / Submitted",
+          "points": 350,
+          "checked": "2026-12-06"
+        }
+      ],
+      "known_issues": []
+    },
+    {
+      "id": "FP-03",
+      "case": "fingerprint/fp03-last-child",
+      "kind": "fingerprint",
+      "since": "9.0.0",
+      "date": "2012-07",
+      "guess": "pass",
+      "title": ":last-child selector",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /FIRSTITEM/ found",
+        "no: text /LASTCHILD/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-04",
+      "case": "fingerprint/fp04-nth-child-odd",
+      "kind": "fingerprint",
+      "since": "9.0.2",
+      "date": "2013-04",
+      "guess": "fail",
+      "title": ":nth-child(odd)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /NTHEVEN2/ found",
+        "no: text /NTHODD/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-05",
+      "case": "fingerprint/fp05-nth-child-formula",
+      "kind": "fingerprint",
+      "since": "9.0.2",
+      "date": "2013-04",
+      "guess": "fail",
+      "title": ":nth-child(3n+1)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /SENTINEL/ found",
+        "no: text /NTHA/ found",
+        "ok: text /NTHB/ found 3x (need 3)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-06",
+      "case": "fingerprint/fp06-quotes",
+      "kind": "fingerprint",
+      "since": "9.0.0",
+      "date": "2012-07",
+      "guess": "unknown",
+      "title": "quotes property with <q>",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /QUOTED/ found",
+        "no: text /«\\s*QUOTED\\s*»/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-07",
+      "case": "fingerprint/fp07-background-size",
+      "kind": "fingerprint",
+      "since": "9.0.0",
+      "date": "2012-07",
+      "guess": "unknown",
+      "title": "background-size: 100% 100% stretches a background image",
+      "result": "fail",
+      "details": [
+        "sentinel ok: pixel at (1.2, 1.2) in = #dc2828 (#dc2828 wanted)",
+        "no: pixel at (2.5, 1.5) in = #ffffff (#dc2828 wanted)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-08",
+      "case": "fingerprint/fp08-first-letter-transform",
+      "kind": "fingerprint",
+      "since": "9.0.2",
+      "date": "2013-04",
+      "guess": "fail",
+      "title": "text-transform inside :first-letter",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /(?i)x\\s?ylophone/ found",
+        "no: text /X\\s?ylophone/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-09",
+      "case": "fingerprint/fp09-tab-size",
+      "kind": "fingerprint",
+      "since": "9.0.2",
+      "date": "2013-04",
+      "guess": "fail",
+      "title": "tab-size: 16 in a pre block",
+      "result": "fail",
+      "details": [
+        "sentinel ok: 1 word(s) /TABMARK/ at x 1.08 to 1.67 in",
+        "no: 1 word(s) /TABMARK/ at x 1.08 to 1.67 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-10",
+      "case": "fingerprint/fp10-lower-latin-past-z",
+      "kind": "fingerprint",
+      "since": "9.0.7",
+      "date": "2014-10",
+      "guess": "fail",
+      "title": "lower-latin list markers past 26",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /LATIN28/ found",
+        "no: text /z\\.\\s*LATIN26/ not found",
+        "ok: text /aa\\.\\s*LATIN27/ found",
+        "no: text /@/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-11",
+      "case": "fingerprint/fp11-border-radius",
+      "kind": "fingerprint",
+      "since": "9.1.0",
+      "date": "2016-10",
+      "guess": "fail",
+      "title": "border-radius rounds a filled box",
+      "result": "fail",
+      "details": [
+        "sentinel ok: pixel at (2.0, 1.5) in = #2850dc (#2850dc wanted)",
+        "no: pixel at (1.04, 1.04) in = #2850dc (#ffffff wanted)"
+      ],
+      "value": null,
+      "ideas": [
+        {
+          "url": "https://ideas.salesforce.com/s/idea/a0B8W00000GdbAoUAJ",
+          "title": "CSS3 & Webkit Support in PDF Renderer",
+          "status": "Open / Submitted",
+          "points": 350,
+          "checked": "2026-12-06"
+        }
+      ],
+      "known_issues": []
+    },
+    {
+      "id": "FP-12",
+      "case": "fingerprint/fp12-ol-start",
+      "kind": "fingerprint",
+      "since": "9.0.8",
+      "date": "2015-09",
+      "guess": "fail",
+      "title": "<ol start=5>",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /STARTITEM/ found",
+        "no: text /5\\.\\s*STARTITEM/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-13",
+      "case": "fingerprint/fp13-url-line-breaks",
+      "kind": "fingerprint",
+      "since": "9.0.7",
+      "date": "2014-10",
+      "guess": "fail",
+      "title": "Long URL wraps at slashes",
+      "result": "fail",
+      "details": [
+        "sentinel ok: 1 word(s) /URLEND|gggg/ at x 1.00 to 8.07 in",
+        "no: 1 word(s) /example|aaaa|bbbb|cccc|dddd|eeee|ffff|gggg|URLEND/ at x 1.00 to 8.07 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-14",
+      "case": "fingerprint/fp14-synthetic-bold-outline",
+      "kind": "fingerprint",
+      "since": "9.0.8",
+      "date": "2015-09",
+      "guess": "unknown",
+      "title": "Synthetic bold has no black outline",
+      "result": "fail",
+      "details": [
+        "sentinel ok: 0.0920 of region near #ff0000",
+        "ok: 0.0000 of region near #000000",
+        "no: #ff0000 coverage ratio 1.00 (need >= 1.2)"
+      ],
+      "value": null,
+      "ideas": [
+        {
+          "url": "https://ideas.salesforce.com/s/idea/a0B8W00000GdjLRUAZ",
+          "title": "Arial Unicode MS - Bold in PDF",
+          "status": "Open / Submitted",
+          "points": 2350,
+          "checked": "2026-12-06"
+        }
+      ],
+      "known_issues": []
+    },
+    {
+      "id": "FP-15",
+      "case": "fingerprint/fp15-justify-br",
+      "kind": "fingerprint",
+      "since": "9.1.0",
+      "date": "2016-10",
+      "guess": "unknown",
+      "title": "text-align: justify does not stretch a line ended by <br>",
+      "result": "fail",
+      "details": [
+        "sentinel ok: 1 word(s) /BRLINEEND/ at x 3.84 to 5.00 in",
+        "no: 1 word(s) /BRLINEEND/ at x 3.84 to 5.00 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-16",
+      "case": "fingerprint/fp16-box-sizing",
+      "kind": "fingerprint",
+      "since": "9.1.14",
+      "date": "2018-07",
+      "guess": "unknown",
+      "title": "box-sizing: border-box",
+      "result": "fail",
+      "details": [
+        "sentinel ok: pixel at (2.0, 1.6) in = #fac800 (#fac800 wanted)",
+        "no: pixel at (3.6, 1.6) in = #fac800 (#ffffff wanted)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-17",
+      "case": "fingerprint/fp17-collapse-paginated-table",
+      "kind": "fingerprint",
+      "since": "9.1.17",
+      "date": "2018-12",
+      "guess": "fail",
+      "title": "border-collapse honoured on a paginated table",
+      "result": "fail",
+      "details": [
+        "sentinel ok: pixel at (2.0, 1.45) in = #fac800 (#fac800 wanted)",
+        "no: pixel at (1.15, 1.45) in = #ffffff (#fac800 wanted)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-18",
+      "case": "fingerprint/fp18-page-size-b5",
+      "kind": "fingerprint",
+      "since": "9.4.0",
+      "date": "2023-12",
+      "guess": "fail",
+      "title": "@page size: B5",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /B5PAGE/ found",
+        "no: page 612.0 x 792.0 pt (want 498.9 x 708.7)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-19",
+      "case": "fingerprint/fp19-td-float",
+      "kind": "fingerprint",
+      "since": "9.6.1",
+      "date": "2024-03",
+      "guess": "unknown",
+      "title": "float on table cells is ignored",
+      "result": "inconclusive",
+      "details": [
+        "no PDF: UNKNOWN_EXCEPTION: PDF generation failed.  Check the page markup is valid."
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-20",
+      "case": "fingerprint/fp20-page-size-three-values",
+      "kind": "fingerprint",
+      "since": "9.9.3",
+      "date": "2024-09",
+      "guess": "fail",
+      "title": "@page size with three values",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /THREEVALUES/ found",
+        "no: page 612.0 x 792.0 pt (want 141.7 x 283.5)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FP-21",
+      "case": "fingerprint/fp21-bookmark-level",
+      "kind": "fingerprint",
+      "since": "9.1.1",
+      "date": "2016-11",
+      "guess": "fail",
+      "title": "bookmark-level builds a PDF outline",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /BMCHAPTWO/ found",
+        "no: 0 outline entries []"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AUMS-01",
+      "case": "fonts/aums-01-font-identity",
+      "kind": "font",
+      "since": "1.01",
+      "date": "font",
+      "guess": "pass",
+      "title": "Arial Unicode MS: the embedded font is version 1.01 (50,377 glyphs)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /FONTID/ found",
+        "ok: EALJDC+ArialUnicodeMS has 50377 glyphs"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "AUMS-02",
+      "case": "fonts/aums-02-unicode-coverage",
+      "kind": "font",
+      "since": "1.01",
+      "date": "font",
+      "guess": "pass",
+      "title": "Arial Unicode MS: no glyphs for scripts added after Unicode 2.1",
+      "result": "pass",
+      "details": [
+        "sentinel ok: 0.0524 of region near #ff0000",
+        "sentinel ok: 0.0341 of region near #ff0000",
+        "sentinel ok: 0.0432 of region near #ff0000",
+        "ok: 0.0000 of region near #ff0000",
+        "ok: 0.0000 of region near #ff0000",
+        "ok: 0.0000 of region near #ff0000",
+        "ok: 0.0000 of region near #ff0000",
+        "ok: 0.0000 of region near #ff0000",
+        "ok: 0.0000 of region near #ff0000",
+        "ok: 0.0000 of region near #ff0000",
+        "ok: 0.0000 of region near #ff0000",
+        "ok: 0.0000 of region near #ff0000"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FI-08",
+      "case": "fonts/inventory-arial-unicode-ms",
+      "kind": "inventory",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Font inventory: font-family 'Arial Unicode MS'",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /FI08/ found",
+        "fonts: ArialUnicodeMS (Type0, embedded, subset)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FI-04",
+      "case": "fonts/inventory-arial",
+      "kind": "inventory",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Font inventory: font-family Arial",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /FI04/ found",
+        "fonts: Times-Roman (Type1, not embedded)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FI-07",
+      "case": "fonts/inventory-courier",
+      "kind": "inventory",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Font inventory: font-family Courier",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /FI07/ found",
+        "fonts: Courier (Type1, not embedded)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FI-05",
+      "case": "fonts/inventory-helvetica",
+      "kind": "inventory",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Font inventory: font-family Helvetica",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /FI05/ found",
+        "fonts: Times-Roman (Type1, not embedded)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FI-03",
+      "case": "fonts/inventory-monospace",
+      "kind": "inventory",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Font inventory: font-family monospace",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /FI03/ found",
+        "fonts: Courier (Type1, not embedded)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FI-10",
+      "case": "fonts/inventory-sans-serif-bold-italic",
+      "kind": "inventory",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Font inventory: font-family sans-serif",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /FI10/ found",
+        "fonts: Helvetica-BoldOblique (Type1, not embedded)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FI-02",
+      "case": "fonts/inventory-sans-serif",
+      "kind": "inventory",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Font inventory: font-family sans-serif",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /FI02/ found",
+        "fonts: Helvetica (Type1, not embedded)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FI-01",
+      "case": "fonts/inventory-serif",
+      "kind": "inventory",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Font inventory: font-family serif",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /FI01/ found",
+        "fonts: Times-Roman (Type1, not embedded)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FI-06",
+      "case": "fonts/inventory-times-new-roman",
+      "kind": "inventory",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Font inventory: font-family 'Times New Roman'",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /FI06/ found",
+        "fonts: Times-Roman (Type1, not embedded)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FI-09",
+      "case": "fonts/inventory-unknown-family",
+      "kind": "inventory",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Font inventory: font-family NoSuchFontFamily",
+      "result": "info",
+      "details": [
+        "sentinel ok: text /FI09/ found",
+        "fonts: Times-Roman (Type1, not embedded)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "ENG-01",
+      "case": "future/eng01-break-before-page",
+      "kind": "engine-change",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "break-before: page (css-break-3 name)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /EB1/ found",
+        "sentinel ok: text /EB2/ found",
+        "no: page 2: text /EB2/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "ENG-02",
+      "case": "future/eng02-break-inside-avoid",
+      "kind": "engine-change",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "break-inside: avoid (css-break-3 name)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /SPACER/ found",
+        "sentinel ok: text /BIBOT/ found",
+        "no: page 2: text /BITOP/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "ENG-03",
+      "case": "future/eng03-page-blank",
+      "kind": "engine-change",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "@page :blank selector",
+      "result": "inconclusive",
+      "details": [
+        "SENTINEL FAILED: 2 page(s)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "ENG-04",
+      "case": "future/eng04-page-nth",
+      "kind": "engine-change",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "@page :nth(2) selector",
+      "result": "fail",
+      "details": [
+        "sentinel ok: page 2: text /NTHP2/ found",
+        "no: 1 word(s) /^NTHP2$/ at x 0.75 to 1.30 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "ENG-05",
+      "case": "future/eng05-string-set",
+      "kind": "engine-change",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "string-set and string() running headers",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /STRCHAPTER/ found",
+        "no: text /STRCHAPTER/ found 1x (need 2)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "ENG-06",
+      "case": "future/eng06-footnote",
+      "kind": "engine-change",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "float: footnote",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /FNTEXT/ found",
+        "sentinel ok: text /FNBODY/ found",
+        "no: 1 word(s) /^FNTEXT$/ at x 1.44 to 2.09 in, y 0.97 to 1.13 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "ENG-07",
+      "case": "future/eng07-box-decoration-clone",
+      "kind": "engine-change",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "box-decoration-break: clone redraws borders at a page break",
+      "result": "fail",
+      "details": [
+        "sentinel ok: pixel at (0.78, 5.0) in = #dc2828 (#dc2828 wanted)",
+        "sentinel ok: 2 page(s)",
+        "no: 0.0000 of region near #dc2828"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "ENG-08",
+      "case": "future/eng08-bleed-marks",
+      "kind": "engine-change",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "@page bleed and crop marks",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /BLEEDTEXT/ found",
+        "no: page 288.0 x 432.0 pt (want 324.0 x 468.0)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "ENG-09",
+      "case": "future/eng09-target-text",
+      "kind": "engine-change",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "target-text() copies a heading into a TOC",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /TTCHAPTER/ found",
+        "no: text /TTCHAPTER/ found 1x (need 2)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-01",
+      "case": "future/fut01-word-break-break-all",
+      "kind": "future",
+      "since": "9.11.0",
+      "date": "2024-11",
+      "guess": "fail",
+      "title": "word-break: break-all",
+      "result": "fail",
+      "details": [
+        "sentinel ok: 1 word(s) /BREAKALL/ at x 1.00 to 8.53 in",
+        "no: 1 word(s) /BREAKALL|xxx/ at x 1.00 to 8.53 in"
+      ],
+      "value": null,
+      "ideas": [
+        {
+          "url": "https://ideas.salesforce.com/s/idea/a0BHp000016Kpp1MAC",
+          "title": "Cant wrap long text with no whitespaces in VF page",
+          "status": "Open / Submitted",
+          "points": 30,
+          "checked": "2026-12-06"
+        }
+      ],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-02",
+      "case": "future/fut02-letter-spacing",
+      "kind": "future",
+      "since": "10.5.0",
+      "date": "2026-08",
+      "guess": "fail",
+      "title": "letter-spacing",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /SPACINGLABEL/ found",
+        "no: no word matching /^B$/"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-03",
+      "case": "future/fut03-inline-element-in-word",
+      "kind": "future",
+      "since": "10.8.0",
+      "date": "2026-11",
+      "guess": "fail",
+      "title": "No line break where an inline element starts inside a word",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /SPLIT/ found",
+        "sentinel ok: text /TAIL/ found",
+        "no: text /SPLITWORDTAIL/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-04",
+      "case": "future/fut04-opacity",
+      "kind": "future",
+      "since": "9.12.0",
+      "date": "2025-04",
+      "guess": "fail",
+      "title": "opacity: 0.5",
+      "result": "fail",
+      "details": [
+        "sentinel ok: pixel at (2.0, 1.5) in = #000000 (not #ffffff wanted)",
+        "no: pixel at (2.0, 1.5) in = #000000 (#808080 wanted)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-05",
+      "case": "future/fut05-rgba",
+      "kind": "future",
+      "since": "9.12.0",
+      "date": "2025-04",
+      "guess": "fail",
+      "title": "rgba() background colour",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /RGBA/ found",
+        "no: pixel at (2.0, 1.7) in = #ffffff (#808080 wanted)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-06",
+      "case": "future/fut06-svg-img",
+      "kind": "future",
+      "since": "9.13.0",
+      "date": "2025-06",
+      "guess": "fail",
+      "title": "SVG image via <img>",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /SVGIMG/ found",
+        "no: pixel at (1.5, 1.5) in = #c4c3c3 (#dc2828 wanted)",
+        "no: pixel at (2.5, 1.5) in = #c4c3c3 (#28a03c wanted)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-07",
+      "case": "future/fut07-lower-greek",
+      "kind": "future",
+      "since": "9.13.0",
+      "date": "2025-06",
+      "guess": "fail",
+      "title": "lower-greek list markers",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /GREEK3/ found",
+        "no: text /α\\.?\\s*GREEK1/ not found",
+        "no: text /β\\.?\\s*GREEK2/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-08",
+      "case": "future/fut08-producer-flying-saucer",
+      "kind": "future",
+      "since": "10.0.3",
+      "date": "2025-10",
+      "guess": "fail",
+      "title": "Producer field names Flying Saucer",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /PRODUCERFS/ found",
+        "no: Producer = 'iText 2.0.8 (by lowagie.com)'"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-09",
+      "case": "future/fut09-text-underline-offset",
+      "kind": "future",
+      "since": "10.0.7",
+      "date": "2026-02",
+      "guess": "fail",
+      "title": "text-underline-offset",
+      "result": "fail",
+      "details": [
+        "sentinel ok: 0.1836 of region near #ff0000",
+        "no: 0.0000 of region near #ff0000"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-10",
+      "case": "future/fut10-css-columns",
+      "kind": "future",
+      "since": "10.3.0",
+      "date": "2026-06",
+      "guess": "fail",
+      "title": "CSS columns",
+      "result": "fail",
+      "details": [
+        "sentinel ok: 1 word(s) /COLW01/ at x 1.00 to 1.57 in",
+        "no: 40 word(s) /^COLW\\d+$/ at x 1.00 to 1.57 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-11",
+      "case": "future/fut11-has-selector",
+      "kind": "future",
+      "since": "10.3.0",
+      "date": "2026-06",
+      "guess": "fail",
+      "title": ":has() selector",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /HASSENTINEL/ found",
+        "no: text /HASMARK/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-12",
+      "case": "future/fut12-transform",
+      "kind": "future",
+      "since": "10.4.0",
+      "date": "2026-07",
+      "guess": "fail",
+      "title": "transform: rotate(90deg)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /TRANSFORM/ found",
+        "no: pixel at (1.2, 1.25) in = #dc2828 (#ffffff wanted)",
+        "no: pixel at (2.5, 2.5) in = #ffffff (#dc2828 wanted)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-13",
+      "case": "future/fut13-inline-svg",
+      "kind": "future",
+      "since": "10.4.0",
+      "date": "2026-07",
+      "guess": "fail",
+      "title": "Inline <svg> element",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /INLINESVG/ found",
+        "no: pixel at (1.3, 1.3) in = #ffffff (#dc2828 wanted)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-14",
+      "case": "future/fut14-tagged-pdf",
+      "kind": "future",
+      "since": "10.5.0",
+      "date": "2026-08",
+      "guess": "fail",
+      "title": "Tagged PDF (structure tree)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /TAGGEDHEADING/ found",
+        "no: MarkInfo/Marked=False, StructTreeRoot=False"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-15",
+      "case": "future/fut15-details-summary",
+      "kind": "future",
+      "since": "10.6.0",
+      "date": "2026-10",
+      "guess": "fail",
+      "title": "Closed <details> hides its body",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /DETAILSSUMMARY/ found",
+        "no: text /DETAILSBODY/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "FUT-16",
+      "case": "future/fut16-zero-width-space",
+      "kind": "future",
+      "since": "10.8.0",
+      "date": "2026-11",
+      "guess": "fail",
+      "title": "Line break after a zero-width space",
+      "result": "fail",
+      "details": [
+        "sentinel ok: 1 word(s) /ZWSTART/ at x 1.00 to 8.50 in",
+        "no: 1 word(s) /ZW|abcdefghij/ at x 1.00 to 8.50 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-06",
+      "case": "i18n/coverage-arabic",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Arabic draws and copies out as the same text (sans-serif)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC06/ found",
+        "no: text /العربية/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-18",
+      "case": "i18n/coverage-aums-arabic",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Arabic draws and copies out as the same text (Arial Unicode MS)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC18/ found",
+        "no: text /العربية/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-21",
+      "case": "i18n/coverage-aums-cjk",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: CJK ideographs draws and copies out as the same text (Arial Unicode MS)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /UC21/ found",
+        "ok: text /中文漢字/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-16",
+      "case": "i18n/coverage-aums-cyrillic",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Cyrillic draws and copies out as the same text (Arial Unicode MS)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /UC16/ found",
+        "ok: text /Русский\\s*язык/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-19",
+      "case": "i18n/coverage-aums-devanagari",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Devanagari draws and copies out as the same text (Arial Unicode MS)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /UC19/ found",
+        "ok: text /हिन्दी/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-15",
+      "case": "i18n/coverage-aums-greek",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Greek draws and copies out as the same text (Arial Unicode MS)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /UC15/ found",
+        "ok: text /Ελληνικά\\s*αβγδε/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-22",
+      "case": "i18n/coverage-aums-hangul",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Hangul draws and copies out as the same text (Arial Unicode MS)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /UC22/ found",
+        "ok: text /한국어/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-17",
+      "case": "i18n/coverage-aums-hebrew",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Hebrew draws and copies out as the same text (Arial Unicode MS)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC17/ found",
+        "no: text /עברית/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-23",
+      "case": "i18n/coverage-aums-kana",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Hiragana and Katakana draws and copies out as the same text (Arial Unicode MS)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /UC23/ found",
+        "ok: text /ひらがな\\s*カタカナ/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-13",
+      "case": "i18n/coverage-aums-latin-1",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Latin-1 draws and copies out as the same text (Arial Unicode MS)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /UC13/ found",
+        "ok: text /ÀÉÎÕÜ\\s*àéîõü\\s*ß\\s*ñ\\s*ç/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-14",
+      "case": "i18n/coverage-aums-latin-ext-a",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Latin Extended-A draws and copies out as the same text (Arial Unicode MS)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /UC14/ found",
+        "ok: text /őłčšžĞış\\s*ŁĆŹ/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-24",
+      "case": "i18n/coverage-aums-symbols",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Arrows, maths and currency draws and copies out as the same text (Arial Unicode MS)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC24/ found",
+        "no: text /→\\s*⇒\\s*∑\\s*∞\\s*≠\\s*€\\s*£\\s*¥\\s*₹/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-20",
+      "case": "i18n/coverage-aums-thai",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Thai draws and copies out as the same text (Arial Unicode MS)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /UC20/ found",
+        "ok: text /ภาษาไทย/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-09",
+      "case": "i18n/coverage-cjk",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: CJK ideographs draws and copies out as the same text (sans-serif)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC09/ found",
+        "no: text /中文漢字/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-04",
+      "case": "i18n/coverage-cyrillic",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Cyrillic draws and copies out as the same text (sans-serif)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC04/ found",
+        "no: text /Русский\\s*язык/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-07",
+      "case": "i18n/coverage-devanagari",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Devanagari draws and copies out as the same text (sans-serif)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC07/ found",
+        "no: text /हिन्दी/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-03",
+      "case": "i18n/coverage-greek",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Greek draws and copies out as the same text (sans-serif)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC03/ found",
+        "no: text /Ελληνικά\\s*αβγδε/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-10",
+      "case": "i18n/coverage-hangul",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Hangul draws and copies out as the same text (sans-serif)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC10/ found",
+        "no: text /한국어/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-05",
+      "case": "i18n/coverage-hebrew",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Hebrew draws and copies out as the same text (sans-serif)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC05/ found",
+        "no: text /עברית/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-11",
+      "case": "i18n/coverage-kana",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Hiragana and Katakana draws and copies out as the same text (sans-serif)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC11/ found",
+        "no: text /ひらがな\\s*カタカナ/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-01",
+      "case": "i18n/coverage-latin-1",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Latin-1 draws and copies out as the same text (sans-serif)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /UC01/ found",
+        "ok: text /ÀÉÎÕÜ\\s*àéîõü\\s*ß\\s*ñ\\s*ç/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-02",
+      "case": "i18n/coverage-latin-ext-a",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Latin Extended-A draws and copies out as the same text (sans-serif)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC02/ found",
+        "no: text /őłčšžĞış\\s*ŁĆŹ/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-12",
+      "case": "i18n/coverage-symbols",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Arrows, maths and currency draws and copies out as the same text (sans-serif)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC12/ found",
+        "no: text /→\\s*⇒\\s*∑\\s*∞\\s*≠\\s*€\\s*£\\s*¥\\s*₹/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "UC-08",
+      "case": "i18n/coverage-thai",
+      "kind": "feature",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "unknown",
+      "title": "Unicode coverage: Thai draws and copies out as the same text (sans-serif)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /UC08/ found",
+        "no: text /ภาษาไทย/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "IDEA-01",
+      "case": "ideas/idea01-named-web-fonts",
+      "kind": "idea",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "Common fonts by name, with no @font-face",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /WEBFONT-Roboto/ found",
+        "no: fonts matching /(?i)roboto|open.?sans|noto.?sans|public.?sans|lato|calibri/: none (all: ['Times-Roman'])"
+      ],
+      "value": null,
+      "ideas": [
+        {
+          "url": "https://ideas.salesforce.com/s/idea/a0B8W00000GdiIeUAJ",
+          "title": "Add More Font Support for PDF Generation",
+          "status": "Open / Submitted",
+          "points": 6990,
+          "checked": "2026-12-06"
+        },
+        {
+          "url": "https://ideas.salesforce.com/s/idea/a0BHp000019OpvtMAC",
+          "title": "Support for Additional Fonts in Visualforce PDF Rendering",
+          "status": "Open / Submitted",
+          "points": 110,
+          "checked": "2026-12-06"
+        }
+      ],
+      "known_issues": []
+    },
+    {
+      "id": "IDEA-02",
+      "case": "ideas/idea02-cjk-line-wrapping",
+      "kind": "idea",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "Chinese text with no spaces wraps inside its box",
+      "result": "fail",
+      "details": [
+        "sentinel ok: 0.2015 of region near #000000",
+        "no: 0.9534 of region near #ffffff",
+        "no: 0.0000 of region near #000000"
+      ],
+      "value": null,
+      "ideas": [
+        {
+          "url": "https://ideas.salesforce.com/s/idea/a0B8W00000GdaWSUAZ",
+          "title": "Chinese characters don't get wrapped during pdf generation in salesforce.",
+          "status": "Open / Submitted",
+          "points": 40,
+          "checked": "2026-12-06"
+        }
+      ],
+      "known_issues": []
+    },
+    {
+      "id": "IDEA-03",
+      "case": "ideas/idea03-devanagari-conjuncts",
+      "kind": "idea",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "Devanagari conjuncts are shaped (क्ष drawn as one letter)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: 0.1861 of region near #ff0000",
+        "sentinel ok: 0.1480 of region near #0000ff",
+        "no: #0000ff coverage ratio 0.80 (need >= 1.0)"
+      ],
+      "value": null,
+      "ideas": [
+        {
+          "url": "https://ideas.salesforce.com/s/idea/a0BHp000017JmoBMAS",
+          "title": "Visualforce PDF rendering support for Indian regional languages.",
+          "status": "Open / Submitted",
+          "points": 10,
+          "checked": "2026-12-06"
+        }
+      ],
+      "known_issues": []
+    },
+    {
+      "id": "IDEA-04",
+      "case": "ideas/idea04-pdf-language-and-alt-text",
+      "kind": "idea",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "Accessible PDF: document language and image alt text",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /ACCESSIBLE/ found",
+        "no: /Lang = ''",
+        "no: /Alt texts: none"
+      ],
+      "value": null,
+      "ideas": [
+        {
+          "url": "https://ideas.salesforce.com/s/idea/a0BHp000019Ooe7MAC",
+          "title": "Make PDF rendering via visualforce or Blob.toPDF() ADA compliant",
+          "status": "Open / Submitted",
+          "points": 20,
+          "checked": "2026-12-06"
+        }
+      ],
+      "known_issues": [
+        {
+          "id": "W-9824102",
+          "url": "https://help.salesforce.com/s/issue?id=a028c00000gAw2XAAS",
+          "title": "Accessibility: PDF Files are not Tagged for Accessibility",
+          "status": "Solution Deployed (Winter '27, beta accessible PDF engine)",
+          "checked": "2026-12-07"
+        },
+        {
+          "id": "W-9824130",
+          "url": "https://help.salesforce.com/s/issue?id=a028c00000gAw2WAAS",
+          "title": "[Accessibility] Table headers lack markup when generating a PDF",
+          "status": "Solution Scheduled",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "IDEA-05",
+      "case": "ideas/idea05-custom-font-any-route",
+      "kind": "idea",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "A custom @font-face font is used by any route (TTF, OTF, WOFF or WOFF2, data URI, static resource, linked CSS, generic alias)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /IDEA05 Vera Data TTF/ found",
+        "no: fonts matching /(?i)vera/: none (all: ['Helvetica', 'Times-Roman'])"
+      ],
+      "value": null,
+      "ideas": [
+        {
+          "url": "https://ideas.salesforce.com/s/idea/a0B8W00000GdiIeUAJ",
+          "title": "Add More Font Support for PDF Generation",
+          "status": "Open / Submitted",
+          "points": 6990,
+          "checked": "2026-12-06"
+        }
+      ],
+      "known_issues": []
+    },
+    {
+      "id": "IDEA-06",
+      "case": "ideas/idea06-data-uri-image-drawn",
+      "kind": "idea",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "A data: URI image is drawn (img src and CSS background-image)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /IDEA06/ found",
+        "no: any of: no 0.0000 of region near #cc0000; no 0.0000 of region near #cc0000"
+      ],
+      "value": null,
+      "ideas": [
+        {
+          "url": "https://ideas.salesforce.com/s/idea/a0B8W00000GdhkhUAB",
+          "title": "Support inline (data: uri scheme) images for pdf output in VisualForce pages",
+          "status": "Open / Submitted",
+          "points": 1070,
+          "checked": "2026-12-06"
+        }
+      ],
+      "known_issues": []
+    },
+    {
+      "id": "KI-01",
+      "case": "known-issues/ki01-tagged-structure",
+      "kind": "known-issue",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "Tagged PDF: headings, lists, tables and figures in the structure tree",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /KITAGGED/ found",
+        "no: MarkInfo/Marked=False, StructTreeRoot=False",
+        "no: 0 /H1 element(s) (tags seen: none)",
+        "no: 0 /L element(s) (tags seen: none)",
+        "no: 0 /LI element(s) (tags seen: none)",
+        "no: 0 /Table element(s) (tags seen: none)",
+        "no: 0 /Figure element(s) (tags seen: none)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": [
+        {
+          "id": "W-9824102",
+          "url": "https://help.salesforce.com/s/issue?id=a028c00000gAw2XAAS",
+          "title": "Accessibility: PDF Files are not Tagged for Accessibility",
+          "status": "Solution Deployed (Winter '27, beta accessible PDF engine)",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "KI-02",
+      "case": "known-issues/ki02-table-header-tags",
+      "kind": "known-issue",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "Tagged PDF: table header cells are TH",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /KIHEAD/ found",
+        "no: 0 /TH element(s) (tags seen: none)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": [
+        {
+          "id": "W-9824130",
+          "url": "https://help.salesforce.com/s/issue?id=a028c00000gAw2WAAS",
+          "title": "[Accessibility] Table headers lack markup when generating a PDF",
+          "status": "Solution Scheduled",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "KI-03",
+      "case": "known-issues/ki03-page-top-content-kept",
+      "kind": "known-issue",
+      "since": "none",
+      "date": "",
+      "guess": "pass",
+      "title": "Content that starts at the top of a page is kept",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /ROW001/ found",
+        "ok: text /ROW\\d{3}/ found 150x (need 150)",
+        "ok: text /LINE\\d{3}/ found 100x (need 100)",
+        "ok: text /ROW150/ found",
+        "ok: text /LINE100/ found",
+        "ok: text /KIEND/ found",
+        "ok: 7 page(s)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": [
+        {
+          "id": "W-24468672",
+          "url": "https://help.salesforce.com/s/issue?id=a02g700000E1eMjAAJ",
+          "title": "With the Release Update \"Render Visualforce as Accessible PDF\" PDF content appearing blank",
+          "status": "Solution Scheduled (Spring '27)",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "KI-04",
+      "case": "known-issues/ki04-internal-link-annotation",
+      "kind": "known-issue",
+      "since": "none",
+      "date": "",
+      "guess": "pass",
+      "title": "Internal #anchor links are clickable",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /KILINK/ found",
+        "ok: 2 internal and 0 other link annotation(s)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": [
+        {
+          "id": "W-25048879",
+          "url": "https://help.salesforce.com/s/issue?id=a02g700000FVMRpAAP",
+          "title": "[Beta] [Visualforce PDFs] Hyperlinks Not Clickable After Enabling Accessible PDF Release Update",
+          "status": "Solution Scheduled (Summer '27)",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "KI-05",
+      "case": "known-issues/ki05-two-column-layout",
+      "kind": "known-issue",
+      "since": "none",
+      "date": "",
+      "guess": "pass",
+      "title": "Two-column sections stay side by side",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /TBLLEFT/ found",
+        "sentinel ok: text /FLTRIGHT/ found",
+        "ok: 1 word(s) /^TBLLEFT$/ at x 1.08 to 1.74 in, y 1.12 to 1.26 in",
+        "ok: 1 word(s) /^TBLRIGHT$/ at x 4.25 to 5.00 in, y 1.12 to 1.26 in",
+        "ok: 1 word(s) /^FLTLEFT$/ at x 1.08 to 1.73 in, y 2.72 to 2.86 in",
+        "ok: 1 word(s) /^FLTRIGHT$/ at x 4.25 to 5.00 in, y 2.72 to 2.86 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": [
+        {
+          "id": "W-24454895",
+          "url": "https://help.salesforce.com/s/issue?id=a02g700000C66VFAAZ",
+          "title": "Quote PDF two-column sections show as one column with Accessible (Tagged) PDFs update",
+          "status": "Solution Scheduled (Spring '27)",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "KI-06",
+      "case": "known-issues/ki06-resource-images-and-style",
+      "kind": "known-issue",
+      "since": "none",
+      "date": "",
+      "guess": "pass",
+      "title": "Blob.toPdf release-update smoke test: /resource images and a style block",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /KIREDTEXT/ found",
+        "ok: 1.0000 of region near #ff0000",
+        "ok: 1.0000 of region near #0000ff",
+        "ok: 0.1196 of region near #ff0000"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": [
+        {
+          "id": "W-24605419",
+          "url": "https://help.salesforce.com/s/issue?id=a02g700000CA4zVAAT",
+          "title": "Blob.toPdf() feature was not automatically enforced for some orgs after 262 release",
+          "status": "In Review",
+          "checked": "2026-12-07"
+        },
+        {
+          "id": "W-10251970",
+          "url": "https://help.salesforce.com/s/issue?id=a028c00000gAz8bAAC",
+          "title": "Blob.toPdf throws System.InvalidParameterValueException when image reference is a static resource",
+          "status": "Solution Deployed (Spring '22)",
+          "checked": "2026-12-07"
+        },
+        {
+          "id": "W-11379452",
+          "url": "https://help.salesforce.com/s/issue?id=a028c00000gAwqqAAC",
+          "title": "Blob.toPdf() image callouts to Hyperforce environments timeout and return System.InvalidParameterValueException",
+          "status": "Solution Deploying (Spring '26)",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "KI-07",
+      "case": "known-issues/ki07-alpha-list-past-z",
+      "kind": "known-issue",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "upper-alpha / lower-alpha list markers after item 26",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /ITEM28/ found",
+        "no: text /(?m)^\\s*Z\\.\\s+ITEM26/ not found",
+        "ok: text /(?m)^\\s*AA\\.\\s+ITEM27/ found",
+        "no: text /(?m)^\\s*z\\.\\s+ITEM26/ not found",
+        "ok: text /(?m)^\\s*aa\\.\\s+ITEM27/ found",
+        "no: text /[A-Za-z]@/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": [
+        {
+          "id": "W-10955744",
+          "url": "https://help.salesforce.com/s/issue?id=a028c00000gAwLLAA0",
+          "title": "VF page as PDF with list-style-type:upper-alpha and lower-alpha renders ordered list 'z' as 'a@' and 'Z' as 'A@'",
+          "status": "Closed",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "KI-08",
+      "case": "known-issues/ki08-empty-css-url",
+      "kind": "known-issue",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "Empty url() in CSS does not break the render",
+      "result": "fail",
+      "details": [
+        "no PDF: APEX_ERROR: System.UnexpectedException: Salesforce System Error: <id> (<id>) (<id>)\n\nClass.ToPdfCanaryService.renderRequest\nClass.ToPdfCanaryService.render"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": [
+        {
+          "id": "W-5530008",
+          "url": "https://help.salesforce.com/s/issue?id=a028c00000qPzXzAAK",
+          "title": "PDF rendering fails by Internal Server Error when HTML content includes null/empty URL function in style",
+          "status": "Closed",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "KI-09",
+      "case": "known-issues/ki09-surrogate-pairs",
+      "kind": "known-issue",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "Characters outside the BMP (surrogate pairs)",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /KISURR/ found",
+        "no: text /𠮷/ not found",
+        "no: text /𩸽/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": [
+        {
+          "id": "W-4940489",
+          "url": "https://help.salesforce.com/s/issue?id=a028c00000gAxKlAAK",
+          "title": "Surrogate pair characters are not displayed when using renderAs=\"pdf\" in Visualforce",
+          "status": "Closed",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "KI-10",
+      "case": "known-issues/ki10-grayscale-png-rgb-iccp",
+      "kind": "known-issue",
+      "since": "none",
+      "date": "",
+      "guess": "fail",
+      "title": "Grayscale PNG with an RGB iCCP profile",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /KIGRAY/ found",
+        "no: 0.2928 of region near #000000",
+        "no: 0.4506 of region near #969696",
+        "no: 0.2224 of region near #ffffff",
+        "ok: 0.0000 of region near #00ff00"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": [
+        {
+          "id": "W-10119423",
+          "url": "https://help.salesforce.com/s/issue?id=a02Ka00000jg6AyIAI",
+          "title": "PDF renderer renders distorted image when the image is grayscale and has a RGB iCCP profile",
+          "status": "Closed",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "MK-01",
+      "case": "markup/media-print-vs-screen",
+      "kind": "feature",
+      "since": "R8",
+      "date": "CSS 2.1",
+      "guess": "pass",
+      "title": "@media print vs screen, <style media>, <link media>",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /MEDIASENTINEL/ found",
+        "ok: text /PRINTONLY/ found",
+        "ok: text /SCREENONLY/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-01",
+      "case": "page/pm01-break-before-right",
+      "kind": "fingerprint",
+      "since": "9.0.2",
+      "date": "2013-04",
+      "guess": "unknown",
+      "title": "page-break-before: right skips to the next right page",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /P1START/ found",
+        "no: page 3: text /RIGHTSTART/ not found",
+        "no: 2 page(s)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-02",
+      "case": "page/pm02-break-before-left",
+      "kind": "fingerprint",
+      "since": "9.0.2",
+      "date": "2013-04",
+      "guess": "unknown",
+      "title": "page-break-before: left skips to the next left page",
+      "result": "fail",
+      "details": [
+        "sentinel ok: page 2: text /P2START/ found",
+        "no: page 4: text /LEFTSTART/ not found",
+        "no: 3 page(s)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-03",
+      "case": "page/pm03-break-after-avoid",
+      "kind": "feature",
+      "since": "R8",
+      "date": "CSS 2.1",
+      "guess": "unknown",
+      "title": "page-break-after: avoid keeps a heading with the next box",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /SPACER/ found",
+        "sentinel ok: 2 page(s)",
+        "ok: page 2: text /HEADAVOID/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-04",
+      "case": "page/pm04-break-before-avoid",
+      "kind": "feature",
+      "since": "R8",
+      "date": "CSS 2.1",
+      "guess": "unknown",
+      "title": "page-break-before: avoid on the box after a heading",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /SPACER/ found",
+        "sentinel ok: 2 page(s)",
+        "ok: page 2: text /HEADBEFORE/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-05",
+      "case": "page/pm05-orphans",
+      "kind": "fingerprint",
+      "since": "9.0.0",
+      "date": "2012-07",
+      "guess": "unknown",
+      "title": "orphans: 4 moves a paragraph whose first 3 lines would sit at the page foot",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /SPACER/ found",
+        "sentinel ok: text /ORL08/ found",
+        "ok: page 2: text /ORL01/ found",
+        "ok: page 1: text /ORL0/ not found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-06",
+      "case": "page/pm06-widows",
+      "kind": "feature",
+      "since": "R8",
+      "date": "CSS 2.1",
+      "guess": "unknown",
+      "title": "widows: 4 keeps at least 4 lines at the top of page 2",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /SPACER/ found",
+        "sentinel ok: text /WDL07/ found",
+        "ok: page 2: text /WDL04/ found",
+        "ok: page 1: text /WDL01/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-07",
+      "case": "page/pm07-margin-truncated-at-break",
+      "kind": "feature",
+      "since": "none",
+      "date": "CSS 2.1",
+      "guess": "fail",
+      "title": "Top margin is dropped after an unforced page break",
+      "result": "fail",
+      "details": [
+        "sentinel ok: page 2: text /BLK4/ found",
+        "no: 1 word(s) /^BLK4$/ at x 0.76 to 1.17 in, y 1.36 to 1.51 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-08",
+      "case": "page/pm08-row-break-inside-avoid",
+      "kind": "feature",
+      "since": "R8",
+      "date": "CSS 2.1",
+      "guess": "unknown",
+      "title": "page-break-inside: avoid on a table row",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /SPACER/ found",
+        "sentinel ok: text /ROWBOTTOM/ found",
+        "ok: page 2: text /ROWTOP/ found",
+        "ok: page 2: text /ROWBOTTOM/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-09",
+      "case": "page/pm09-float-break-inside-avoid",
+      "kind": "feature",
+      "since": "R8",
+      "date": "CSS 2.1",
+      "guess": "unknown",
+      "title": "page-break-inside: avoid on a float",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /SPACER/ found",
+        "sentinel ok: text /FLBOTTOM/ found",
+        "ok: page 2: text /FLTOP/ found",
+        "ok: page 2: text /FLBOTTOM/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-10",
+      "case": "page/pm10-break-on-inline-ignored",
+      "kind": "feature",
+      "since": "R8",
+      "date": "CSS 2.1",
+      "guess": "unknown",
+      "title": "page-break-before on an inline element is ignored",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /INLC/ found",
+        "ok: 1 page(s)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-11",
+      "case": "page/pm11-margin-percent",
+      "kind": "feature",
+      "since": "none",
+      "date": "CSS 2.1",
+      "guess": "fail",
+      "title": "@page margins in percent",
+      "result": "fail",
+      "details": [
+        "sentinel ok: text /PCTM/ found",
+        "no: 1 word(s) /^PCTM$/ at x 0.85 to 1.32 in, y 0.89 to 1.04 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-12",
+      "case": "page/pm12-page-cascade",
+      "kind": "fingerprint",
+      "since": "9.0.1",
+      "date": "2012-07",
+      "guess": "unknown",
+      "title": "@page cascade: :first beats :right, :left and :right alternate",
+      "result": "fail",
+      "details": [
+        "sentinel ok: page 3: text /CASC3/ found",
+        "ok: 1 word(s) /^CASC1$/ at x 3.00 to 3.56 in",
+        "no: 1 word(s) /^CASC2$/ at x 1.50 to 2.06 in",
+        "no: 1 word(s) /^CASC3$/ at x 1.00 to 1.56 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-13",
+      "case": "page/pm13-page-and-root-background",
+      "kind": "feature",
+      "since": "R8",
+      "date": "CSS 2.1",
+      "guess": "unknown",
+      "title": "@page background fills the margins; root background fills the page area",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /BGTEXT/ found",
+        "ok: pixel at (0.3, 0.3) in = #2850dc (#2850dc wanted)",
+        "ok: pixel at (4.0, 6.0) in = #dc2828 (#dc2828 wanted)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PM-14",
+      "case": "page/pm14-abspos-containing-block",
+      "kind": "feature",
+      "since": "R8",
+      "date": "CSS 2.1",
+      "guess": "unknown",
+      "title": "position: absolute is placed against the page area",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /ABSPOS/ found",
+        "sentinel ok: text /FLOWTEXT/ found",
+        "ok: 1 word(s) /^ABSPOS$/ at x 2.75 to 3.44 in, y 1.79 to 1.94 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PX-01",
+      "case": "page/px01-target-counter",
+      "kind": "feature",
+      "since": "R8",
+      "date": "R8",
+      "guess": "unknown",
+      "title": "target-counter() page numbers for a table of contents",
+      "result": "pass",
+      "details": [
+        "sentinel ok: page 4: text /CHAPTERTHREE/ found",
+        "ok: text /TOCC3\\s*p4/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PX-02",
+      "case": "page/px02-leader",
+      "kind": "feature",
+      "since": "R8",
+      "date": "R8",
+      "guess": "unknown",
+      "title": "leader(dotted) fills a TOC line",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /TOCLDR/ found",
+        "sentinel ok: page 2: text /CHAPTERONE/ found",
+        "ok: text /TOCLDR\\s*(\\.\\s*){5,}\\s*\\d/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PX-03",
+      "case": "page/px03-sixteen-margin-boxes",
+      "kind": "feature",
+      "since": "R8",
+      "date": "R8",
+      "guess": "unknown",
+      "title": "All 16 @page margin boxes",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /MBBODY/ found",
+        "ok: text /MB01/ found",
+        "ok: text /MB02/ found",
+        "ok: text /MB03/ found",
+        "ok: text /MB04/ found",
+        "ok: text /MB05/ found",
+        "ok: text /MB06/ found",
+        "ok: text /MB07/ found",
+        "ok: text /MB08/ found",
+        "ok: text /MB09/ found",
+        "ok: text /MB10/ found",
+        "ok: text /MB11/ found",
+        "ok: text /MB12/ found",
+        "ok: text /MB13/ found",
+        "ok: text /MB14/ found",
+        "ok: text /MB15/ found",
+        "ok: text /MB16/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PX-04",
+      "case": "page/px04-page-counter-roman",
+      "kind": "feature",
+      "since": "R8",
+      "date": "R8",
+      "guess": "unknown",
+      "title": "counter(page, upper-roman) in a footer",
+      "result": "pass",
+      "details": [
+        "sentinel ok: page 3: text /THIRDPAGE/ found",
+        "ok: page 3: text /PGR\\s*III/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PX-05",
+      "case": "page/px05-fs-page-sequence",
+      "kind": "feature",
+      "since": "R8",
+      "date": "R8",
+      "guess": "unknown",
+      "title": "-fs-page-sequence: start restarts page numbering",
+      "result": "pass",
+      "details": [
+        "sentinel ok: page 2: text /PGS\\s*2/ found",
+        "ok: page 3: text /PGS\\s*1\\s*of\\s*1/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PX-06",
+      "case": "page/px06-first-page-no-header",
+      "kind": "feature",
+      "since": "R8",
+      "date": "R8",
+      "guess": "unknown",
+      "title": "@page :first removes the header on page 1",
+      "result": "pass",
+      "details": [
+        "sentinel ok: page 2: text /SECONDPAGE/ found",
+        "ok: page 1: text /HDRMARK/ not found",
+        "ok: page 2: text /HDRMARK/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PW-01",
+      "case": "quirks/pw01-same-image-url-two-sizes",
+      "kind": "quirk",
+      "since": "none",
+      "date": "",
+      "guess": "pass",
+      "title": "Same Salesforce Files image URL at two sizes: the first size is reused",
+      "result": "pass",
+      "details": [
+        "sentinel ok: 1.0000 of region near #ff0000",
+        "sentinel ok: 1.0000 of region near #ff0000",
+        "ok: any of: no 1.0000 of region near #ff0000; yes 1.0000 of region near #ff0000"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PW-02",
+      "case": "quirks/pw02-same-transaction-file-image",
+      "kind": "quirk",
+      "since": "none",
+      "date": "",
+      "guess": "pass",
+      "title": "Image saved to Files in the same transaction renders blank",
+      "result": "pass",
+      "details": [
+        "sentinel ok: 1.0000 of region near #0000ff",
+        "ok: 0.0000 of region near #ff0000"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PW-03",
+      "case": "quirks/pw03-tbody-child-selector",
+      "kind": "quirk",
+      "since": "none",
+      "date": "",
+      "guess": "pass",
+      "title": "table > tbody > tr > td matches nothing without a written <tbody>",
+      "result": "pass",
+      "details": [
+        "sentinel ok: 1.0000 of region near #ff0000",
+        "ok: 0.0000 of region near #ff0000"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PW-04",
+      "case": "quirks/pw04-text-between-rows",
+      "kind": "quirk",
+      "since": "none",
+      "date": "",
+      "guess": "pass",
+      "title": "Text between <tr> rows stays in place (no HTML5 foster-parenting)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /ROWTWO/ found",
+        "sentinel ok: text /ROWONE/ found",
+        "sentinel ok: text /STRAYTEXT/ found",
+        "ok: 1 word(s) /ROWONE/ at x 0.50 to 1.78 in, y 2.07 to 2.32 in",
+        "ok: 1 word(s) /STRAYTEXT/ at x 0.50 to 2.14 in, y 2.40 to 2.66 in"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PW-05",
+      "case": "quirks/pw05-thead-bare-vs-header-group",
+      "kind": "feature",
+      "since": "R8",
+      "date": "2008",
+      "guess": "pass",
+      "title": "Paginated table: a bare <thead> repeats as well as a declared one",
+      "result": "pass",
+      "details": [
+        "sentinel ok: 4 page(s)",
+        "sentinel ok: text /A-ROW-35/ found",
+        "sentinel ok: text /B-ROW-35/ found",
+        "sentinel ok: page 2: text /A-ROW-35/ found",
+        "sentinel ok: page 4: text /B-ROW-35/ found",
+        "ok: page 2: text /HEADA/ found",
+        "ok: page 4: text /HEADB/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PW-06",
+      "case": "quirks/pw06-fractional-pixel-widths",
+      "kind": "feature",
+      "since": "R8",
+      "date": "2008",
+      "guess": "pass",
+      "title": "Fractional pixel widths: absolute bars and a run of inline-block spans",
+      "result": "pass",
+      "details": [
+        "sentinel ok: 0.0909 of region near #000000",
+        "sentinel ok: 0.4933 of region near #000000",
+        "sentinel ok: 1.0000 of region near #808080",
+        "ok: #000000 coverage ratio 0.71 (need 0.6 to 0.8)",
+        "ok: 0.6000 of region near #000000",
+        "ok: 1.0000 of region near #ffffff",
+        "ok: #000000 coverage ratio 0.44 (need 0.35 to 0.65)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PW-07",
+      "case": "quirks/pw07-two-page-size-rules",
+      "kind": "feature",
+      "since": "R8",
+      "date": "2008",
+      "guess": "pass",
+      "title": "Two @page size rules: the later one should win",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /TWOPAGESIZES/ found",
+        "ok: page 595.3 x 841.9 pt (want 595.3 x 841.9)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PW-08",
+      "case": "quirks/pw08-page-break-after-after-spill",
+      "kind": "feature",
+      "since": "R8",
+      "date": "2008",
+      "guess": "pass",
+      "title": "page-break-after on a full-page artboard is kept when its flow region spills",
+      "result": "pass",
+      "details": [
+        "sentinel ok: page 2: text /SPILLEND/ found",
+        "sentinel ok: text /NEXTPIN/ found",
+        "sentinel ok: text /PIN-ONE/ found",
+        "ok: page 2: text /NEXTPIN/ not found",
+        "ok: page 3: text /NEXTPIN/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PW-09",
+      "case": "quirks/pw09-hsla-colour",
+      "kind": "quirk",
+      "since": "none",
+      "date": "",
+      "guess": "pass",
+      "title": "hsla() colour draws nothing",
+      "result": "pass",
+      "details": [
+        "sentinel ok: 1.0000 of region near #ff0000",
+        "ok: 0.0000 of region near #ff0000"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "PW-10",
+      "case": "quirks/pw10-named-families-fall-back",
+      "kind": "quirk",
+      "since": "none",
+      "date": "",
+      "guess": "pass",
+      "title": "Dingbat and named font families fall back to a built-in font",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /FAMILY-Verdana/ found",
+        "ok: fonts matching /(?i)wingding|webding|symbol|zapf|dingbat|georgia|verdana|tahoma|calibri/: none (all: ['Times-Roman'])"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-01",
+      "case": "regressions/rg01-repeating-table-header",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "A thead repeats at the top of every page a table spans",
+      "result": "pass",
+      "details": [
+        "sentinel ok: 2 page(s)",
+        "sentinel ok: page 2: text /RG01-ROW-/ found",
+        "ok: page 2: text /RG01HEAD/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-02",
+      "case": "regressions/rg02-repeating-fixed-header",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "A position:fixed header and footer repeat on every page",
+      "result": "pass",
+      "details": [
+        "sentinel ok: 4 page(s)",
+        "ok: text /RG02FIXEDHEAD/ found 4x (need 3)",
+        "ok: text /RG02FIXEDFOOT/ found 4x (need 3)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-03",
+      "case": "regressions/rg03-page-background",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "@page background fills the margins and the root background the page area",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /RG03BGTEXT/ found",
+        "ok: pixel at (0.3, 0.3) in = #2850dc (#2850dc wanted)",
+        "ok: pixel at (4.0, 6.0) in = #dc2828 (#dc2828 wanted)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-04",
+      "case": "regressions/rg04-internal-link",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "An #anchor link is a clickable link annotation to its target",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /RG04TARGET/ found",
+        "ok: 1 internal and 0 other link annotation(s)"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-05",
+      "case": "regressions/rg05-avoid-break-row",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "A page-break-inside: avoid table row moves whole to the next page (and is drawn)",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /RG05SPACER/ found",
+        "ok: text /RG05ROWBOTTOM/ found",
+        "ok: page 2: text /RG05ROWTOP/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-06",
+      "case": "regressions/rg06-custom-font-embedded",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "An @font-face font (Bitstream Vera from a static resource) is embedded and used",
+      "result": "pass",
+      "details": [
+        "sentinel ok: text /RG06/ found",
+        "ok: fonts matching /(?i)vera/: ['CJYAOB+BitstreamVeraSans-Roman'] (all: ['CJYAOB+BitstreamVeraSans-Roman'])"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-P01",
+      "case": "regressions/rgp01-fragment",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "A fragment with no html, head or body element renders",
+      "result": "pass",
+      "details": [
+        "ok: text /RGP01/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-P02",
+      "case": "regressions/rgp02-no-head",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "html with a body but no head renders",
+      "result": "pass",
+      "details": [
+        "ok: text /RGP02/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-P03",
+      "case": "regressions/rgp03-no-body",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "html with a head but content outside any body renders",
+      "result": "pass",
+      "details": [
+        "ok: text /RGP03/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-P04",
+      "case": "regressions/rgp04-unclosed-tags",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "Unclosed p and li elements (valid HTML, invalid XML) render",
+      "result": "pass",
+      "details": [
+        "ok: text /RGP04/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-P05",
+      "case": "regressions/rgp05-void-elements",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "Void elements without a closing slash (br, hr, img) render",
+      "result": "pass",
+      "details": [
+        "ok: text /RGP05/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-P06",
+      "case": "regressions/rgp06-html-entities",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "HTML named entities beyond the XML five (&amp;nbsp; &amp;copy; &amp;eacute;) render",
+      "result": "pass",
+      "details": [
+        "ok: text /RGP06/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-P07",
+      "case": "regressions/rgp07-figure-figcaption",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "figure and figcaption render",
+      "result": "pass",
+      "details": [
+        "ok: text /RGP07/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    },
+    {
+      "id": "RG-P08",
+      "case": "regressions/rgp08-unquoted-attributes",
+      "kind": "regression",
+      "since": "accessible engine",
+      "date": "Winter '27 beta",
+      "guess": "fail",
+      "title": "Unquoted and boolean attributes render",
+      "result": "pass",
+      "details": [
+        "ok: text /RGP08/ found"
+      ],
+      "value": null,
+      "ideas": [],
+      "known_issues": []
+    }
+  ],
+  "newlyPassing": [
+    "KI-03",
+    "KI-04",
+    "KI-05",
+    "KI-06",
+    "RG-01",
+    "RG-02",
+    "RG-03",
+    "RG-04",
+    "RG-05",
+    "RG-06",
+    "RG-P01",
+    "RG-P02",
+    "RG-P03",
+    "RG-P04",
+    "RG-P05",
+    "RG-P06",
+    "RG-P07",
+    "RG-P08"
+  ]
+}

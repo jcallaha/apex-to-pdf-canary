@@ -1,0 +1,11 @@
+IDEA-02 Chinese line wrapping (box is 3in wide)
+
+
+
+
+销售订单已确认付款将于三十天内到期请核对发票上的金额与数量如有疑问请联系客户服务部门
+
+
+
+
+CJKWRAP

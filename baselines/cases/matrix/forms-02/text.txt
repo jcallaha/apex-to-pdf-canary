@@ -1,0 +1,41 @@
+PROBE fc-button <input type="button">
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-image <input type="image">
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-hidden <input type="hidden">
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-file <input type="file">
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-email <input type="email"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-url <input type="url"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-tel <input type="tel"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER

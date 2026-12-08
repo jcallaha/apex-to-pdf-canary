@@ -1,0 +1,14 @@
+ header
+
+ nav
+
+
+   section
+       figurecaption
+
+
+ aside
+
+ footer
+
+mark 2026-01-01 summarydetails body

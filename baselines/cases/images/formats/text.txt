@@ -1,0 +1,11 @@
+sample.png   sample-alpha.png       sample.jpg           sample.gif
+
+
+
+
+sample.bmp      sample.tiff     sample-multipage.tiff   sample.webp
+
+
+
+
+sample.svg

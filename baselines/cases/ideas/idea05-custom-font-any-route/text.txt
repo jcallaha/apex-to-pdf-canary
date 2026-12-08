@@ -1,0 +1,17 @@
+IDEA05 Vera Data TTF: Hamburgefonstiv
+
+IDEA05 Vera Data WOFF: Hamburgefonstiv
+
+IDEA05 Vera Data OTF: Hamburgefonstiv
+
+IDEA05 Vera Data WOFF2: Hamburgefonstiv
+
+IDEA05 Vera Data OTF WOFF2: Hamburgefonstiv
+
+IDEA05 Vera Resource: Hamburgefonstiv
+
+IDEA05 Vera Local: Hamburgefonstiv
+
+IDEA05 sans-serif: Hamburgefonstiv
+
+IDEA05 Vera Link: Hamburgefonstiv

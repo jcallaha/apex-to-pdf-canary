@@ -1,0 +1,54 @@
+PROBE el-q <q>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-bdo <bdo dir="rtl">
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-span <span>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-font <font color size face>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-basefont <basefont size="6">
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-br <br>
+
+CTRL control
+
+BEFORE
+TARGET AFTER
+
+PROBE el-img <img>
+
+CTRL control
+
+
+
+
+BEFORE               AFTER
+
+PROBE el-map-area <map> / <area>
+
+CTRL control
+
+
+
+
+BEFORE                   AFTER

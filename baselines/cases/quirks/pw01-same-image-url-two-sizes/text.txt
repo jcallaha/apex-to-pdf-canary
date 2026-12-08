@@ -1,0 +1,6 @@
+PW-01 same Files image URL at two sizes
+
+
+
+
+SAMEURL: left box should be 3in square; right box is the cache-busted control.

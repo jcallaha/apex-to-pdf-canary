@@ -1,0 +1,24 @@
+PROBE en-nosemi Entity without semicolon (&copy 2026)
+
+CTRL control
+[nosemi:© 2026]
+
+PROBE en-bare-amp Bare ampersand (AT&T)
+
+CTRL control
+[bare:AT&T]
+
+PROBE en-unknown Unknown named entity (&bogus;)
+
+CTRL control
+[unknown:&bogus;]
+
+PROBE en-nul &#0;
+
+CTRL control
+[nul:&#0;]
+
+PROBE en-surrogate Lone surrogate &#xD800;
+
+CTRL control
+[sur:]

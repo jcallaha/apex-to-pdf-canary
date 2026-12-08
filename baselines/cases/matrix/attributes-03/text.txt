@@ -1,0 +1,80 @@
+PROBE at-cellpadding <table cellpadding="24">
+
+CTRL control
+
+BEFORE
+
+    TARGET
+
+AFTER
+
+PROBE at-cellspacing <table cellspacing="24">
+
+CTRL control
+
+BEFORE
+
+    TARGET
+
+AFTER
+
+PROBE at-colspan <td colspan="2">
+
+CTRL control
+
+BEFORE
+TARGET
+CELLA CELLBBBBBBBB
+AFTER
+
+PROBE at-rowspan <td rowspan="2">
+
+CTRL control
+
+BEFORE
+TARGET CELLA
+       CELLB
+AFTER
+
+PROBE at-caption-align <caption align="bottom">
+
+CTRL control
+
+BEFORE
+                                                  TARGET
+CELLB
+AFTER
+
+PROBE at-table-rules <table rules="all" frame="void">
+
+CTRL control
+
+BEFORE
+ TARGET CELLB
+AFTER
+
+PROBE at-ol-type <ol type="a|A|i|I">
+
+CTRL control
+
+BEFORE
+
+   1. TA
+
+   1. TB
+
+   1. TC
+
+   1. TD
+
+AFTER
+
+PROBE at-ol-start <ol start="5">
+
+CTRL control
+
+BEFORE
+
+   1. TARGET
+
+AFTER

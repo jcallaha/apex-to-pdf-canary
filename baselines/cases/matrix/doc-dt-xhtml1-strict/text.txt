@@ -1,0 +1,6 @@
+PROBE dt-xhtml1-strict
+CTRL control
+
+TARGET BOLDW [copy:©]
+
+BGCELL

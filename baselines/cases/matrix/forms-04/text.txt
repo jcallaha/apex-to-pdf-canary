@@ -1,0 +1,41 @@
+PROBE fc-range <input type="range"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-color <input type="color"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-select <select>
+
+CTRL control
+
+BEFORE TARGETOTHER AFTER
+
+PROBE fc-select-multiple <select multiple size="3">
+
+CTRL control
+
+BEFORE TARGETOTHER AFTER
+
+PROBE fc-option-selected <option selected>
+
+CTRL control
+
+BEFORE OTHERTARGET AFTER
+
+PROBE fc-optgroup <optgroup label>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE fc-textarea <textarea>
+
+CTRL control
+
+BEFORE TARGET AFTER

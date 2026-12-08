@@ -1,0 +1,47 @@
+PROBE h5-search <search>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-figure <figure>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-figcaption <figcaption>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-mark <mark>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-time <time>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-data <data>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-output <output>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-bdi <bdi>
+
+CTRL control
+
+BEFORE TARGET AFTER

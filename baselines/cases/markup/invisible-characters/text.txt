@@ -1,0 +1,12 @@
+Super-cali-fragi-listic-expiali-docious
+SHY
+
+NBSP[     ]RUN ZWJ[ab] ZWNJ[ab] WJ[ab]
+
+TAB STOP
+CRLF
+LINE
+
+PREWRAP       kept spaces
+
+NOWRAP runs past the box edge

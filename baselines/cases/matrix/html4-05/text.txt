@@ -1,0 +1,53 @@
+PROBE el-object-img <object> (image)
+
+CTRL control
+
+BEFORE
+TARGET
+AFTER
+
+PROBE el-object-fallback <object> (unknown type)
+
+CTRL control
+
+BEFORE
+TARGET
+AFTER
+
+PROBE el-param <param>
+
+CTRL control
+
+BEFORE
+TARGET
+AFTER
+
+PROBE el-applet <applet>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-iframe <iframe>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-noscript <noscript>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-script <script>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-style-body <style> in body
+
+CTRL control
+
+BEFORE .sb { color: #ff0000; }TARGET AFTER

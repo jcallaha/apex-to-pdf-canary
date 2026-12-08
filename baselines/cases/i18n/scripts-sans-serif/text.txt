@@ -1,0 +1,25 @@
+Latin accents           àáâãäå çèéêë ìíîï ñòóôõö ùúûü ýÿ ßÆØÅ œŒ
+Greek
+
+Cyrillic
+
+Hebrew (RTL)
+
+Arabic (RTL, shaping)
+
+Chinese Simplified
+
+Chinese Traditional
+
+Japanese
+
+Korean
+
+Thai
+
+Devanagari
+
+Symbols                 €£¥ ©®™°±×÷
+Emoji
+
+Combining marks         e a n (decomposed)

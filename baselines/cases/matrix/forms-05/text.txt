@@ -1,0 +1,30 @@
+PROBE fc-button-element <button>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE fc-fieldset <fieldset> / <legend>
+
+CTRL control
+
+LEGENDW
+TARGET
+
+PROBE fc-label <label>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE fc-placeholder placeholder (HTML5)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-size <input size="40">
+
+CTRL control
+
+BEFORE AFTER

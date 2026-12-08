@@ -1,0 +1,52 @@
+PROBE h5-wbr <wbr>
+
+CTRL control
+
+BEFORE
+TARGETAAAAAAAA
+SECONDBBBBBBBB
+NOWBRAAAAAAAA
+NOWBRBBBBBBBB
+AFTER
+
+PROBE h5-details <details> / <summary> (closed)
+
+CTRL control
+
+BEFORE TARGETHIDDENBODY AFTER
+
+PROBE h5-dialog <dialog> (closed)
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-dialog-open <dialog open>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-template <template>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-progress <progress>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-meter <meter>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-video <video>
+
+CTRL control
+
+BEFORE TARGET AFTER

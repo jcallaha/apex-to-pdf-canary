@@ -1,0 +1,25 @@
+PROBE el-isindex <isindex prompt>
+
+CTRL control
+
+BEFORE
+AFTER
+
+PROBE el-p <p>
+
+CTRL control
+
+BEFORE
+
+TARGET
+
+AFTER
+
+PROBE el-pre <pre>
+
+CTRL control
+
+BEFORE
+TARGET         GAP
+
+AFTER

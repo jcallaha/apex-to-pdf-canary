@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "error": null,
+  "pdfHeader": "%PDF-1.4",
+  "pageCount": 2,
+  "pageSizes": [
+    {
+      "size": [
+        612.0,
+        792.0,
+        0
+      ],
+      "count": 2
+    }
+  ],
+  "fonts": [
+    "Times-Bold (Type1)"
+  ],
+  "imageXObjects": 0,
+  "links": [],
+  "linkCount": 0,
+  "outline": [
+    {
+      "title": "Chapter 1",
+      "children": [
+        {
+          "title": "Section 1.1"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 2"
+    }
+  ],
+  "info": {
+    "Producer": "iText 2.0.8 (by lowagie.com)"
+  },
+  "encrypted": false
+}

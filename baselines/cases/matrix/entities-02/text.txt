@@ -1,0 +1,102 @@
+PROBE en-symbols-3 HTML 4 symbol and Greek entities (alefsym … cap)
+
+CTRL control
+[alefsym:ℵ]
+[larr:←]
+[uarr:↑]
+[rarr:→]
+[darr:↓]
+[harr:↔]
+[crarr:↵]
+[lArr:⇐]
+[uArr:⇑]
+[rArr:⇒]
+[dArr:⇓]
+[hArr:⇔]
+[forall:∀]
+[part:∂]
+[exist:∃]
+[empty:∅]
+[nabla:∇]
+[isin:∈]
+[notin:∉]
+[ni:∋]
+[prod:∏]
+[sum:∑]
+[minus:−]
+[lowast:∗]
+[radic:√]
+[prop:∝]
+[infin:∞]
+[ang:∠]
+[and:∧]
+[or:∨]
+[cap:∩]
+
+PROBE en-symbols-4 HTML 4 symbol and Greek entities (cup … diams)
+
+CTRL control
+[cup:∪]
+[int:∫]
+[there4:∴]
+[sim:∼]
+[cong:≅]
+[asymp:≈]
+[ne:≠]
+[equiv:≡]
+[le:≤]
+[ge:≥]
+[sub:⊂]
+[sup:⊃]
+[nsub:⊄]
+[sube:⊆]
+[supe:⊇]
+[oplus:⊕]
+[otimes:⊗]
+[perp:⊥]
+[sdot:⋅]
+[lceil:⌈]
+[rceil:⌉]
+[lfloor:⌊]
+[rfloor:⌋]
+[lang:]
+[rang:]
+[loz:◊]
+[spades:♠]
+[clubs:♣]
+[hearts:♥]
+[diams:♦]
+
+PROBE en-html5-only HTML5-only named entities
+
+CTRL control
+[check:✓]
+[cross:✗]
+[star:☆]
+[bigstar:★]
+[phone:☎]
+[female:♀]
+[male:♂]
+[dollar:$]
+[comma:,]
+[lbrack:[]
+[copysr:℗]
+[hyphen:‐]
+
+PROBE en-numeric Numeric references (&#169; &#x20AC; &#X20AC; &#00169;)
+
+CTRL control
+[dec:©]
+[hex:€]
+[HEX:€]
+[zeros:©]
+
+PROBE en-astral Astral reference (&#x1F600;)
+
+CTRL control
+[astral:]
+
+PROBE en-c1 C1 reference &#150;
+
+CTRL control
+[c1:–]

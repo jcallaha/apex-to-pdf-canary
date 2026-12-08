@@ -1,0 +1,50 @@
+PROBE h5-audio <audio>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-canvas <canvas>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE h5-picture <picture> / <source>
+
+CTRL control
+
+
+
+
+BEFORE                   AFTER
+
+PROBE h5-embed <embed>
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE h5-svg <svg> (inline)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE h5-math <math> (MathML)
+
+CTRL control
+
+BEFORE TARGETDENOM AFTER
+
+PROBE h5-ruby <ruby> / <rt> / <rp>
+
+CTRL control
+
+BEFORE TARGET(RUBYTEXT) AFTER
+
+PROBE h5-datalist <datalist>
+
+CTRL control
+
+BEFORE TARGET AFTER

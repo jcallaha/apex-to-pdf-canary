@@ -1,0 +1,8 @@
+CUSTOMFONT regular
+
+CUSTOMFONT bold
+
+CUSTOMFONT italic
+
+FALLBACK serif: Hamburgefonstiv
+0123456789

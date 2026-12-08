@@ -1,0 +1,41 @@
+PROBE fc-search <input type="search"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-number <input type="number"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-date <input type="date"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-time <input type="time"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-datetime-local <input type="datetime-local"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-month <input type="month"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-week <input type="week"> (HTML5)
+
+CTRL control
+
+BEFORE AFTER

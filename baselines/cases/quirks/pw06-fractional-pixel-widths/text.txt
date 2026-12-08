@@ -1,0 +1,6 @@
+PW-06 fractional pixel widths (top: absolute 1px / 1.4px bars; bottom: inline-block run of 1.5px spans over a 1.5in grey bar)
+
+
+
+
+FRACPX
