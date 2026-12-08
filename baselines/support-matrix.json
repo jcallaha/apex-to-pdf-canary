@@ -1,0 +1,3454 @@
+{
+  "counts": {
+    "Supported": 115,
+    "Partial": 19,
+    "Ignored": 77,
+    "Error": 0,
+    "Inconclusive": 0
+  },
+  "changes": [],
+  "new": [],
+  "rows": [
+    {
+      "id": "at-p-align-center",
+      "case": "matrix/attributes-01",
+      "area": "Presentational and global attributes",
+      "feature": "<p align=\"center\">",
+      "expects": "centred",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: center: TARGET centre +0.00 in from page centre"
+      ]
+    },
+    {
+      "id": "at-p-align-right",
+      "case": "matrix/attributes-01",
+      "area": "Presentational and global attributes",
+      "feature": "<p align=\"right\">",
+      "expects": "right-aligned",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: right: TARGET right edge 0.00 in from the right margin"
+      ]
+    },
+    {
+      "id": "at-div-align-center",
+      "case": "matrix/attributes-01",
+      "area": "Presentational and global attributes",
+      "feature": "<div align=\"center\">",
+      "expects": "centred",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: center: TARGET centre +0.00 in from page centre"
+      ]
+    },
+    {
+      "id": "at-table-align",
+      "case": "matrix/attributes-01",
+      "area": "Presentational and global attributes",
+      "feature": "<table align=\"center\">",
+      "expects": "table centred",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: center: TARGET centre -0.00 in from page centre"
+      ]
+    },
+    {
+      "id": "at-table-width-pct",
+      "case": "matrix/attributes-01",
+      "area": "Presentational and global attributes",
+      "feature": "<table width=\"100%\">",
+      "expects": "table fills the line",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: gap: gap TARGET..CELLB 3.47 in"
+      ]
+    },
+    {
+      "id": "at-table-width-px",
+      "case": "matrix/attributes-01",
+      "area": "Presentational and global attributes",
+      "feature": "<table width=\"480\">",
+      "expects": "table 480px (5in) wide",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: gap: gap TARGET..CELLB 2.09 in"
+      ]
+    },
+    {
+      "id": "at-td-width",
+      "case": "matrix/attributes-01",
+      "area": "Presentational and global attributes",
+      "feature": "<td width=\"300\">",
+      "expects": "cell 300px wide",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: gap: gap TARGET..CELLB 2.51 in"
+      ]
+    },
+    {
+      "id": "at-td-height",
+      "case": "matrix/attributes-01",
+      "area": "Presentational and global attributes",
+      "feature": "<td height=\"120\">",
+      "expects": "cell 120px tall",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: dy: dy 0.74 in"
+      ]
+    },
+    {
+      "id": "at-td-align",
+      "case": "matrix/attributes-02",
+      "area": "Presentational and global attributes",
+      "feature": "<td align=\"right\">",
+      "expects": "cell text right-aligned",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: right: TARGET right edge 0.03 in from the right margin"
+      ]
+    },
+    {
+      "id": "at-td-valign",
+      "case": "matrix/attributes-02",
+      "area": "Presentational and global attributes",
+      "feature": "<td valign=\"bottom|top\">",
+      "expects": "bottom cell text sits lower than top cell text",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: dy: dy 1.04 in"
+      ]
+    },
+    {
+      "id": "at-td-nowrap",
+      "case": "matrix/attributes-02",
+      "area": "Presentational and global attributes",
+      "feature": "<td nowrap>",
+      "expects": "no wrapping in a narrow table",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: same_line: TARGET y 1.31-1.46, LASTW y 1.68-1.83"
+      ]
+    },
+    {
+      "id": "at-table-bgcolor",
+      "case": "matrix/attributes-02",
+      "area": "Presentational and global attributes",
+      "feature": "<table bgcolor>",
+      "expects": "red background",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: bg: 0.81 of TARGET box is #ff0000"
+      ]
+    },
+    {
+      "id": "at-tr-bgcolor",
+      "case": "matrix/attributes-02",
+      "area": "Presentational and global attributes",
+      "feature": "<tr bgcolor>",
+      "expects": "red background",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: bg: 0.00 of TARGET box is #ff0000"
+      ]
+    },
+    {
+      "id": "at-td-bgcolor",
+      "case": "matrix/attributes-02",
+      "area": "Presentational and global attributes",
+      "feature": "<td bgcolor>",
+      "expects": "red background",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: bg: 0.75 of TARGET box is #ff0000"
+      ]
+    },
+    {
+      "id": "at-td-background",
+      "case": "matrix/attributes-02",
+      "area": "Presentational and global attributes",
+      "feature": "<td background>",
+      "expects": "image tiled behind the cell",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: ink_box: #dc2828 box x 0.52-2.63, y 1.26-2.31 (2.11 x 1.05 in)"
+      ]
+    },
+    {
+      "id": "at-table-border",
+      "case": "matrix/attributes-02",
+      "area": "Presentational and global attributes",
+      "feature": "<table border=\"1\">",
+      "expects": "cell borders drawn",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: vline_left: best column 1.00 inked left of TARGET"
+      ]
+    },
+    {
+      "id": "at-cellpadding",
+      "case": "matrix/attributes-03",
+      "area": "Presentational and global attributes",
+      "feature": "<table cellpadding=\"24\">",
+      "expects": "text 24px inside the cell",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: dx: TARGET indent 0.29 in"
+      ]
+    },
+    {
+      "id": "at-cellspacing",
+      "case": "matrix/attributes-03",
+      "area": "Presentational and global attributes",
+      "feature": "<table cellspacing=\"24\">",
+      "expects": "cells 24px apart",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: dx: TARGET indent 0.28 in"
+      ]
+    },
+    {
+      "id": "at-colspan",
+      "case": "matrix/attributes-03",
+      "area": "Presentational and global attributes",
+      "feature": "<td colspan=\"2\">",
+      "expects": "red cell spans both columns",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: pixel_at: pixel = #ff0000 (want #ff0000)"
+      ]
+    },
+    {
+      "id": "at-rowspan",
+      "case": "matrix/attributes-03",
+      "area": "Presentational and global attributes",
+      "feature": "<td rowspan=\"2\">",
+      "expects": "red cell spans both rows",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: pixel_at: pixel = #ff0000 (want #ff0000)"
+      ]
+    },
+    {
+      "id": "at-caption-align",
+      "case": "matrix/attributes-03",
+      "area": "Presentational and global attributes",
+      "feature": "<caption align=\"bottom\">",
+      "expects": "caption below the table",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: dy: dy -0.24 in"
+      ]
+    },
+    {
+      "id": "at-table-rules",
+      "case": "matrix/attributes-03",
+      "area": "Presentational and global attributes",
+      "feature": "<table rules=\"all\" frame=\"void\">",
+      "expects": "rule between the cells, none outside",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_between: 0.000 inked over a 0.15 in gap TARGET..CELLB"
+      ]
+    },
+    {
+      "id": "at-ol-type",
+      "case": "matrix/attributes-03",
+      "area": "Presentational and global attributes",
+      "feature": "<ol type=\"a|A|i|I\">",
+      "expects": "markers a. A. i. I.",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 4,
+      "details": [
+        "no: text: /\\ba\\.\\s*TA\\b/ not found",
+        "no: text: /\\bA\\.\\s*TB\\b/ not found",
+        "no: text: /\\bi\\.\\s*TC\\b/ not found",
+        "no: text: /\\bI\\.\\s*TD\\b/ not found"
+      ]
+    },
+    {
+      "id": "at-ol-start",
+      "case": "matrix/attributes-03",
+      "area": "Presentational and global attributes",
+      "feature": "<ol start=\"5\">",
+      "expects": "first item numbered 5",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /5\\.\\s*TARGET/ not found"
+      ]
+    },
+    {
+      "id": "at-ol-reversed",
+      "case": "matrix/attributes-04",
+      "area": "Presentational and global attributes",
+      "feature": "<ol reversed> (HTML5)",
+      "expects": "counts down: 2, 1",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /2\\.\\s*TARGET/ not found"
+      ]
+    },
+    {
+      "id": "at-li-value",
+      "case": "matrix/attributes-04",
+      "area": "Presentational and global attributes",
+      "feature": "<li value=\"7\">",
+      "expects": "item numbered 7",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /7\\.\\s*TARGET/ not found"
+      ]
+    },
+    {
+      "id": "at-ul-type-square",
+      "case": "matrix/attributes-04",
+      "area": "Presentational and global attributes",
+      "feature": "<ul type=\"square\">",
+      "expects": "square bullet",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: marker_fill: marker 0.19 x 0.19 in, 0.78 filled"
+      ]
+    },
+    {
+      "id": "at-ul-type-circle",
+      "case": "matrix/attributes-04",
+      "area": "Presentational and global attributes",
+      "feature": "<ul type=\"circle\">",
+      "expects": "hollow circle bullet",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: marker_fill: marker 0.19 x 0.19 in, 0.78 filled"
+      ]
+    },
+    {
+      "id": "at-img-size",
+      "case": "matrix/attributes-04",
+      "area": "Presentational and global attributes",
+      "feature": "<img width=\"192\" height=\"48\">",
+      "expects": "image scaled to 192 x 48 px",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: #dc2828 box x 1.18-1.68, y 1.06-1.56 (0.50 x 0.50 in)"
+      ]
+    },
+    {
+      "id": "at-img-alt",
+      "case": "matrix/attributes-04",
+      "area": "Presentational and global attributes",
+      "feature": "<img alt> (missing image)",
+      "expects": "alt text shown in place of the image",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /TARGET/ not found"
+      ]
+    },
+    {
+      "id": "at-img-align",
+      "case": "matrix/attributes-04",
+      "area": "Presentational and global attributes",
+      "feature": "<img align=\"right\">",
+      "expects": "image floats to the right margin",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: #dc2828 box x 7.00-7.50, y 1.06-1.56 (0.50 x 0.50 in)"
+      ]
+    },
+    {
+      "id": "at-img-hspace",
+      "case": "matrix/attributes-04",
+      "area": "Presentational and global attributes",
+      "feature": "<img hspace=\"48\">",
+      "expects": "48px space beside the image",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: #dc2828 box x 0.50-1.00, y 1.24-1.74 (0.50 x 0.50 in)"
+      ]
+    },
+    {
+      "id": "at-img-vspace",
+      "case": "matrix/attributes-05",
+      "area": "Presentational and global attributes",
+      "feature": "<img vspace=\"48\">",
+      "expects": "48px space above the image",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: #dc2828 box x 0.50-1.00, y 1.24-1.74 (0.50 x 0.50 in)"
+      ]
+    },
+    {
+      "id": "at-img-border",
+      "case": "matrix/attributes-05",
+      "area": "Presentational and global attributes",
+      "feature": "<img border=\"4\">",
+      "expects": "4px black border round the image",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: #000000 box x 0.75-1.25, y 1.30-1.81 (0.50 x 0.51 in)"
+      ]
+    },
+    {
+      "id": "at-hr-width",
+      "case": "matrix/attributes-05",
+      "area": "Presentational and global attributes",
+      "feature": "<hr width=\"50%\" align=\"left\">",
+      "expects": "rule half the line, at the left",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: ink box x 0.50-8.00, y 1.06-1.08 (7.50 x 0.03 in)"
+      ]
+    },
+    {
+      "id": "at-hr-size",
+      "case": "matrix/attributes-05",
+      "area": "Presentational and global attributes",
+      "feature": "<hr size=\"10\">",
+      "expects": "rule 10px thick",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: ink box x 0.50-8.00, y 1.06-1.08 (7.50 x 0.03 in)"
+      ]
+    },
+    {
+      "id": "at-br-clear",
+      "case": "matrix/attributes-05",
+      "area": "Presentational and global attributes",
+      "feature": "<br clear=\"all\">",
+      "expects": "next line starts below the floated image",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: dy: dy 0.19 in"
+      ]
+    },
+    {
+      "id": "at-dir-rtl",
+      "case": "matrix/attributes-05",
+      "area": "Presentational and global attributes",
+      "feature": "<p dir=\"rtl\">",
+      "expects": "paragraph aligned right",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: right: TARGET right edge 6.84 in from the right margin"
+      ]
+    },
+    {
+      "id": "at-hidden",
+      "case": "matrix/attributes-05",
+      "area": "Presentational and global attributes",
+      "feature": "hidden (HTML5)",
+      "expects": "not rendered",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "at-style",
+      "case": "matrix/attributes-05",
+      "area": "Presentational and global attributes",
+      "feature": "style attribute",
+      "expects": "inline CSS applies",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: color: TARGET ink #ff0000 (want #ff0000)"
+      ]
+    },
+    {
+      "id": "at-body-background",
+      "case": "matrix/doc-at-body-background",
+      "area": "Presentational and global attributes",
+      "feature": "<body background>",
+      "expects": "image tiled over the page",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: no #dc2828 ink"
+      ]
+    },
+    {
+      "id": "at-body-colors",
+      "case": "matrix/doc-at-body-colors",
+      "area": "Presentational and global attributes",
+      "feature": "<body bgcolor text link>",
+      "expects": "yellow page, red text, green links",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 3,
+      "details": [
+        "no: bg: 0.00 of CTRL box is #ffff00",
+        "no: color: BEFORE ink #000000 (want #ff0000)",
+        "no: color: LINKW ink #0000ff (want #00ff00)"
+      ]
+    },
+    {
+      "id": "dt-cdata-style",
+      "case": "matrix/doc-dt-cdata-style",
+      "area": "Doctype, namespace and parsing",
+      "feature": "XHTML <style> wrapped in CDATA",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-foreign-ns",
+      "case": "matrix/doc-dt-foreign-ns",
+      "area": "Doctype, namespace and parsing",
+      "feature": "Non-XHTML default namespace",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-fragment",
+      "case": "matrix/doc-dt-fragment",
+      "area": "Doctype, namespace and parsing",
+      "feature": "Fragment: no <html>, <head> or <body>",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-html-syntax",
+      "case": "matrix/doc-dt-html-syntax",
+      "area": "Doctype, namespace and parsing",
+      "feature": "HTML-only syntax: unquoted attributes, unclosed <p>, <br> without slash",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.81 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-html32",
+      "case": "matrix/doc-dt-html32",
+      "area": "Doctype, namespace and parsing",
+      "feature": "HTML 3.2 doctype",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-html401-strict",
+      "case": "matrix/doc-dt-html401-strict",
+      "area": "Doctype, namespace and parsing",
+      "feature": "HTML 4.01 Strict doctype",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-html401-trans",
+      "case": "matrix/doc-dt-html401-trans",
+      "area": "Doctype, namespace and parsing",
+      "feature": "HTML 4.01 Transitional doctype",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-html5",
+      "case": "matrix/doc-dt-html5",
+      "area": "Doctype, namespace and parsing",
+      "feature": "<!DOCTYPE html>",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-internal-subset",
+      "case": "matrix/doc-dt-internal-subset",
+      "area": "Doctype, namespace and parsing",
+      "feature": "Doctype with an internal subset declaring an entity",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 4,
+      "counted": 6,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "no: color: TARGET ink #000000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found",
+        "no: text: /CUSTOMENT/ not found"
+      ]
+    },
+    {
+      "id": "dt-none",
+      "case": "matrix/doc-dt-none",
+      "area": "Doctype, namespace and parsing",
+      "feature": "No doctype, no namespace",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-uppercase",
+      "case": "matrix/doc-dt-uppercase",
+      "area": "Doctype, namespace and parsing",
+      "feature": "Upper-case tags and attributes",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-xhtml1-strict",
+      "case": "matrix/doc-dt-xhtml1-strict",
+      "area": "Doctype, namespace and parsing",
+      "feature": "XHTML 1.0 Strict doctype + namespace",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-xhtml1-trans",
+      "case": "matrix/doc-dt-xhtml1-trans",
+      "area": "Doctype, namespace and parsing",
+      "feature": "XHTML 1.0 Transitional doctype + namespace",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-xhtml11",
+      "case": "matrix/doc-dt-xhtml11",
+      "area": "Doctype, namespace and parsing",
+      "feature": "XHTML 1.1 doctype + namespace",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-xml-decl",
+      "case": "matrix/doc-dt-xml-decl",
+      "area": "Doctype, namespace and parsing",
+      "feature": "XML declaration + XHTML 1.0 Strict",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "dt-xmlns-only",
+      "case": "matrix/doc-dt-xmlns-only",
+      "area": "Doctype, namespace and parsing",
+      "feature": "XHTML namespace, no doctype",
+      "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 5,
+      "counted": 5,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: color: TARGET ink #ff0000 (want #ff0000)",
+        "ok: font: BOLDW in Times-Bold (want /Bold/)",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: bg: 0.82 of BGCELL box is #00ff00",
+        "info: text: /INPUTVAL/ not found"
+      ]
+    },
+    {
+      "id": "el-base",
+      "case": "matrix/doc-el-base",
+      "area": "Elements: document and head",
+      "feature": "<base href>",
+      "expects": "relative image URL resolved against it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: no #dc2828 ink"
+      ]
+    },
+    {
+      "id": "el-body-margin",
+      "case": "matrix/doc-el-body-margin",
+      "area": "Elements: document and head",
+      "feature": "<body> default margin",
+      "expects": "8px margin round the page content",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: abs: CTRL left edge at 0.58 in"
+      ]
+    },
+    {
+      "id": "el-frameset",
+      "case": "matrix/doc-el-frameset",
+      "area": "Elements: document and head",
+      "feature": "<frameset> / <frame> / <noframes>",
+      "expects": "noframes content rendered",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "el-link",
+      "case": "matrix/doc-el-link",
+      "area": "Elements: document and head",
+      "feature": "<link rel=\"stylesheet\">",
+      "expects": "external stylesheet applies (static resource matrix.css)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: color: TARGET ink #ff0000 (want #ff0000)"
+      ]
+    },
+    {
+      "id": "el-meta",
+      "case": "matrix/doc-el-meta",
+      "area": "Elements: document and head",
+      "feature": "<meta name=author|subject|keywords>",
+      "expects": "copied to the PDF document info",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 3,
+      "details": [
+        "no: info: Author = ''",
+        "no: info: Subject = ''",
+        "no: info: Keywords = ''"
+      ]
+    },
+    {
+      "id": "el-title",
+      "case": "matrix/doc-el-title",
+      "area": "Elements: document and head",
+      "feature": "<title>",
+      "expects": "not drawn; becomes the PDF Title",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: text: /TITLEWORD/ not found",
+        "no: info: Title = ''"
+      ]
+    },
+    {
+      "id": "en-latin1-1",
+      "case": "matrix/entities-01",
+      "area": "Character entities",
+      "feature": "HTML 4 Latin-1 entities (nbsp … iquest)",
+      "expects": "each named entity becomes its character",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 32,
+      "counted": 32,
+      "details": [
+        "ok: text: /\\[nbsp:\\s*[^\\]&a-z\\s]?\\s*\\]/ found",
+        "ok: text: /\\[iexcl:¡\\]/ found",
+        "ok: text: /\\[cent:¢\\]/ found",
+        "ok: text: /\\[pound:£\\]/ found",
+        "ok: text: /\\[curren:¤\\]/ found",
+        "ok: text: /\\[yen:¥\\]/ found",
+        "ok: text: /\\[brvbar:¦\\]/ found",
+        "ok: text: /\\[sect:§\\]/ found",
+        "ok: text: /\\[uml:¨\\]/ found",
+        "ok: text: /\\[copy:©\\]/ found",
+        "ok: text: /\\[ordf:ª\\]/ found",
+        "ok: text: /\\[laquo:«\\]/ found",
+        "ok: text: /\\[not:¬\\]/ found",
+        "ok: text: /\\[shy:\\s*[^\\]&a-z\\s]?\\s*\\]/ found",
+        "ok: text: /\\[reg:®\\]/ found",
+        "ok: text: /\\[macr:¯\\]/ found",
+        "ok: text: /\\[deg:°\\]/ found",
+        "ok: text: /\\[plusmn:±\\]/ found",
+        "ok: text: /\\[sup2:²\\]/ found",
+        "ok: text: /\\[sup3:³\\]/ found",
+        "ok: text: /\\[acute:´\\]/ found",
+        "ok: text: /\\[micro:µ\\]/ found",
+        "ok: text: /\\[para:¶\\]/ found",
+        "ok: text: /\\[middot:·\\]/ found",
+        "ok: text: /\\[cedil:¸\\]/ found",
+        "ok: text: /\\[sup1:¹\\]/ found",
+        "ok: text: /\\[ordm:º\\]/ found",
+        "ok: text: /\\[raquo:»\\]/ found",
+        "ok: text: /\\[frac14:¼\\]/ found",
+        "ok: text: /\\[frac12:½\\]/ found",
+        "ok: text: /\\[frac34:¾\\]/ found",
+        "ok: text: /\\[iquest:¿\\]/ found"
+      ]
+    },
+    {
+      "id": "en-latin1-2",
+      "case": "matrix/entities-01",
+      "area": "Character entities",
+      "feature": "HTML 4 Latin-1 entities (Agrave … szlig)",
+      "expects": "each named entity becomes its character",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 32,
+      "counted": 32,
+      "details": [
+        "ok: text: /\\[Agrave:À\\]/ found",
+        "ok: text: /\\[Aacute:Á\\]/ found",
+        "ok: text: /\\[Acirc:Â\\]/ found",
+        "ok: text: /\\[Atilde:Ã\\]/ found",
+        "ok: text: /\\[Auml:Ä\\]/ found",
+        "ok: text: /\\[Aring:Å\\]/ found",
+        "ok: text: /\\[AElig:Æ\\]/ found",
+        "ok: text: /\\[Ccedil:Ç\\]/ found",
+        "ok: text: /\\[Egrave:È\\]/ found",
+        "ok: text: /\\[Eacute:É\\]/ found",
+        "ok: text: /\\[Ecirc:Ê\\]/ found",
+        "ok: text: /\\[Euml:Ë\\]/ found",
+        "ok: text: /\\[Igrave:Ì\\]/ found",
+        "ok: text: /\\[Iacute:Í\\]/ found",
+        "ok: text: /\\[Icirc:Î\\]/ found",
+        "ok: text: /\\[Iuml:Ï\\]/ found",
+        "ok: text: /\\[ETH:Ð\\]/ found",
+        "ok: text: /\\[Ntilde:Ñ\\]/ found",
+        "ok: text: /\\[Ograve:Ò\\]/ found",
+        "ok: text: /\\[Oacute:Ó\\]/ found",
+        "ok: text: /\\[Ocirc:Ô\\]/ found",
+        "ok: text: /\\[Otilde:Õ\\]/ found",
+        "ok: text: /\\[Ouml:Ö\\]/ found",
+        "ok: text: /\\[times:×\\]/ found",
+        "ok: text: /\\[Oslash:Ø\\]/ found",
+        "ok: text: /\\[Ugrave:Ù\\]/ found",
+        "ok: text: /\\[Uacute:Ú\\]/ found",
+        "ok: text: /\\[Ucirc:Û\\]/ found",
+        "ok: text: /\\[Uuml:Ü\\]/ found",
+        "ok: text: /\\[Yacute:Ý\\]/ found",
+        "ok: text: /\\[THORN:Þ\\]/ found",
+        "ok: text: /\\[szlig:ß\\]/ found"
+      ]
+    },
+    {
+      "id": "en-latin1-3",
+      "case": "matrix/entities-01",
+      "area": "Character entities",
+      "feature": "HTML 4 Latin-1 entities (agrave … yuml)",
+      "expects": "each named entity becomes its character",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 32,
+      "counted": 32,
+      "details": [
+        "ok: text: /\\[agrave:à\\]/ found",
+        "ok: text: /\\[aacute:á\\]/ found",
+        "ok: text: /\\[acirc:â\\]/ found",
+        "ok: text: /\\[atilde:ã\\]/ found",
+        "ok: text: /\\[auml:ä\\]/ found",
+        "ok: text: /\\[aring:å\\]/ found",
+        "ok: text: /\\[aelig:æ\\]/ found",
+        "ok: text: /\\[ccedil:ç\\]/ found",
+        "ok: text: /\\[egrave:è\\]/ found",
+        "ok: text: /\\[eacute:é\\]/ found",
+        "ok: text: /\\[ecirc:ê\\]/ found",
+        "ok: text: /\\[euml:ë\\]/ found",
+        "ok: text: /\\[igrave:ì\\]/ found",
+        "ok: text: /\\[iacute:í\\]/ found",
+        "ok: text: /\\[icirc:î\\]/ found",
+        "ok: text: /\\[iuml:ï\\]/ found",
+        "ok: text: /\\[eth:ð\\]/ found",
+        "ok: text: /\\[ntilde:ñ\\]/ found",
+        "ok: text: /\\[ograve:ò\\]/ found",
+        "ok: text: /\\[oacute:ó\\]/ found",
+        "ok: text: /\\[ocirc:ô\\]/ found",
+        "ok: text: /\\[otilde:õ\\]/ found",
+        "ok: text: /\\[ouml:ö\\]/ found",
+        "ok: text: /\\[divide:÷\\]/ found",
+        "ok: text: /\\[oslash:ø\\]/ found",
+        "ok: text: /\\[ugrave:ù\\]/ found",
+        "ok: text: /\\[uacute:ú\\]/ found",
+        "ok: text: /\\[ucirc:û\\]/ found",
+        "ok: text: /\\[uuml:ü\\]/ found",
+        "ok: text: /\\[yacute:ý\\]/ found",
+        "ok: text: /\\[thorn:þ\\]/ found",
+        "ok: text: /\\[yuml:ÿ\\]/ found"
+      ]
+    },
+    {
+      "id": "en-special",
+      "case": "matrix/entities-01",
+      "area": "Character entities",
+      "feature": "HTML 4 special entities + &apos; (quot … euro)",
+      "expects": "each named entity becomes its character",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 34,
+      "counted": 34,
+      "details": [
+        "ok: text: /\\[quot:\"\\]/ found",
+        "ok: text: /\\[amp:\\&\\]/ found",
+        "ok: text: /\\[lt:<\\]/ found",
+        "ok: text: /\\[gt:>\\]/ found",
+        "ok: text: /\\[OElig:Œ\\]/ found",
+        "ok: text: /\\[oelig:œ\\]/ found",
+        "ok: text: /\\[Scaron:Š\\]/ found",
+        "ok: text: /\\[scaron:š\\]/ found",
+        "ok: text: /\\[Yuml:Ÿ\\]/ found",
+        "ok: text: /\\[fnof:ƒ\\]/ found",
+        "ok: text: /\\[circ:ˆ\\]/ found",
+        "ok: text: /\\[tilde:˜\\]/ found",
+        "ok: text: /\\[ensp:\\s*[^\\]&a-z\\s]?\\s*\\]/ found",
+        "ok: text: /\\[emsp:\\s*[^\\]&a-z\\s]?\\s*\\]/ found",
+        "ok: text: /\\[thinsp:\\s*[^\\]&a-z\\s]?\\s*\\]/ found",
+        "ok: text: /\\[zwnj:\\s*[^\\]&a-z\\s]?\\s*\\]/ found",
+        "ok: text: /\\[zwj:\\s*[^\\]&a-z\\s]?\\s*\\]/ found",
+        "ok: text: /\\[lrm:\\s*[^\\]&a-z\\s]?\\s*\\]/ found",
+        "ok: text: /\\[rlm:\\s*[^\\]&a-z\\s]?\\s*\\]/ found",
+        "ok: text: /\\[ndash:–\\]/ found",
+        "ok: text: /\\[mdash:—\\]/ found",
+        "ok: text: /\\[lsquo:‘\\]/ found",
+        "ok: text: /\\[rsquo:’\\]/ found",
+        "ok: text: /\\[sbquo:‚\\]/ found",
+        "ok: text: /\\[ldquo:“\\]/ found",
+        "ok: text: /\\[rdquo:”\\]/ found",
+        "ok: text: /\\[bdquo:„\\]/ found",
+        "ok: text: /\\[dagger:†\\]/ found",
+        "ok: text: /\\[Dagger:‡\\]/ found",
+        "ok: text: /\\[permil:‰\\]/ found",
+        "ok: text: /\\[lsaquo:‹\\]/ found",
+        "ok: text: /\\[rsaquo:›\\]/ found",
+        "ok: text: /\\[euro:€\\]/ found",
+        "ok: text: /\\[apos:'\\]/ found"
+      ]
+    },
+    {
+      "id": "en-symbols-1",
+      "case": "matrix/entities-01",
+      "area": "Character entities",
+      "feature": "HTML 4 symbol and Greek entities (Alpha … eta)",
+      "expects": "each named entity becomes its character",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 31,
+      "counted": 31,
+      "details": [
+        "ok: text: /\\[Alpha:Α\\]/ found",
+        "ok: text: /\\[Beta:Β\\]/ found",
+        "ok: text: /\\[Gamma:Γ\\]/ found",
+        "ok: text: /\\[Delta:Δ\\]/ found",
+        "ok: text: /\\[Epsilon:Ε\\]/ found",
+        "ok: text: /\\[Zeta:Ζ\\]/ found",
+        "ok: text: /\\[Eta:Η\\]/ found",
+        "ok: text: /\\[Theta:Θ\\]/ found",
+        "ok: text: /\\[Iota:Ι\\]/ found",
+        "ok: text: /\\[Kappa:Κ\\]/ found",
+        "ok: text: /\\[Lambda:Λ\\]/ found",
+        "ok: text: /\\[Mu:Μ\\]/ found",
+        "ok: text: /\\[Nu:Ν\\]/ found",
+        "ok: text: /\\[Xi:Ξ\\]/ found",
+        "ok: text: /\\[Omicron:Ο\\]/ found",
+        "ok: text: /\\[Pi:Π\\]/ found",
+        "ok: text: /\\[Rho:Ρ\\]/ found",
+        "ok: text: /\\[Sigma:Σ\\]/ found",
+        "ok: text: /\\[Tau:Τ\\]/ found",
+        "ok: text: /\\[Upsilon:Υ\\]/ found",
+        "ok: text: /\\[Phi:Φ\\]/ found",
+        "ok: text: /\\[Chi:Χ\\]/ found",
+        "ok: text: /\\[Psi:Ψ\\]/ found",
+        "ok: text: /\\[Omega:Ω\\]/ found",
+        "ok: text: /\\[alpha:α\\]/ found",
+        "ok: text: /\\[beta:β\\]/ found",
+        "ok: text: /\\[gamma:γ\\]/ found",
+        "ok: text: /\\[delta:δ\\]/ found",
+        "ok: text: /\\[epsilon:ε\\]/ found",
+        "ok: text: /\\[zeta:ζ\\]/ found",
+        "ok: text: /\\[eta:η\\]/ found"
+      ]
+    },
+    {
+      "id": "en-symbols-2",
+      "case": "matrix/entities-01",
+      "area": "Character entities",
+      "feature": "HTML 4 symbol and Greek entities (theta … trade)",
+      "expects": "each named entity becomes its character",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 31,
+      "counted": 31,
+      "details": [
+        "ok: text: /\\[theta:θ\\]/ found",
+        "ok: text: /\\[iota:ι\\]/ found",
+        "ok: text: /\\[kappa:κ\\]/ found",
+        "ok: text: /\\[lambda:λ\\]/ found",
+        "ok: text: /\\[mu:μ\\]/ found",
+        "ok: text: /\\[nu:ν\\]/ found",
+        "ok: text: /\\[xi:ξ\\]/ found",
+        "ok: text: /\\[omicron:ο\\]/ found",
+        "ok: text: /\\[pi:π\\]/ found",
+        "ok: text: /\\[rho:ρ\\]/ found",
+        "ok: text: /\\[sigmaf:ς\\]/ found",
+        "ok: text: /\\[sigma:σ\\]/ found",
+        "ok: text: /\\[tau:τ\\]/ found",
+        "ok: text: /\\[upsilon:υ\\]/ found",
+        "ok: text: /\\[phi:φ\\]/ found",
+        "ok: text: /\\[chi:χ\\]/ found",
+        "ok: text: /\\[psi:ψ\\]/ found",
+        "ok: text: /\\[omega:ω\\]/ found",
+        "ok: text: /\\[thetasym:ϑ\\]/ found",
+        "ok: text: /\\[upsih:ϒ\\]/ found",
+        "ok: text: /\\[piv:ϖ\\]/ found",
+        "ok: text: /\\[bull:•\\]/ found",
+        "ok: text: /\\[hellip:…\\]/ found",
+        "ok: text: /\\[prime:′\\]/ found",
+        "ok: text: /\\[Prime:″\\]/ found",
+        "ok: text: /\\[oline:‾\\]/ found",
+        "ok: text: /\\[frasl:⁄\\]/ found",
+        "ok: text: /\\[image:ℑ\\]/ found",
+        "ok: text: /\\[weierp:℘\\]/ found",
+        "ok: text: /\\[real:ℜ\\]/ found",
+        "ok: text: /\\[trade:™\\]/ found"
+      ]
+    },
+    {
+      "id": "en-symbols-3",
+      "case": "matrix/entities-02",
+      "area": "Character entities",
+      "feature": "HTML 4 symbol and Greek entities (alefsym … cap)",
+      "expects": "each named entity becomes its character",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 31,
+      "counted": 31,
+      "details": [
+        "ok: text: /\\[alefsym:ℵ\\]/ found",
+        "ok: text: /\\[larr:←\\]/ found",
+        "ok: text: /\\[uarr:↑\\]/ found",
+        "ok: text: /\\[rarr:→\\]/ found",
+        "ok: text: /\\[darr:↓\\]/ found",
+        "ok: text: /\\[harr:↔\\]/ found",
+        "ok: text: /\\[crarr:↵\\]/ found",
+        "ok: text: /\\[lArr:⇐\\]/ found",
+        "ok: text: /\\[uArr:⇑\\]/ found",
+        "ok: text: /\\[rArr:⇒\\]/ found",
+        "ok: text: /\\[dArr:⇓\\]/ found",
+        "ok: text: /\\[hArr:⇔\\]/ found",
+        "ok: text: /\\[forall:∀\\]/ found",
+        "ok: text: /\\[part:∂\\]/ found",
+        "ok: text: /\\[exist:∃\\]/ found",
+        "ok: text: /\\[empty:∅\\]/ found",
+        "ok: text: /\\[nabla:∇\\]/ found",
+        "ok: text: /\\[isin:∈\\]/ found",
+        "ok: text: /\\[notin:∉\\]/ found",
+        "ok: text: /\\[ni:∋\\]/ found",
+        "ok: text: /\\[prod:∏\\]/ found",
+        "ok: text: /\\[sum:∑\\]/ found",
+        "ok: text: /\\[minus:−\\]/ found",
+        "ok: text: /\\[lowast:∗\\]/ found",
+        "ok: text: /\\[radic:√\\]/ found",
+        "ok: text: /\\[prop:∝\\]/ found",
+        "ok: text: /\\[infin:∞\\]/ found",
+        "ok: text: /\\[ang:∠\\]/ found",
+        "ok: text: /\\[and:∧\\]/ found",
+        "ok: text: /\\[or:∨\\]/ found",
+        "ok: text: /\\[cap:∩\\]/ found"
+      ]
+    },
+    {
+      "id": "en-symbols-4",
+      "case": "matrix/entities-02",
+      "area": "Character entities",
+      "feature": "HTML 4 symbol and Greek entities (cup … diams)",
+      "expects": "each named entity becomes its character",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 28,
+      "counted": 30,
+      "details": [
+        "ok: text: /\\[cup:∪\\]/ found",
+        "ok: text: /\\[int:∫\\]/ found",
+        "ok: text: /\\[there4:∴\\]/ found",
+        "ok: text: /\\[sim:∼\\]/ found",
+        "ok: text: /\\[cong:≅\\]/ found",
+        "ok: text: /\\[asymp:≈\\]/ found",
+        "ok: text: /\\[ne:≠\\]/ found",
+        "ok: text: /\\[equiv:≡\\]/ found",
+        "ok: text: /\\[le:≤\\]/ found",
+        "ok: text: /\\[ge:≥\\]/ found",
+        "ok: text: /\\[sub:⊂\\]/ found",
+        "ok: text: /\\[sup:⊃\\]/ found",
+        "ok: text: /\\[nsub:⊄\\]/ found",
+        "ok: text: /\\[sube:⊆\\]/ found",
+        "ok: text: /\\[supe:⊇\\]/ found",
+        "ok: text: /\\[oplus:⊕\\]/ found",
+        "ok: text: /\\[otimes:⊗\\]/ found",
+        "ok: text: /\\[perp:⊥\\]/ found",
+        "ok: text: /\\[sdot:⋅\\]/ found",
+        "ok: text: /\\[lceil:⌈\\]/ found",
+        "ok: text: /\\[rceil:⌉\\]/ found",
+        "ok: text: /\\[lfloor:⌊\\]/ found",
+        "ok: text: /\\[rfloor:⌋\\]/ found",
+        "no: text: /\\[lang:〈\\]/ not found",
+        "no: text: /\\[rang:〉\\]/ not found",
+        "ok: text: /\\[loz:◊\\]/ found",
+        "ok: text: /\\[spades:♠\\]/ found",
+        "ok: text: /\\[clubs:♣\\]/ found",
+        "ok: text: /\\[hearts:♥\\]/ found",
+        "ok: text: /\\[diams:♦\\]/ found"
+      ]
+    },
+    {
+      "id": "en-html5-only",
+      "case": "matrix/entities-02",
+      "area": "Character entities",
+      "feature": "HTML5-only named entities",
+      "expects": "each becomes its character (not in HTML 4 or XHTML 1)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 12,
+      "counted": 12,
+      "details": [
+        "ok: text: /\\[check:✓\\]/ found",
+        "ok: text: /\\[cross:✗\\]/ found",
+        "ok: text: /\\[star:☆\\]/ found",
+        "ok: text: /\\[bigstar:★\\]/ found",
+        "ok: text: /\\[phone:☎\\]/ found",
+        "ok: text: /\\[female:♀\\]/ found",
+        "ok: text: /\\[male:♂\\]/ found",
+        "ok: text: /\\[dollar:\\$\\]/ found",
+        "ok: text: /\\[comma:,\\]/ found",
+        "ok: text: /\\[lbrack:\\[\\]/ found",
+        "ok: text: /\\[copysr:℗\\]/ found",
+        "ok: text: /\\[hyphen:‐\\]/ found"
+      ]
+    },
+    {
+      "id": "en-numeric",
+      "case": "matrix/entities-02",
+      "area": "Character entities",
+      "feature": "Numeric references (&#169; &#x20AC; &#X20AC; &#00169;)",
+      "expects": "decimal, hex, upper-case X, leading zeros all resolve",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 4,
+      "counted": 4,
+      "details": [
+        "ok: text: /\\[dec:©\\]/ found",
+        "ok: text: /\\[hex:€\\]/ found",
+        "ok: text: /\\[HEX:€\\]/ found",
+        "ok: text: /\\[zeros:©\\]/ found"
+      ]
+    },
+    {
+      "id": "en-astral",
+      "case": "matrix/entities-02",
+      "area": "Character entities",
+      "feature": "Astral reference (&#x1F600;)",
+      "expects": "resolves (the glyph may be missing from the font)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: text: /\\[astral:[^\\]&#]{0,2}\\]/ found"
+      ]
+    },
+    {
+      "id": "en-c1",
+      "case": "matrix/entities-02",
+      "area": "Character entities",
+      "feature": "C1 reference &#150;",
+      "expects": "HTML maps it to an en dash (XML would give U+0096)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: text: /\\[c1:–\\]/ found"
+      ]
+    },
+    {
+      "id": "en-nosemi",
+      "case": "matrix/entities-03",
+      "area": "Character entities",
+      "feature": "Entity without semicolon (&copy 2026)",
+      "expects": "HTML parsers still resolve it",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: text: /\\[nosemi:©\\ 2026\\]/ found"
+      ]
+    },
+    {
+      "id": "en-bare-amp",
+      "case": "matrix/entities-03",
+      "area": "Character entities",
+      "feature": "Bare ampersand (AT&T)",
+      "expects": "kept as text",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: text: /\\[bare:AT\\&T\\]/ found"
+      ]
+    },
+    {
+      "id": "en-unknown",
+      "case": "matrix/entities-03",
+      "area": "Character entities",
+      "feature": "Unknown named entity (&bogus;)",
+      "expects": "kept as literal text",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: text: /\\[unknown:\\&bogus;\\]/ found"
+      ]
+    },
+    {
+      "id": "en-nul",
+      "case": "matrix/entities-03",
+      "area": "Character entities",
+      "feature": "&#0;",
+      "expects": "replaced (U+FFFD) or dropped, document still renders",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /\\[nul:[^\\]&#]{0,2}\\]/ not found"
+      ]
+    },
+    {
+      "id": "en-surrogate",
+      "case": "matrix/entities-03",
+      "area": "Character entities",
+      "feature": "Lone surrogate &#xD800;",
+      "expects": "replaced (U+FFFD) or dropped, document still renders",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: text: /\\[sur:[^\\]&#]{0,2}\\]/ found"
+      ]
+    },
+    {
+      "id": "fc-form",
+      "case": "matrix/forms-01",
+      "area": "Form controls",
+      "feature": "<form>",
+      "expects": "block, content shown",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.28-1.43",
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "fc-text",
+      "case": "matrix/forms-01",
+      "area": "Form controls",
+      "feature": "<input type=\"text\">",
+      "expects": "box with the value in it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /TARGET/ not found",
+        "no: box_around: no word 'TARGET' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-password",
+      "case": "matrix/forms-01",
+      "area": "Form controls",
+      "feature": "<input type=\"password\">",
+      "expects": "box; value not shown as plain text",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: text: /TARGET/ not found",
+        "no: ink_between: 0.000 inked over a 0.04 in gap BEFORE..AFTER",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-checkbox",
+      "case": "matrix/forms-01",
+      "area": "Form controls",
+      "feature": "<input type=\"checkbox\"> (and checked)",
+      "expects": "a box; the checked one shows a mark",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: ink_between: 0.000 inked over a 0.04 in gap BEFORE..MID",
+        "no: ink_more: ink 0.000 then 0.000",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-radio",
+      "case": "matrix/forms-01",
+      "area": "Form controls",
+      "feature": "<input type=\"radio\"> (and checked)",
+      "expects": "a circle; the checked one shows a dot",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: ink_between: 0.000 inked over a 0.04 in gap BEFORE..MID",
+        "no: ink_more: ink 0.000 then 0.000",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-submit",
+      "case": "matrix/forms-01",
+      "area": "Form controls",
+      "feature": "<input type=\"submit\">",
+      "expects": "button with the value as label",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /TARGET/ not found",
+        "no: box_around: no word 'TARGET' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-reset",
+      "case": "matrix/forms-01",
+      "area": "Form controls",
+      "feature": "<input type=\"reset\">",
+      "expects": "button with the value as label",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /TARGET/ not found",
+        "no: box_around: no word 'TARGET' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-button",
+      "case": "matrix/forms-02",
+      "area": "Form controls",
+      "feature": "<input type=\"button\">",
+      "expects": "button with the value as label",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /TARGET/ not found",
+        "no: box_around: no word 'TARGET' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-image",
+      "case": "matrix/forms-02",
+      "area": "Form controls",
+      "feature": "<input type=\"image\">",
+      "expects": "the image; alt text hidden",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "no: ink_box: no #dc2828 ink",
+        "ok: text: /TARGET/ not found",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-hidden",
+      "case": "matrix/forms-02",
+      "area": "Form controls",
+      "feature": "<input type=\"hidden\">",
+      "expects": "nothing rendered, no space taken",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: text: /TARGET/ not found",
+        "ok: gap: gap BEFORE..AFTER 0.04 in",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-file",
+      "case": "matrix/forms-02",
+      "area": "Form controls",
+      "feature": "<input type=\"file\">",
+      "expects": "a file chooser box",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_between: 0.000 inked over a 0.04 in gap BEFORE..AFTER",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-email",
+      "case": "matrix/forms-02",
+      "area": "Form controls",
+      "feature": "<input type=\"email\"> (HTML5)",
+      "expects": "box with the value in it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /a@b\\.example/ not found",
+        "no: box_around: no word 'a@b\\\\.example' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-url",
+      "case": "matrix/forms-02",
+      "area": "Form controls",
+      "feature": "<input type=\"url\"> (HTML5)",
+      "expects": "box with the value in it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /https://example\\.com// not found",
+        "no: box_around: no word 'https://example\\\\.com/' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-tel",
+      "case": "matrix/forms-02",
+      "area": "Form controls",
+      "feature": "<input type=\"tel\"> (HTML5)",
+      "expects": "box with the value in it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /5550100/ not found",
+        "no: box_around: no word '5550100' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-search",
+      "case": "matrix/forms-03",
+      "area": "Form controls",
+      "feature": "<input type=\"search\"> (HTML5)",
+      "expects": "box with the value in it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /TARGET/ not found",
+        "no: box_around: no word 'TARGET' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-number",
+      "case": "matrix/forms-03",
+      "area": "Form controls",
+      "feature": "<input type=\"number\"> (HTML5)",
+      "expects": "box with the value in it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /12345/ not found",
+        "no: box_around: no word '12345' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-date",
+      "case": "matrix/forms-03",
+      "area": "Form controls",
+      "feature": "<input type=\"date\"> (HTML5)",
+      "expects": "box with the value in it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /2026\\-12\\-06/ not found",
+        "no: box_around: no word '2026\\\\-12\\\\-06' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-time",
+      "case": "matrix/forms-03",
+      "area": "Form controls",
+      "feature": "<input type=\"time\"> (HTML5)",
+      "expects": "box with the value in it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /12:30/ not found",
+        "no: box_around: no word '12:30' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-datetime-local",
+      "case": "matrix/forms-03",
+      "area": "Form controls",
+      "feature": "<input type=\"datetime-local\"> (HTML5)",
+      "expects": "box with the value in it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /2026\\-12\\-06T12:30/ not found",
+        "no: box_around: no word '2026\\\\-12\\\\-06T12:30' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-month",
+      "case": "matrix/forms-03",
+      "area": "Form controls",
+      "feature": "<input type=\"month\"> (HTML5)",
+      "expects": "box with the value in it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /2026\\-12/ not found",
+        "no: box_around: no word '2026\\\\-12' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-week",
+      "case": "matrix/forms-03",
+      "area": "Form controls",
+      "feature": "<input type=\"week\"> (HTML5)",
+      "expects": "box with the value in it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /2026\\-W49/ not found",
+        "no: box_around: no word '2026\\\\-W49' on the page",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-range",
+      "case": "matrix/forms-04",
+      "area": "Form controls",
+      "feature": "<input type=\"range\"> (HTML5)",
+      "expects": "a slider",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_between: 0.000 inked over a 0.04 in gap BEFORE..AFTER",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-color",
+      "case": "matrix/forms-04",
+      "area": "Form controls",
+      "feature": "<input type=\"color\"> (HTML5)",
+      "expects": "a red swatch",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: no #ff0000 ink",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-select",
+      "case": "matrix/forms-04",
+      "area": "Form controls",
+      "feature": "<select>",
+      "expects": "box showing the first option only",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 3,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "no: text: /OTHER/ found",
+        "no: box_around: 0.000 of the area round TARGET inked (text excluded)",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-select-multiple",
+      "case": "matrix/forms-04",
+      "area": "Form controls",
+      "feature": "<select multiple size=\"3\">",
+      "expects": "list box showing every option",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 2,
+      "counted": 3,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "ok: text: /OTHER/ found",
+        "no: box_around: 0.000 of the area round TARGET inked (text excluded)",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-option-selected",
+      "case": "matrix/forms-04",
+      "area": "Form controls",
+      "feature": "<option selected>",
+      "expects": "the selected option shown",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "no: text: /OTHER/ found",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-optgroup",
+      "case": "matrix/forms-04",
+      "area": "Form controls",
+      "feature": "<optgroup label>",
+      "expects": "group label and option in a list box",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "no: text: /GROUPLBL/ not found",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-textarea",
+      "case": "matrix/forms-04",
+      "area": "Form controls",
+      "feature": "<textarea>",
+      "expects": "box with the text",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "no: box_around: 0.000 of the area round TARGET inked (text excluded)",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-button-element",
+      "case": "matrix/forms-05",
+      "area": "Form controls",
+      "feature": "<button>",
+      "expects": "button with the content as label",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "no: box_around: 0.000 of the area round TARGET inked (text excluded)",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-fieldset",
+      "case": "matrix/forms-05",
+      "area": "Form controls",
+      "feature": "<fieldset> / <legend>",
+      "expects": "border round the content, legend shown",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: text: /LEGENDW/ found",
+        "no: vline_left: best column 0.00 inked left of TARGET",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-label",
+      "case": "matrix/forms-05",
+      "area": "Form controls",
+      "feature": "<label>",
+      "expects": "inline text",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: text: /TARGET/ found",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-placeholder",
+      "case": "matrix/forms-05",
+      "area": "Form controls",
+      "feature": "placeholder (HTML5)",
+      "expects": "placeholder text shown in the empty box",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /TARGET/ not found",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "fc-size",
+      "case": "matrix/forms-05",
+      "area": "Form controls",
+      "feature": "<input size=\"40\">",
+      "expects": "box about 40 characters wide",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_between: 0.000 inked over a 0.04 in gap BEFORE..AFTER",
+        "info: acroform: 0 interactive form field(s) on the page"
+      ]
+    },
+    {
+      "id": "el-a-href",
+      "case": "matrix/html4-01",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<a href>",
+      "expects": "blue, underlined, PDF link annotation",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 4,
+      "counted": 4,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: link: links ['https://example.com/matrix']",
+        "ok: color: TARGET ink #0000ff (want #0000ff)",
+        "ok: line: best row 1.00 dark across TARGET (under)"
+      ]
+    },
+    {
+      "id": "el-a-name",
+      "case": "matrix/html4-01",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<a name> (anchor)",
+      "expects": "plain inline text, no link styling",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 2,
+      "counted": 3,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: text: /TARGET/ found",
+        "no: color: TARGET ink #0000ff (want #000000)"
+      ]
+    },
+    {
+      "id": "el-abbr",
+      "case": "matrix/html4-01",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<abbr title>",
+      "expects": "inline, text shown (no default style in HTML 4)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "el-acronym",
+      "case": "matrix/html4-01",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<acronym title>",
+      "expects": "inline, text shown",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "el-b",
+      "case": "matrix/html4-01",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<b>",
+      "expects": "bold",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.10-1.25, TARGET y 1.10-1.25",
+        "ok: font: TARGET in Times-Bold (want /Bold/)"
+      ]
+    },
+    {
+      "id": "el-strong",
+      "case": "matrix/html4-01",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<strong>",
+      "expects": "bold",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.10-1.25, TARGET y 1.10-1.25",
+        "ok: font: TARGET in Times-Bold (want /Bold/)"
+      ]
+    },
+    {
+      "id": "el-i",
+      "case": "matrix/html4-01",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<i>",
+      "expects": "italic",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: font: TARGET in Times-Italic (want /Italic|Oblique/)"
+      ]
+    },
+    {
+      "id": "el-em",
+      "case": "matrix/html4-01",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<em>",
+      "expects": "italic",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: font: TARGET in Times-Italic (want /Italic|Oblique/)"
+      ]
+    },
+    {
+      "id": "el-cite",
+      "case": "matrix/html4-02",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<cite>",
+      "expects": "italic",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: font: TARGET in Times-Italic (want /Italic|Oblique/)"
+      ]
+    },
+    {
+      "id": "el-dfn",
+      "case": "matrix/html4-02",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<dfn>",
+      "expects": "italic",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "no: font: TARGET in Times-Roman (want /Italic|Oblique/)"
+      ]
+    },
+    {
+      "id": "el-var",
+      "case": "matrix/html4-02",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<var>",
+      "expects": "italic",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: font: TARGET in Times-Italic (want /Italic|Oblique/)"
+      ]
+    },
+    {
+      "id": "el-code",
+      "case": "matrix/html4-02",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<code>",
+      "expects": "monospace",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.12-1.23",
+        "ok: font: TARGET in Courier (want /Courier|Mono/)"
+      ]
+    },
+    {
+      "id": "el-kbd",
+      "case": "matrix/html4-02",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<kbd>",
+      "expects": "monospace",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.12-1.23",
+        "ok: font: TARGET in Courier (want /Courier|Mono/)"
+      ]
+    },
+    {
+      "id": "el-samp",
+      "case": "matrix/html4-02",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<samp>",
+      "expects": "monospace",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.12-1.23",
+        "ok: font: TARGET in Courier (want /Courier|Mono/)"
+      ]
+    },
+    {
+      "id": "el-tt",
+      "case": "matrix/html4-02",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<tt>",
+      "expects": "monospace",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.12-1.23",
+        "ok: font: TARGET in Courier (want /Courier|Mono/)"
+      ]
+    },
+    {
+      "id": "el-big",
+      "case": "matrix/html4-02",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<big>",
+      "expects": "larger text",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.12-1.27, TARGET y 1.10-1.28",
+        "ok: size: TARGET 14.0pt = 1.17x control"
+      ]
+    },
+    {
+      "id": "el-small",
+      "case": "matrix/html4-03",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<small>",
+      "expects": "smaller text",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.11-1.24",
+        "ok: size: TARGET 10.0pt = 0.83x control"
+      ]
+    },
+    {
+      "id": "el-sub",
+      "case": "matrix/html4-03",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<sub>",
+      "expects": "lowered and smaller",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 3,
+      "counted": 3,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.18-1.30",
+        "ok: size: TARGET 10.0pt = 0.83x control",
+        "ok: dy: dy 0.08 in"
+      ]
+    },
+    {
+      "id": "el-sup",
+      "case": "matrix/html4-03",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<sup>",
+      "expects": "raised and smaller",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 3,
+      "counted": 3,
+      "details": [
+        "ok: same_line: BEFORE y 1.13-1.28, TARGET y 1.09-1.21",
+        "ok: size: TARGET 10.0pt = 0.83x control",
+        "ok: dy: dy -0.04 in"
+      ]
+    },
+    {
+      "id": "el-u",
+      "case": "matrix/html4-03",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<u>",
+      "expects": "underlined",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: line: best row 1.00 dark across TARGET (under)"
+      ]
+    },
+    {
+      "id": "el-ins",
+      "case": "matrix/html4-03",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<ins>",
+      "expects": "underlined",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: line: best row 1.00 dark across TARGET (under)"
+      ]
+    },
+    {
+      "id": "el-s",
+      "case": "matrix/html4-03",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<s>",
+      "expects": "struck through",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: line: best row 1.00 dark across TARGET (through)"
+      ]
+    },
+    {
+      "id": "el-strike",
+      "case": "matrix/html4-03",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<strike>",
+      "expects": "struck through",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: line: best row 1.00 dark across TARGET (through)"
+      ]
+    },
+    {
+      "id": "el-del",
+      "case": "matrix/html4-03",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<del>",
+      "expects": "struck through",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: line: best row 1.00 dark across TARGET (through)"
+      ]
+    },
+    {
+      "id": "el-q",
+      "case": "matrix/html4-04",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<q>",
+      "expects": "quotation marks added around the text",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /[“\\\"«]\\s*TARGET\\s*[”\\\"»]/ not found"
+      ]
+    },
+    {
+      "id": "el-bdo",
+      "case": "matrix/html4-04",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<bdo dir=\"rtl\">",
+      "expects": "characters drawn right to left (TARGET reads TEGRAT)",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /TEGRAT/ not found"
+      ]
+    },
+    {
+      "id": "el-span",
+      "case": "matrix/html4-04",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<span>",
+      "expects": "inline, no style",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "el-font",
+      "case": "matrix/html4-04",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<font color size face>",
+      "expects": "red, size 6 (about 2x), Courier",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 3,
+      "details": [
+        "no: color: TARGET ink #000000 (want #ff0000)",
+        "no: size: TARGET 12.0pt = 1.00x control",
+        "no: font: TARGET in Times-Roman (want /Courier/)"
+      ]
+    },
+    {
+      "id": "el-basefont",
+      "case": "matrix/html4-04",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<basefont size=\"6\">",
+      "expects": "following text larger (HTML 4); HTML5 browsers ignore it",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: size: TARGET 12.0pt = 1.00x control"
+      ]
+    },
+    {
+      "id": "el-br",
+      "case": "matrix/html4-04",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<br>",
+      "expects": "line break",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.28-1.43"
+      ]
+    },
+    {
+      "id": "el-img",
+      "case": "matrix/html4-04",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<img>",
+      "expects": "image drawn at 96 x 96 px",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: ink_box: #dc2828 box x 1.18-1.68, y 1.06-1.56 (0.50 x 0.50 in)"
+      ]
+    },
+    {
+      "id": "el-map-area",
+      "case": "matrix/html4-04",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<map> / <area>",
+      "expects": "image drawn; area alt text not shown",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: ink_box: #dc2828 box x 1.18-1.68, y 1.06-1.56 (0.50 x 0.50 in)",
+        "ok: text: /TARGET/ not found",
+        "info: link: links []"
+      ]
+    },
+    {
+      "id": "el-object-img",
+      "case": "matrix/html4-05",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<object> (image)",
+      "expects": "image drawn, fallback text hidden",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: ink_box: no #dc2828 ink",
+        "no: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "el-object-fallback",
+      "case": "matrix/html4-05",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<object> (unknown type)",
+      "expects": "fallback content shown",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "el-param",
+      "case": "matrix/html4-05",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<param>",
+      "expects": "not rendered",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: text: /PARAMVAL/ not found"
+      ]
+    },
+    {
+      "id": "el-applet",
+      "case": "matrix/html4-05",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<applet>",
+      "expects": "fallback content shown (no Java)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "el-iframe",
+      "case": "matrix/html4-05",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<iframe>",
+      "expects": "a 200 x 60 px frame box; fallback text hidden",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /TARGET/ found",
+        "no: ink_between: 0.000 inked over a 0.74 in gap BEFORE..AFTER"
+      ]
+    },
+    {
+      "id": "el-noscript",
+      "case": "matrix/html4-05",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<noscript>",
+      "expects": "content shown (there is no scripting)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "el-script",
+      "case": "matrix/html4-05",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<script>",
+      "expects": "neither shown nor run",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: text: /JSRAN/ not found",
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "el-style-body",
+      "case": "matrix/html4-05",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<style> in body",
+      "expects": "rules apply",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: color: TARGET ink #000000 (want #ff0000)"
+      ]
+    },
+    {
+      "id": "el-address",
+      "case": "matrix/html4-06",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<address>",
+      "expects": "block, italic",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.28-1.43",
+        "ok: font: TARGET in Times-Italic (want /Italic|Oblique/)"
+      ]
+    },
+    {
+      "id": "el-blockquote",
+      "case": "matrix/html4-06",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<blockquote>",
+      "expects": "block, indented 40px",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.47-1.62",
+        "ok: dx: TARGET indent 0.42 in"
+      ]
+    },
+    {
+      "id": "el-center",
+      "case": "matrix/html4-06",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<center>",
+      "expects": "centred",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.28-1.43",
+        "ok: center: TARGET centre +0.00 in from page centre"
+      ]
+    },
+    {
+      "id": "el-div",
+      "case": "matrix/html4-06",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<div>",
+      "expects": "block",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.28-1.43"
+      ]
+    },
+    {
+      "id": "el-dl",
+      "case": "matrix/html4-06",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<dl> / <dt> / <dd>",
+      "expects": "dt on its own line, dd indented 40px",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.47-1.62",
+        "ok: dx: DDWORD indent 0.42 in"
+      ]
+    },
+    {
+      "id": "el-ul",
+      "case": "matrix/html4-06",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<ul> / <li>",
+      "expects": "bullet, indented",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: dx: TARGET indent 0.42 in",
+        "ok: ink_left: 0.065 inked left of TARGET"
+      ]
+    },
+    {
+      "id": "el-ol",
+      "case": "matrix/html4-06",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<ol>",
+      "expects": "numbered 1., indented",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: dx: TARGET indent 0.42 in",
+        "ok: text: /1\\.\\s*TARGET/ found"
+      ]
+    },
+    {
+      "id": "el-dir",
+      "case": "matrix/html4-06",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<dir>",
+      "expects": "list: bullet, indented",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: dx: TARGET indent 0.42 in",
+        "ok: ink_left: 0.065 inked left of TARGET"
+      ]
+    },
+    {
+      "id": "el-menu",
+      "case": "matrix/html4-07",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<menu>",
+      "expects": "list: bullet, indented",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: dx: TARGET indent 0.42 in",
+        "ok: ink_left: 0.065 inked left of TARGET"
+      ]
+    },
+    {
+      "id": "el-h1",
+      "case": "matrix/html4-07",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<h1>",
+      "expects": "block, bold, about 2x",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 3,
+      "counted": 3,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.55-1.85",
+        "ok: font: TARGET in Times-Bold (want /Bold/)",
+        "ok: size: TARGET 24.0pt = 2.00x control"
+      ]
+    },
+    {
+      "id": "el-h2",
+      "case": "matrix/html4-07",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<h2>",
+      "expects": "block, bold, about 1.5x",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 3,
+      "counted": 3,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.49-1.72",
+        "ok: font: TARGET in Times-Bold (want /Bold/)",
+        "ok: size: TARGET 18.0pt = 1.50x control"
+      ]
+    },
+    {
+      "id": "el-h3",
+      "case": "matrix/html4-07",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<h3>",
+      "expects": "block, bold, about 1.17x",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 3,
+      "counted": 3,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.45-1.63",
+        "ok: font: TARGET in Times-Bold (want /Bold/)",
+        "ok: size: TARGET 14.0pt = 1.17x control"
+      ]
+    },
+    {
+      "id": "el-h4",
+      "case": "matrix/html4-07",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<h4>",
+      "expects": "block, bold, about 1x",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 3,
+      "counted": 3,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.47-1.62",
+        "ok: font: TARGET in Times-Bold (want /Bold/)",
+        "ok: size: TARGET 12.0pt = 1.00x control"
+      ]
+    },
+    {
+      "id": "el-h5",
+      "case": "matrix/html4-07",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<h5>",
+      "expects": "block, bold, about 0.83x",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 3,
+      "counted": 3,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.49-1.61",
+        "ok: font: TARGET in Times-Bold (want /Bold/)",
+        "ok: size: TARGET 10.0pt = 0.83x control"
+      ]
+    },
+    {
+      "id": "el-h6",
+      "case": "matrix/html4-07",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<h6>",
+      "expects": "block, bold, about 0.67x",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 3,
+      "counted": 3,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.48-1.60",
+        "ok: font: TARGET in Times-Bold (want /Bold/)",
+        "ok: size: TARGET 9.0pt = 0.75x control"
+      ]
+    },
+    {
+      "id": "el-hr",
+      "case": "matrix/html4-07",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<hr>",
+      "expects": "horizontal rule across the page",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.47-1.62",
+        "ok: hline: rule thickness 0.020 in"
+      ]
+    },
+    {
+      "id": "el-isindex",
+      "case": "matrix/html4-08",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<isindex prompt>",
+      "expects": "prompt text and a text field (HTML 4; dropped in HTML5)",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /TARGET/ not found"
+      ]
+    },
+    {
+      "id": "el-p",
+      "case": "matrix/html4-08",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<p>",
+      "expects": "block with 1em vertical margins",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.47-1.62",
+        "ok: dy: dy 0.37 in"
+      ]
+    },
+    {
+      "id": "el-pre",
+      "case": "matrix/html4-08",
+      "area": "Elements: HTML 4.01 / XHTML 1.0",
+      "feature": "<pre>",
+      "expects": "monospace, spaces kept",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 3,
+      "counted": 3,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.41-1.51",
+        "ok: font: TARGET in Courier (want /Courier|Mono/)",
+        "ok: gap: gap TARGET..GAP 0.57 in"
+      ]
+    },
+    {
+      "id": "h5-article",
+      "case": "matrix/html5-01",
+      "area": "Elements: HTML5",
+      "feature": "<article>",
+      "expects": "block",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24"
+      ]
+    },
+    {
+      "id": "h5-aside",
+      "case": "matrix/html5-01",
+      "area": "Elements: HTML5",
+      "feature": "<aside>",
+      "expects": "block",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24"
+      ]
+    },
+    {
+      "id": "h5-footer",
+      "case": "matrix/html5-01",
+      "area": "Elements: HTML5",
+      "feature": "<footer>",
+      "expects": "block",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24"
+      ]
+    },
+    {
+      "id": "h5-header",
+      "case": "matrix/html5-01",
+      "area": "Elements: HTML5",
+      "feature": "<header>",
+      "expects": "block",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24"
+      ]
+    },
+    {
+      "id": "h5-nav",
+      "case": "matrix/html5-01",
+      "area": "Elements: HTML5",
+      "feature": "<nav>",
+      "expects": "block",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24"
+      ]
+    },
+    {
+      "id": "h5-section",
+      "case": "matrix/html5-01",
+      "area": "Elements: HTML5",
+      "feature": "<section>",
+      "expects": "block",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24"
+      ]
+    },
+    {
+      "id": "h5-main",
+      "case": "matrix/html5-01",
+      "area": "Elements: HTML5",
+      "feature": "<main>",
+      "expects": "block",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24"
+      ]
+    },
+    {
+      "id": "h5-hgroup",
+      "case": "matrix/html5-01",
+      "area": "Elements: HTML5",
+      "feature": "<hgroup>",
+      "expects": "block",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24"
+      ]
+    },
+    {
+      "id": "h5-search",
+      "case": "matrix/html5-02",
+      "area": "Elements: HTML5",
+      "feature": "<search>",
+      "expects": "block",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24"
+      ]
+    },
+    {
+      "id": "h5-figure",
+      "case": "matrix/html5-02",
+      "area": "Elements: HTML5",
+      "feature": "<figure>",
+      "expects": "block, 40px side margins",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "no: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: dx: TARGET indent 0.68 in"
+      ]
+    },
+    {
+      "id": "h5-figcaption",
+      "case": "matrix/html5-02",
+      "area": "Elements: HTML5",
+      "feature": "<figcaption>",
+      "expects": "block",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24"
+      ]
+    },
+    {
+      "id": "h5-mark",
+      "case": "matrix/html5-02",
+      "area": "Elements: HTML5",
+      "feature": "<mark>",
+      "expects": "yellow background",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "no: bg: 0.00 of TARGET box is #ffff00"
+      ]
+    },
+    {
+      "id": "h5-time",
+      "case": "matrix/html5-02",
+      "area": "Elements: HTML5",
+      "feature": "<time>",
+      "expects": "inline text",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "h5-data",
+      "case": "matrix/html5-02",
+      "area": "Elements: HTML5",
+      "feature": "<data>",
+      "expects": "inline text",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "h5-output",
+      "case": "matrix/html5-02",
+      "area": "Elements: HTML5",
+      "feature": "<output>",
+      "expects": "inline text",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "h5-bdi",
+      "case": "matrix/html5-02",
+      "area": "Elements: HTML5",
+      "feature": "<bdi>",
+      "expects": "inline text",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.09-1.24",
+        "ok: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "h5-wbr",
+      "case": "matrix/html5-03",
+      "area": "Elements: HTML5",
+      "feature": "<wbr>",
+      "expects": "a narrow line breaks at <wbr>, and not at a plain element boundary",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: same_line: TARGETA+ y 1.28-1.43, SECONDB+ y 1.47-1.62",
+        "no: same_line: NOWBRA+ y 1.65-1.80, NOWBRB+ y 1.84-1.99"
+      ]
+    },
+    {
+      "id": "h5-details",
+      "case": "matrix/html5-03",
+      "area": "Elements: HTML5",
+      "feature": "<details> / <summary> (closed)",
+      "expects": "summary shown, body hidden",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "no: text: /HIDDENBODY/ found"
+      ]
+    },
+    {
+      "id": "h5-dialog",
+      "case": "matrix/html5-03",
+      "area": "Elements: HTML5",
+      "feature": "<dialog> (closed)",
+      "expects": "hidden",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "h5-dialog-open",
+      "case": "matrix/html5-03",
+      "area": "Elements: HTML5",
+      "feature": "<dialog open>",
+      "expects": "shown, with a border",
+      "status": "Partial",
+      "isolated": false,
+      "passed": 1,
+      "counted": 2,
+      "details": [
+        "ok: text: /TARGET/ found",
+        "no: box_around: 0.000 of the area round TARGET inked (text excluded)"
+      ]
+    },
+    {
+      "id": "h5-template",
+      "case": "matrix/html5-03",
+      "area": "Elements: HTML5",
+      "feature": "<template>",
+      "expects": "content not rendered",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "h5-progress",
+      "case": "matrix/html5-03",
+      "area": "Elements: HTML5",
+      "feature": "<progress>",
+      "expects": "a bar; fallback text hidden",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /TARGET/ found",
+        "no: ink_between: 0.000 inked over a 0.74 in gap BEFORE..AFTER"
+      ]
+    },
+    {
+      "id": "h5-meter",
+      "case": "matrix/html5-03",
+      "area": "Elements: HTML5",
+      "feature": "<meter>",
+      "expects": "a gauge; fallback text hidden",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /TARGET/ found",
+        "no: ink_between: 0.000 inked over a 0.74 in gap BEFORE..AFTER"
+      ]
+    },
+    {
+      "id": "h5-video",
+      "case": "matrix/html5-03",
+      "area": "Elements: HTML5",
+      "feature": "<video>",
+      "expects": "a 160 x 90 px box; fallback text hidden",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /TARGET/ found",
+        "no: ink_between: 0.000 inked over a 0.74 in gap BEFORE..AFTER"
+      ]
+    },
+    {
+      "id": "h5-audio",
+      "case": "matrix/html5-04",
+      "area": "Elements: HTML5",
+      "feature": "<audio>",
+      "expects": "fallback text hidden",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "h5-canvas",
+      "case": "matrix/html5-04",
+      "area": "Elements: HTML5",
+      "feature": "<canvas>",
+      "expects": "a 160 x 90 px box; fallback text hidden",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: text: /TARGET/ found",
+        "no: gap: gap BEFORE..AFTER 0.74 in"
+      ]
+    },
+    {
+      "id": "h5-picture",
+      "case": "matrix/html5-04",
+      "area": "Elements: HTML5",
+      "feature": "<picture> / <source>",
+      "expects": "the img inside is drawn",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: ink_box: #dc2828 box x 1.18-1.68, y 1.06-1.56 (0.50 x 0.50 in)"
+      ]
+    },
+    {
+      "id": "h5-embed",
+      "case": "matrix/html5-04",
+      "area": "Elements: HTML5",
+      "feature": "<embed>",
+      "expects": "image drawn",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: no #dc2828 ink"
+      ]
+    },
+    {
+      "id": "h5-svg",
+      "case": "matrix/html5-04",
+      "area": "Elements: HTML5",
+      "feature": "<svg> (inline)",
+      "expects": "red 100 x 50 px rectangle",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: ink_box: no #ff0000 ink"
+      ]
+    },
+    {
+      "id": "h5-math",
+      "case": "matrix/html5-04",
+      "area": "Elements: HTML5",
+      "feature": "<math> (MathML)",
+      "expects": "fraction: numerator above denominator",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: dy: dy 0.00 in"
+      ]
+    },
+    {
+      "id": "h5-ruby",
+      "case": "matrix/html5-04",
+      "area": "Elements: HTML5",
+      "feature": "<ruby> / <rt> / <rp>",
+      "expects": "annotation above the base text, parentheses hidden",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 2,
+      "details": [
+        "no: dy: dy 0.00 in",
+        "no: text: /\\(\\s*RUBYTEXT/ found"
+      ]
+    },
+    {
+      "id": "h5-datalist",
+      "case": "matrix/html5-04",
+      "area": "Elements: HTML5",
+      "feature": "<datalist>",
+      "expects": "hidden",
+      "status": "Ignored",
+      "isolated": false,
+      "passed": 0,
+      "counted": 1,
+      "details": [
+        "no: text: /TARGET/ found"
+      ]
+    },
+    {
+      "id": "tb-table",
+      "case": "matrix/tables-01",
+      "area": "Elements: tables",
+      "feature": "<table> / <tr> / <td>",
+      "expects": "cells side by side, table on its own line",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: same_line: BEFORE y 1.09-1.24, TARGET y 1.31-1.46",
+        "ok: same_line: TARGET y 1.31-1.46, CELLB y 1.31-1.46"
+      ]
+    },
+    {
+      "id": "tb-th",
+      "case": "matrix/tables-01",
+      "area": "Elements: tables",
+      "feature": "<th>",
+      "expects": "bold",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: font: TARGET in Times-Bold (want /Bold/)"
+      ]
+    },
+    {
+      "id": "tb-caption",
+      "case": "matrix/tables-01",
+      "area": "Elements: tables",
+      "feature": "<caption>",
+      "expects": "above the table",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: dy: dy 0.24 in"
+      ]
+    },
+    {
+      "id": "tb-sections",
+      "case": "matrix/tables-01",
+      "area": "Elements: tables",
+      "feature": "<thead> / <tfoot> / <tbody>",
+      "expects": "head, then body, then foot (tfoot written before tbody)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 2,
+      "counted": 2,
+      "details": [
+        "ok: dy: dy 0.23 in",
+        "ok: dy: dy 0.23 in"
+      ]
+    },
+    {
+      "id": "tb-col",
+      "case": "matrix/tables-01",
+      "area": "Elements: tables",
+      "feature": "<col>",
+      "expects": "column width from the col (3in)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: gap: gap TARGET..CELLB 2.36 in"
+      ]
+    },
+    {
+      "id": "tb-colgroup",
+      "case": "matrix/tables-01",
+      "area": "Elements: tables",
+      "feature": "<colgroup>",
+      "expects": "column width from the colgroup's col (288px)",
+      "status": "Supported",
+      "isolated": false,
+      "passed": 1,
+      "counted": 1,
+      "details": [
+        "ok: gap: gap TARGET..CELLB 2.36 in"
+      ]
+    }
+  ]
+}

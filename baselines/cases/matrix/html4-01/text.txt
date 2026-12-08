@@ -1,0 +1,47 @@
+PROBE el-a-href <a href>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-a-name <a name> (anchor)
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-abbr <abbr title>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-acronym <acronym title>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-b <b>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-strong <strong>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-i <i>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-em <em>
+
+CTRL control
+
+BEFORE TARGET AFTER

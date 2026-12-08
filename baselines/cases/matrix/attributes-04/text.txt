@@ -1,0 +1,77 @@
+PROBE at-ol-reversed <ol reversed> (HTML5)
+
+CTRL control
+
+BEFORE
+
+   1. TARGET
+   2. SECOND
+
+AFTER
+
+PROBE at-li-value <li value="7">
+
+CTRL control
+
+BEFORE
+
+   1. TARGET
+
+AFTER
+
+PROBE at-ul-type-square <ul type="square">
+
+CTRL control
+
+BEFORE
+
+
+
+
+      TARGET
+AFTER
+
+PROBE at-ul-type-circle <ul type="circle">
+
+CTRL control
+
+BEFORE
+
+
+
+
+      TARGET
+AFTER
+
+PROBE at-img-size <img width="192" height="48">
+
+CTRL control
+
+
+
+BEFORE                                  AFTER
+
+PROBE at-img-alt <img alt> (missing image)
+
+CTRL control
+
+
+
+BEFORE            AFTER
+
+PROBE at-img-align <img align="right">
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE at-img-hspace <img hspace="48">
+
+CTRL control
+
+BEFORE
+
+
+
+
+               AFTER

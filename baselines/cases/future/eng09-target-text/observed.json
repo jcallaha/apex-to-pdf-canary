@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "error": null,
+  "pdfHeader": "%PDF-1.4",
+  "pageCount": 1,
+  "pageSizes": [
+    {
+      "size": [
+        612.0,
+        792.0,
+        0
+      ],
+      "count": 1
+    }
+  ],
+  "fonts": [
+    "Helvetica (Type1)",
+    "Helvetica-Bold (Type1)"
+  ],
+  "imageXObjects": 0,
+  "links": [
+    {
+      "page": 1,
+      "target": "page 1 /XYZ 0 697.2 0"
+    }
+  ],
+  "linkCount": 1,
+  "outline": [],
+  "info": {
+    "Producer": "iText 2.0.8 (by lowagie.com)"
+  },
+  "encrypted": false
+}

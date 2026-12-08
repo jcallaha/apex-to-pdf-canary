@@ -1,0 +1,14 @@
+           W
+           NEGTOP
+
+           ZMAX
+           ZMIN
+
+           WIDEBOX
+
+           EXTREMEEND
+
+
+
+
+ns off the left edge

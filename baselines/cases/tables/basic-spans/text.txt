@@ -1,0 +1,15 @@
+                                         Caption
+colspan 3
+                                         b                    c
+rowspan 2
+                                         e                    f
+
+bg                                                    right
+                                                              bottom
+
+
+separate                                spacing 6px
+
+            fixed 75% with a long unbreakable word
+fixed 25%
+            Supercalifragilisticexpialidocious

@@ -1,0 +1,6 @@
+PROBE dt-foreign-ns
+CTRL control
+
+TARGET BOLDW [copy:©]
+
+BGCELL

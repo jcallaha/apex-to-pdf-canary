@@ -1,0 +1,11 @@
+float left              Text flowing around floats. Text flowing around floats. float right
+                        Text flowing around floats. Text flowing around floats.
+                        Text flowing around floats. Text flowing around floats.
+                        Text flowing around floats. Text flowing around floats.
+                        Text flowing around floats. Text flowing around floats.
+                        Text flowing around floats. Text flowing around floats.
+Text flowing around floats. Text flowing around floats. Text flowing around floats.
+
+
+ abs z1
+     abs z2                           relative

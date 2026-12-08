@@ -1,0 +1,1 @@
+Plain text with no tags & an ampersand < and a less-than.

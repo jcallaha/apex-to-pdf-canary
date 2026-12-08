@@ -1,0 +1,23 @@
+border-radius
+
+box-shadow
+
+transform rotate
+
+opacity 0.4
+
+flex Aflex B
+
+grid Agrid B
+
+calc width
+
+CSS variable (red if supported, green fallback)
+
+column-count two columns lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum
+lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem
+ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem
+ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem
+ipsum lorem ipsum lorem ipsum lorem ipsum
+
+text-shadow

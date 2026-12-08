@@ -1,0 +1,59 @@
+U+20AC euro (2.1)
+
+
+
+
+                       €
+U+0E01 Thai
+
+
+
+
+                       ก
+U+0915 Devanagari
+
+
+
+
+                       क
+U+0D85 Sinhala (3.0)
+
+
+
+
+U+1000 Myanmar (3.0)
+
+
+
+
+U+1200 Ethiopic (3.0)
+
+
+
+
+U+13A0 Cherokee (3.0)
+
+
+
+
+U+1780 Khmer (3.0)
+
+
+
+
+U+1820 Mongolian (3.0)
+
+
+
+
+U+2801 Braille (3.0)
+
+
+
+
+U+20B9 rupee (6.0)
+
+
+
+
+U+20BF bitcoin (10.0)

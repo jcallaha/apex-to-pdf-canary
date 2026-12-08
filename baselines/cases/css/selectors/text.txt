@@ -1,0 +1,12 @@
+      first-child (red)
+      adjacent (green, bold)
+      attr value (underline)
+      nth-child(4) blue (CSS3)
+      not(.n) italic, last-child orange
+
+
+First-letter and first-line pseudo elements. More text. More text. More text. More text. More text.
+More text. More text. More text. More text. More text. More text. More text. More text. More text.
+More text. More text. More text. More text. More text. More text.
+
+attr prefix selector

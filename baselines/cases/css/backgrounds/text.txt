@@ -1,0 +1,21 @@
+color
+
+
+
+
+image repeat
+
+
+
+
+no-repeat center
+
+
+
+
+repeat-x
+
+
+
+
+linear-gradient (CSS3)

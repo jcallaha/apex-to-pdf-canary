@@ -1,0 +1,73 @@
+PROBE at-p-align-center <p align="center">
+
+CTRL control
+
+BEFORE
+
+                                             TARGET
+
+AFTER
+
+PROBE at-p-align-right <p align="right">
+
+CTRL control
+
+BEFORE
+
+                                           TARGET
+
+AFTER
+
+PROBE at-div-align-center <div align="center">
+
+CTRL control
+
+BEFORE
+                                                 TARGET
+AFTER
+
+PROBE at-table-align <table align="center">
+
+CTRL control
+
+BEFORE
+                                              TARGET
+AFTER
+
+PROBE at-table-width-pct <table width="100%">
+
+CTRL control
+
+BEFORE
+TARGET                                          CELLB
+AFTER
+
+PROBE at-table-width-px <table width="480">
+
+CTRL control
+
+BEFORE
+TARGET                                   CELLB
+AFTER
+
+PROBE at-td-width <td width="300">
+
+CTRL control
+
+BEFORE
+TARGET                               CELLB
+AFTER
+
+PROBE at-td-height <td height="120">
+
+CTRL control
+
+BEFORE
+
+
+
+TARGET
+
+
+
+AFTER

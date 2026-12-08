@@ -1,0 +1,9 @@
+]>
+PROBE dt-internal-subset
+CTRL control
+
+TARGET BOLDW [copy:©] &custom;
+
+BGCELL
+
+&custom;

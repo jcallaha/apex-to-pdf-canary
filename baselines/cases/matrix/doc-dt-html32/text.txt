@@ -1,0 +1,6 @@
+PROBE dt-html32
+CTRL control
+
+TARGET BOLDW [copy:©]
+
+BGCELL

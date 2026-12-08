@@ -1,0 +1,2 @@
+ACCESSIBLE heading
+Paragraph with an image:

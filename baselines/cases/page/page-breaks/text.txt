@@ -1,0 +1,28 @@
+Page 1
+
+break after
+
+Page 2
+
+Page 3: next box avoids break inside
+
+tall box with page-break-inside: avoid
+
+
+
+
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph. Orphans and widows paragraph. Orphans and widows paragraph.
+Orphans and widows paragraph.

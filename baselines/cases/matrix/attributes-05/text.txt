@@ -1,0 +1,51 @@
+PROBE at-img-vspace <img vspace="48">
+
+CTRL control
+
+BEFORE
+
+
+
+
+               AFTER
+
+PROBE at-img-border <img border="4">
+
+CTRL control
+
+PROBE at-hr-width <hr width="50%" align="left">
+
+CTRL control
+
+PROBE at-hr-size <hr size="10">
+
+CTRL control
+
+PROBE at-br-clear <br clear="all">
+
+CTRL control
+
+               BEFORE
+               TARGET
+
+PROBE at-dir-rtl <p dir="rtl">
+
+CTRL control
+
+BEFORE
+
+TARGET
+
+AFTER
+
+PROBE at-hidden hidden (HTML5)
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE at-style style attribute
+
+CTRL control
+
+BEFORE TARGET AFTER

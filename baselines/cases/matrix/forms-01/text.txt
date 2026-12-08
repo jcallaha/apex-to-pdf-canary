@@ -1,0 +1,44 @@
+PROBE fc-form <form>
+
+CTRL control
+
+BEFORE
+TARGET
+
+AFTER
+
+PROBE fc-text <input type="text">
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-password <input type="password">
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-checkbox <input type="checkbox"> (and checked)
+
+CTRL control
+
+BEFORE MID AFTER
+
+PROBE fc-radio <input type="radio"> (and checked)
+
+CTRL control
+
+BEFORE MID AFTER
+
+PROBE fc-submit <input type="submit">
+
+CTRL control
+
+BEFORE AFTER
+
+PROBE fc-reset <input type="reset">
+
+CTRL control
+
+BEFORE AFTER

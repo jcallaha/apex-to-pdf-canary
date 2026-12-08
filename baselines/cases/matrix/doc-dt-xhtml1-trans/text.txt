@@ -1,0 +1,6 @@
+PROBE dt-xhtml1-trans
+CTRL control
+
+TARGET BOLDW [copy:©]
+
+BGCELL

@@ -1,0 +1,8 @@
+FUT-03 inline element in word
+
+
+
+
+         aa bb SPLIT
+         WORDTAIL
+         end

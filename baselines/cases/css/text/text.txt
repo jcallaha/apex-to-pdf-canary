@@ -1,0 +1,31 @@
+left
+
+                                                      center
+
+                                                                                                              right
+
+justify text justify text justify text justify text justify text justify text justify text justify text justify text
+justify text justify text justify text justify text justify text justify text justify text justify text justify text
+justify text justify text justify text justify text justify text justify text justify text
+
+underline
+
+line-through
+
+overline
+
+UPPERCASE
+
+Capitalize Every Word
+
+             text-indent 1in words words words words words words words words words words
+words words words words words words words words words words
+
+pre   keeps    spaces
+  and newlines
+
+nowrap nowrap nowrap nowrap nowrap nowrap nowrap nowrap nowrap nowrap nowrap nowrap nowrap nowrap n
+
+subscript superscript
+
+hyphenation: supercalifragilisticexpialidocious antidisestablishmentarianism

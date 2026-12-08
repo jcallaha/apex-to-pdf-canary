@@ -1,0 +1,14 @@
+Latin accents           àáâãäå çèéêë ìíîï ñòóôõö ùúûü ýÿ ßÆØÅ œŒ
+Greek                   Ελληνικά αβγδε ΑΒΓΔΕ
+Cyrillic                Русский язык Українська Български
+Hebrew (RTL)            ‫םלוע םולש תירבע‬
+Arabic (RTL, shaping)   ‫ملاعلاب ابحرم ةيبرعلا‬
+Chinese Simplified      简体中文测试
+Chinese Traditional     繁體中文測試
+Japanese                日本語 ひらがな カタカナ
+Korean                  한국어 테스트
+Thai                    ภาษาไทย ทดสอบ
+Devanagari              हिन्दी परीक्षण
+Symbols                 €£¥ ©®™°±×÷∑√∞≠≤≥→⇒★☑✓
+Emoji                    ❤
+Combining marks         é ä ñ (decomposed)

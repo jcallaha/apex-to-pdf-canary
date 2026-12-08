@@ -1,0 +1,14 @@
+span as block
+div inline inline-block
+
+
+ overflow hidden overflow hidden overflow hidden overflow hidden overflow hidden overflow hidden
+ overflow hidden overflow hidden overflow hidden overflow hidden overflow hidden overflow hidden
+ overflow hidden overflow hidden overflow hidden overflow hidden overflow hidden overflow hidden
+ overflow hidden overflow hidden overflow hidden overflow hidden overflow hidden overflow hidden
+ table-cell middle overflow hidden overflow hidden overflow hidden overflow hidden overflow hidden
+ overflow hidden
+ overflow hidden bottom
+                    overflow hidden overflow hidden overflow hidden overflow hidden overflow hidden
+ overflow hidden overflow hidden overflow hidden overflow hidden
+valign: top middle super

@@ -1,0 +1,37 @@
+ 1. decimal one
+ 2. two
+
+01. decimal-leading-zero one
+02. two
+
+  i. lower-roman one
+ ii. two
+
+  I. upper-roman one
+ II. two
+
+ a. lower-alpha one
+ b. two
+
+A. upper-alpha one
+B. two
+
+ 1. lower-greek one
+ 2. two
+
+    disc
+
+    circle
+
+    square
+
+    none
+
+    list-style-image
+
+ 1. nested
+      1. inner
+            1. deeper
+
+ 1. start 5 reversed
+ 2. next

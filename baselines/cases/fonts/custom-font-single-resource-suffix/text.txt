@@ -1,0 +1,5 @@
+CUSTOMFONT Hamburgefonstiv
+0123456789 àéîõü €
+
+FALLBACK serif: Hamburgefonstiv
+0123456789

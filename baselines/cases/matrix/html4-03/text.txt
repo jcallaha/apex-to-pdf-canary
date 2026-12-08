@@ -1,0 +1,47 @@
+PROBE el-small <small>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-sub <sub>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-sup <sup>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-u <u>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-ins <ins>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-s <s>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-strike <strike>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-del <del>
+
+CTRL control
+
+BEFORE TARGET AFTER

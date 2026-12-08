@@ -1,0 +1,47 @@
+PROBE el-cite <cite>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-dfn <dfn>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-var <var>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-code <code>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-kbd <kbd>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-samp <samp>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-tt <tt>
+
+CTRL control
+
+BEFORE TARGET AFTER
+
+PROBE el-big <big>
+
+CTRL control
+
+BEFORE TARGET AFTER
