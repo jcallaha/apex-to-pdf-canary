@@ -39,4 +39,24 @@ Names that do **not** work include the following, each of which falls back to Ti
 - Symbol, ZapfDingbats
 
 Note that `Helvetica` by name gives Times, but `sans-serif` gives Helvetica.
+## Round 2: variants of the names that work
+
+[names-2.txt](../tools/font-names/names-2.txt) holds another 89 tries, run the same day. They found no new font, only rules:
+
+* **Names are case-insensitive.** `dialog`, `DIALOG`, `sansserif`, `COURIER`, `arial unicode ms` and
+  `Sans-Serif` all work. Spacing must be exact: `Arial  Unicode  MS` with double spaces falls back.
+* **Quoting does not matter, even for generics.** `'sans-serif'` and `'monospace'` in quotes still give
+  Helvetica and Courier. CSS says a quoted generic is an ordinary family name, but the engine ignores that.
+* **Lists fall through to the first name the engine knows.** `NoSuchFont, sans-serif` gives Helvetica, and
+  `Helvetica, Dialog` gives Helvetica through `Dialog`.
+* **These never work:**
+  - Java style suffixes (`Dialog.bold`), `Default`, and fontconfig aliases (`Sans`, `Mono`).
+  - PostScript names with styles (`Courier-Oblique`, `CourierStd-Bold`, `TimesNewRomanPS-BoldMT`), and
+    `Arial,Bold`-style PDF names.
+  - JDK Lucida and DejaVu file names.
+  - The Adobe/iText Asian CID font-pack names (`STSong-Light`, `HeiseiMin-W3`, `HYSMyeongJo-Medium` and so on).
+  - Other spellings of Arial Unicode MS.
+
+  Use `font-weight` and `font-style` for bold and italic.
+
 Which characters each font draws: [FONT-COVERAGE.md](FONT-COVERAGE.md).

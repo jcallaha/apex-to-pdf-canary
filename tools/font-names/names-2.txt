@@ -1,0 +1,99 @@
+# Round 2 (2026-12-08): ideas from the Java logical names. A leading "=" uses the CSS value as written.
+# Case and spelling of the names that work
+dialog
+DIALOG
+dialoginput
+sansserif
+SANSSERIF
+monospaced
+MONOSPACED
+courier
+COURIER
+arial unicode ms
+ARIAL UNICODE MS
+Arial  Unicode  MS
+=Dialog
+=DialogInput
+=SansSerif
+=Monospaced
+=Courier
+=Arial Unicode MS
+='Dialog'
+="Dialog"
+# Generic keywords quoted (must be treated as family names)
+='sans-serif'
+='monospace'
+='serif'
+# Java AWT style suffixes and logical names
+Dialog.plain
+Dialog.bold
+Dialog.italic
+Dialog.bolditalic
+SansSerif.bold
+Serif.plain
+Serif.bold
+Monospaced.plain
+Monospaced.bold
+DialogInput.bold
+Default
+Serif
+serif
+# fontconfig-style aliases
+Sans
+sans
+Mono
+mono
+Sans Serif
+Sans-Serif
+Mono Space
+# PostScript and PDF names with style suffixes
+Courier-Oblique
+Courier-BoldOblique
+Times-BoldItalic
+Helvetica-BoldOblique
+CourierStd-Bold
+CourierStd-Oblique
+TimesNewRomanPS-BoldMT
+TimesNewRomanPS-ItalicMT
+Arial,Bold
+TimesNewRoman,Bold
+Courier,Bold
+Helvetica,Bold
+# JDK-bundled physical font names
+Lucida Sans Regular
+Lucida Sans Demibold
+Lucida Bright Regular
+Lucida Bright Demibold
+Lucida Sans Typewriter Regular
+LucidaSansRegular
+DejaVuSans
+DejaVuSansMono
+DejaVuSerif
+# iText / PDFBox / Adobe Asian font packs (CID fonts without embedding)
+STSong-Light
+STSongStd-Light
+MSung-Light
+MSungStd-Light
+MHei-Medium
+HeiseiMin-W3
+HeiseiKakuGo-W5
+KozMinPro-Regular
+KozGoPro-Medium
+KozMinPr6N-Regular
+HYSMyeongJo-Medium
+HYSMyeongJoStd-Medium
+HYGoThic-Medium
+AdobeSongStd-Light
+AdobeMingStd-Light
+AdobeMyungjoStd-Medium
+AdobeHeitiStd-Regular
+# Arial Unicode MS spellings and relatives
+Arial Unicode MS Bold
+ArialUnicode
+Arial-Unicode-MS
+Arial Unicode MS Regular
+# Lists: does the first name that exists win, or the first name?
+=NoSuchFont, sans-serif
+=NoSuchFont, Courier
+=Helvetica, Dialog
+=Arial, 'Arial Unicode MS'

@@ -36,7 +36,8 @@ def main() -> None:
     session = OrgSession.from_env_or_cli(sys.argv[2] if len(sys.argv) > 2 else None)
     names = [ln.strip() for ln in open(sys.argv[1], encoding="utf-8") if ln.strip() and not ln.startswith("#")]
     for name in names:
-        css = name if name in GENERIC else f"'{name}'"
+        # A line starting with "=" is used as the CSS value as written (unquoted names, lists, odd spellings).
+        css = name[1:] if name.startswith("=") else name if name in GENERIC else f"'{name}'"
         html = f"<html><body><p style=\"font-family: {css}; font-size: 20pt\">Hamburgefonstiv 0123</p></body></html>"
         for _ in range(3):  # the accessible engine fails some renders at random
             r = session.render({"html": html}, timeout=120)
