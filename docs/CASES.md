@@ -314,7 +314,7 @@
 | `stress/large-table-5000` | 5000-row table |  | generator `LargeTable` |
 | `stress/long-text-2000` | 2000 justified paragraphs |  | generator `LongParagraphs` |
 | `stress/many-images-200` | 200 image references |  | generator `ManyImages` |
-| `stress/many-pages-100` | 100 pages with page x of y footer | ok=True, pages=100 | generator `ManyPages` |
+| `stress/many-pages-100` | 100 pages with page x of y footer | ok=True, pages=101 | 101 pages on both engines (measured 2026-12-08): the generator ends each page with page-break-after: always and switches it off with .pg:last-child, which neither engine supports, so a blank page 101 follows. The footer reads 'Page 101 / 101'. generator `ManyPages` |
 | `stress/many-pages-1000` | 1000 pages |  | generator `ManyPages` |
 | `stress/unbreakable-string` | 5000-character unbreakable word |  | Docs: lines without break points overflow the page edge. generator `UnbreakableString` Idea: [Cant wrap long text with no whitespaces in VF page](https://ideas.salesforce.com/s/idea/a0BHp000016Kpp1MAC) (Open / Submitted, 30 points, checked 2026-12-06) |
 | `tables/basic-spans` | Table borders, colspan, rowspan, caption |  |  |

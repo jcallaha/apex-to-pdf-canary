@@ -5,8 +5,9 @@
     "pages": 100
   },
   "render_pages": 2,
+  "notes": "101 pages on both engines (measured 2026-12-08): the generator ends each page with page-break-after: always and switches it off with .pg:last-child, which neither engine supports, so a blank page 101 follows. The footer reads 'Page 101 / 101'.",
   "expect": {
     "ok": true,
-    "pages": 100
+    "pages": 101
   }
 }
