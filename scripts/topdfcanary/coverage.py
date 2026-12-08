@@ -56,6 +56,7 @@ BLOCKS = [  # (name, first, last)
     ("Miscellaneous Symbols and Pictographs", 0x1F300, 0x1F5FF), ("Emoticons", 0x1F600, 0x1F64F),
     ("Supplemental Symbols and Pictographs", 0x1F900, 0x1F9FF),
 ]
+REQUIRE_OUTLINE = True  # False: count any glyph other than .notdef (spaces and other blank glyphs too)
 CHUNK = 2000  # characters per render: keeps CJK and Hangul well inside the CPU limit
 SKIP_CATEGORIES = {"Cc", "Cf", "Cs", "Co", "Cn", "Zs", "Zl", "Zp"}
 
@@ -194,7 +195,7 @@ class FontInfo:
             for k in range(0, len(raw) - 1, 2):
                 code = (raw[k] << 8) | raw[k + 1]
                 gid = self.c2g[code] if self.c2g is not None and code < len(self.c2g) else code
-                if gid == 0 or (self.outlines is not None and gid not in self.outlines):
+                if gid == 0 or (REQUIRE_OUTLINE and self.outlines is not None and gid not in self.outlines):
                     continue
                 out.append(self.tounicode.get(code, ""))
         else:
@@ -355,7 +356,8 @@ def write_markdown(coverage_dir: Path, md: Path) -> None:
     lines = ["# Font coverage: which characters Blob.toPdf() draws", "",
              "Every assigned, visible character of each Unicode block, rendered in each font family; a "
              "character counts when a real glyph (not .notdef, not empty) is painted for it. Built by "
-             "`python scripts/topdfcanary.py coverage` (see `scripts/topdfcanary/coverage.py`).", ""]
+             "`python scripts/topdfcanary.py coverage` (see `scripts/topdfcanary/coverage.py`). The blocks are a sample: "
+             "Arial Unicode MS maps 38,917 characters in all, see [ARIAL-UNICODE-MS.md](ARIAL-UNICODE-MS.md).", ""]
     for r in runs:
         lines.append(f"- **{r['engine']}**: {r['org']}, {r['when']}")
     lines += ["", "Cells: characters drawn / characters in the block."]

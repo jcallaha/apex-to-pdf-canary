@@ -1,6 +1,6 @@
 # Font coverage: which characters Blob.toPdf() draws
 
-Every assigned, visible character of each Unicode block, rendered in each font family; a character counts when a real glyph (not .notdef, not empty) is painted for it. Built by `python scripts/topdfcanary.py coverage` (see `scripts/topdfcanary/coverage.py`).
+Every assigned, visible character of each Unicode block, rendered in each font family; a character counts when a real glyph (not .notdef, not empty) is painted for it. Built by `python scripts/topdfcanary.py coverage` (see `scripts/topdfcanary/coverage.py`). The blocks are a sample: Arial Unicode MS maps 38,917 characters in all, see [ARIAL-UNICODE-MS.md](ARIAL-UNICODE-MS.md).
 
 - **accessible**: Winter '27 Patch 14.3 / 264.14.3 (API 68.0, instance USA1044), 2026-12-08T08:11:25+00:00
 - **flying-saucer**: Winter '27 Patch 14.3 / 264.14.3 (API 68.0, instance USA1044), 2026-12-08T07:41:18+00:00
