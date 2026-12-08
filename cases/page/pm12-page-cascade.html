@@ -1,0 +1,62 @@
+<!--topdfcanary
+{
+  "title": "@page cascade: :first beats :right, :left and :right alternate",
+  "notes": "Page 1 is both :first and :right; :first is more specific, so its 3in margin wins. Page 2 (left) keeps 1in; page 3 (right) gets 1.5in. WPT page-box/page-selectors-*. Validated: fails in earlier Flying Saucer releases, passes from 9.0.1, so it also feeds the version estimate.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-12",
+    "kind": "fingerprint",
+    "since": "9.0.1",
+    "date": "2012-07",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "words",
+        "pattern": "^CASC1$",
+        "page": 1,
+        "left_in": [
+          2.95,
+          3.1
+        ]
+      },
+      {
+        "type": "words",
+        "pattern": "^CASC2$",
+        "page": 2,
+        "left_in": [
+          0.95,
+          1.1
+        ]
+      },
+      {
+        "type": "words",
+        "pattern": "^CASC3$",
+        "page": 3,
+        "left_in": [
+          1.45,
+          1.6
+        ]
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "page_text",
+        "page": 3,
+        "pattern": "CASC3",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+@page { margin: 1in; } @page :right { margin-left: 1.5in; } @page :first { margin-left: 3in; }
+</style>
+</head>
+<body>
+<p>CASC1</p><p style='page-break-before:always'>CASC2</p><p style='page-break-before:always'>CASC3</p>
+</body>
+</html>

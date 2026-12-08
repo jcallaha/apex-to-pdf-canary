@@ -1,0 +1,168 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Elements: HTML 4.01 / XHTML 1.0 (1)",
+ "notes": "Support matrix group; <a href>, <a name> (anchor), <abbr title>, <acronym title>, <b>, <strong>, <i>, <em>",
+ "render_pages": 8,
+ "matrix": {
+  "probes": [
+   {
+    "id": "el-a-href",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<a href>",
+    "expects": "blue, underlined, PDF link annotation",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "link",
+      "re": "example\\.com/matrix"
+     },
+     {
+      "t": "color",
+      "color": "#0000ff",
+      "word": "TARGET",
+      "tol": 110
+     },
+     {
+      "t": "line",
+      "where": "under"
+     }
+    ]
+   },
+   {
+    "id": "el-a-name",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<a name> (anchor)",
+    "expects": "plain inline text, no link styling",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "color",
+      "color": "#000000",
+      "word": "TARGET",
+      "tol": 60
+     }
+    ]
+   },
+   {
+    "id": "el-abbr",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<abbr title>",
+    "expects": "inline, text shown (no default style in HTML 4)",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-acronym",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<acronym title>",
+    "expects": "inline, text shown",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-b",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<b>",
+    "expects": "bold",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "font",
+      "font": "Bold",
+      "word": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-strong",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<strong>",
+    "expects": "bold",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "font",
+      "font": "Bold",
+      "word": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-i",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<i>",
+    "expects": "italic",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "font",
+      "font": "Italic|Oblique",
+      "word": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-em",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<em>",
+    "expects": "italic",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "font",
+      "font": "Italic|Oblique",
+      "word": "TARGET"
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:el-a-href--><div class="pg"><div class="lab">PROBE el-a-href &lt;a href&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <a href="https://example.com/matrix">TARGET</a> AFTER</div></div><!--/probe:el-a-href--><!--probe:el-a-name--><div class="pg brk"><div class="lab">PROBE el-a-name &lt;a name&gt; (anchor)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <a name="anchor1">TARGET</a> AFTER</div></div><!--/probe:el-a-name--><!--probe:el-abbr--><div class="pg brk"><div class="lab">PROBE el-abbr &lt;abbr title&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <abbr title="Abbreviation">TARGET</abbr> AFTER</div></div><!--/probe:el-abbr--><!--probe:el-acronym--><div class="pg brk"><div class="lab">PROBE el-acronym &lt;acronym title&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <acronym title="Acronym">TARGET</acronym> AFTER</div></div><!--/probe:el-acronym--><!--probe:el-b--><div class="pg brk"><div class="lab">PROBE el-b &lt;b&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <b>TARGET</b> AFTER</div></div><!--/probe:el-b--><!--probe:el-strong--><div class="pg brk"><div class="lab">PROBE el-strong &lt;strong&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <strong>TARGET</strong> AFTER</div></div><!--/probe:el-strong--><!--probe:el-i--><div class="pg brk"><div class="lab">PROBE el-i &lt;i&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <i>TARGET</i> AFTER</div></div><!--/probe:el-i--><!--probe:el-em--><div class="pg brk"><div class="lab">PROBE el-em &lt;em&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <em>TARGET</em> AFTER</div></div><!--/probe:el-em--></body></html>

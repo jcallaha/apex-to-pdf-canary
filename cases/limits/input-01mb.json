@@ -1,0 +1,10 @@
+{
+  "limits": true,
+  "render_pages": 1,
+  "title": "Input size ladder: 1 MB of markup (sync, 6 MB heap)",
+  "generator": "SizeLadder",
+  "params": {
+    "chars": 1000000
+  },
+  "notes": "Documented cap: input under 15 MB (https://developer.salesforce.com/docs/atlas.en-us.pages.meta/pages/pages_output_pdf_considerations.htm). Apex heap (6 MB sync, 12 MB async) should fail first; result.json stats record heapBytes and the error."
+}

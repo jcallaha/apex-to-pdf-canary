@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StaticResource xmlns="http://soap.sforce.com/2006/04/metadata">
+    <cacheControl>Public</cacheControl>
+    <contentType>application/x-font-ttf</contentType>
+    <description>Bitstream Vera Sans (free to redistribute, see ToPdfCanaryAssets/fonts/bitstream-vera-license.txt), a single-file font resource for the custom font cases.</description>
+</StaticResource>

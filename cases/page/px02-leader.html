@@ -1,0 +1,45 @@
+<!--topdfcanary
+{
+  "title": "leader(dotted) fills a TOC line",
+  "notes": "Flying Saucer R8 supports leader(dotted|solid|space|'string') in print. The leader shows as a run of dots before the page number.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PX-02",
+    "kind": "feature",
+    "since": "R8",
+    "date": "R8",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "TOCLDR\\s*(\\.\\s*){5,}\\s*\\d",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "TOCLDR",
+        "present": true
+      },
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "CHAPTERONE",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+a.toc { display: block; } a.toc::after { content: leader(dotted) ' ' target-counter(attr(href), page); }
+</style>
+</head>
+<body>
+<p><a class='toc' href='#c1'>TOCLDR</a></p><h2 id='c1' style='page-break-before:always'>CHAPTERONE</h2><p>Body 1</p><h2 id='c2' style='page-break-before:always'>CHAPTERTWO</h2><p>Body 2</p><h2 id='c3' style='page-break-before:always'>CHAPTERTHREE</h2><p>Body 3</p>
+</body>
+</html>

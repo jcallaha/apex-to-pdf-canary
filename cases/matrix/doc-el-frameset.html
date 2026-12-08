@@ -1,0 +1,24 @@
+<!--topdfcanary
+{
+ "title": "Matrix: <frameset> / <frame> / <noframes>",
+ "notes": "Support matrix, own document (Elements: document and head)",
+ "render_pages": 1,
+ "matrix": {
+  "probes": [
+   {
+    "id": "el-frameset",
+    "area": "Elements: document and head",
+    "feature": "<frameset> / <frame> / <noframes>",
+    "expects": "noframes content rendered",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><style type="text/css">.c { color: #ff0000; } .lab { font-family: monospace; font-size: 8pt; color: #666666; } @page { size: letter; margin: 0.5in; } body { margin: 0; }</style></head><frameset cols="50%,50%"><frame src="about:blank"/><frame src="about:blank"/><noframes><body><div class="lab">PROBE el-frameset</div><div>CTRL control</div>TARGET</body></noframes></frameset></html>

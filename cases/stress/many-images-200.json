@@ -1,0 +1,8 @@
+{
+  "title": "200 image references",
+  "generator": "ManyImages",
+  "params": {
+    "count": 200
+  },
+  "render_pages": 1
+}

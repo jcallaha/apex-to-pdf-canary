@@ -1,0 +1,23 @@
+<!--topdfcanary
+{
+ "title": "html with a body but no head renders",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Stricter parsing: Flying Saucer (or Salesforce's cleanup before it) accepted this markup. Pass = it renders; fail = the render errors.",
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "RG-P02",
+  "kind": "regression",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "fail",
+  "checks": [
+   {
+    "type": "text",
+    "pattern": "RGP02",
+    "present": true
+   }
+  ],
+  "render_error": "fail"
+ }
+}
+-->
+<html><body><p>RGP02 no head</p></body></html>

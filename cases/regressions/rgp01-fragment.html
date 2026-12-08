@@ -1,0 +1,23 @@
+<!--topdfcanary
+{
+ "title": "A fragment with no html, head or body element renders",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Stricter parsing: Flying Saucer (or Salesforce's cleanup before it) accepted this markup. Pass = it renders; fail = the render errors.",
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "RG-P01",
+  "kind": "regression",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "fail",
+  "checks": [
+   {
+    "type": "text",
+    "pattern": "RGP01",
+    "present": true
+   }
+  ],
+  "render_error": "fail"
+ }
+}
+-->
+<p>RGP01 fragment</p>

@@ -1,0 +1,129 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Presentational and global attributes (4)",
+ "notes": "Support matrix group; <ol reversed> (HTML5), <li value=\"7\">, <ul type=\"square\">, <ul type=\"circle\">, <img width=\"192\" height=\"48\">, <img alt> (missing image), <img align=\"right\">, <img hspace=\"48\">",
+ "render_pages": 8,
+ "matrix": {
+  "probes": [
+   {
+    "id": "at-ol-reversed",
+    "area": "Presentational and global attributes",
+    "feature": "<ol reversed> (HTML5)",
+    "expects": "counts down: 2, 1",
+    "checks": [
+     {
+      "t": "text",
+      "re": "2\\.\\s*TARGET"
+     }
+    ]
+   },
+   {
+    "id": "at-li-value",
+    "area": "Presentational and global attributes",
+    "feature": "<li value=\"7\">",
+    "expects": "item numbered 7",
+    "checks": [
+     {
+      "t": "text",
+      "re": "7\\.\\s*TARGET"
+     }
+    ]
+   },
+   {
+    "id": "at-ul-type-square",
+    "area": "Presentational and global attributes",
+    "feature": "<ul type=\"square\">",
+    "expects": "square bullet",
+    "checks": [
+     {
+      "t": "marker_fill",
+      "word": "TARGET",
+      "min": 0.88
+     }
+    ]
+   },
+   {
+    "id": "at-ul-type-circle",
+    "area": "Presentational and global attributes",
+    "feature": "<ul type=\"circle\">",
+    "expects": "hollow circle bullet",
+    "checks": [
+     {
+      "t": "marker_fill",
+      "word": "TARGET",
+      "max": 0.6
+     }
+    ]
+   },
+   {
+    "id": "at-img-size",
+    "area": "Presentational and global attributes",
+    "feature": "<img width=\"192\" height=\"48\">",
+    "expects": "image scaled to 192 x 48 px",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#dc2828",
+      "tol": 50,
+      "w": [
+       0.9,
+       1.1
+      ],
+      "h": [
+       0.2,
+       0.3
+      ]
+     }
+    ]
+   },
+   {
+    "id": "at-img-alt",
+    "area": "Presentational and global attributes",
+    "feature": "<img alt> (missing image)",
+    "expects": "alt text shown in place of the image",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "at-img-align",
+    "area": "Presentational and global attributes",
+    "feature": "<img align=\"right\">",
+    "expects": "image floats to the right margin",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#dc2828",
+      "tol": 50,
+      "left": [
+       7.4,
+       7.6
+      ]
+     }
+    ]
+   },
+   {
+    "id": "at-img-hspace",
+    "area": "Presentational and global attributes",
+    "feature": "<img hspace=\"48\">",
+    "expects": "48px space beside the image",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#dc2828",
+      "tol": 50,
+      "left": [
+       0.95,
+       1.1
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:at-ol-reversed--><div class="pg"><div class="lab">PROBE at-ol-reversed &lt;ol reversed&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <ol reversed="reversed"><li>TARGET</li><li>SECOND</li></ol> AFTER</div></div><!--/probe:at-ol-reversed--><!--probe:at-li-value--><div class="pg brk"><div class="lab">PROBE at-li-value &lt;li value="7"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <ol><li value="7">TARGET</li></ol> AFTER</div></div><!--/probe:at-li-value--><!--probe:at-ul-type-square--><div class="pg brk"><div class="lab">PROBE at-ul-type-square &lt;ul type="square"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <ul type="square" style="font-size:36pt"><li>TARGET</li></ul> AFTER</div></div><!--/probe:at-ul-type-square--><!--probe:at-ul-type-circle--><div class="pg brk"><div class="lab">PROBE at-ul-type-circle &lt;ul type="circle"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <ul type="circle" style="font-size:36pt"><li>TARGET</li></ul> AFTER</div></div><!--/probe:at-ul-type-circle--><!--probe:at-img-size--><div class="pg brk"><div class="lab">PROBE at-img-size &lt;img width="192" height="48"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <img src="{{ASSETS}}/sample.png" width="192" height="48"/> AFTER</div></div><!--/probe:at-img-size--><!--probe:at-img-alt--><div class="pg brk"><div class="lab">PROBE at-img-alt &lt;img alt&gt; (missing image)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <img src="{{ASSETS}}/no-such-image.png" alt="TARGET"/> AFTER</div></div><!--/probe:at-img-alt--><!--probe:at-img-align--><div class="pg brk"><div class="lab">PROBE at-img-align &lt;img align="right"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <img src="{{ASSETS}}/sample.png" align="right" width="96" height="96"/> AFTER</div></div><!--/probe:at-img-align--><!--probe:at-img-hspace--><div class="pg brk"><div class="lab">PROBE at-img-hspace &lt;img hspace="48"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <br/><img src="{{ASSETS}}/sample.png" hspace="48" width="96" height="96"/> AFTER</div></div><!--/probe:at-img-hspace--></body></html>

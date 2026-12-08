@@ -1,0 +1,41 @@
+<!--topdfcanary
+{
+  "title": ":nth-child(odd)",
+  "notes": "Works from 9.0.2 with the full nth-child parser (https://github.com/flyingsaucerproject/flyingsaucer/commit/89f06c2a); the 2011 commit only added Flying Saucer's own :even/:odd. Odd paragraphs are hidden when it works.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FP-04",
+    "kind": "fingerprint",
+    "since": "9.0.2",
+    "date": "2013-04",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "NTHODD",
+        "present": false
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "NTHEVEN2",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 1in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+div.n p:nth-child(odd) { display: none; }
+</style>
+</head>
+<body>
+<p style="font-size:8pt;color:#666">FP-04 :nth-child(odd)</p>
+<div class='n'><p>NTHODD1</p><p>NTHEVEN2</p><p>NTHODD3</p><p>NTHEVEN4</p></div>
+</body>
+</html>

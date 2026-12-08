@@ -1,0 +1,137 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Elements: HTML5 (4)",
+ "notes": "Support matrix group; <audio>, <canvas>, <picture> / <source>, <embed>, <svg> (inline), <math> (MathML), <ruby> / <rt> / <rp>, <datalist>",
+ "render_pages": 8,
+ "matrix": {
+  "probes": [
+   {
+    "id": "h5-audio",
+    "area": "Elements: HTML5",
+    "feature": "<audio>",
+    "expects": "fallback text hidden",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     }
+    ]
+   },
+   {
+    "id": "h5-canvas",
+    "area": "Elements: HTML5",
+    "feature": "<canvas>",
+    "expects": "a 160 x 90 px box; fallback text hidden",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     },
+     {
+      "t": "gap",
+      "a": "BEFORE",
+      "b": "AFTER",
+      "min": 1.2
+     }
+    ]
+   },
+   {
+    "id": "h5-picture",
+    "area": "Elements: HTML5",
+    "feature": "<picture> / <source>",
+    "expects": "the img inside is drawn",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#dc2828",
+      "tol": 50
+     }
+    ]
+   },
+   {
+    "id": "h5-embed",
+    "area": "Elements: HTML5",
+    "feature": "<embed>",
+    "expects": "image drawn",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#dc2828",
+      "tol": 50
+     }
+    ]
+   },
+   {
+    "id": "h5-svg",
+    "area": "Elements: HTML5",
+    "feature": "<svg> (inline)",
+    "expects": "red 100 x 50 px rectangle",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#ff0000",
+      "tol": 50,
+      "w": [
+       0.95,
+       1.12
+      ],
+      "h": [
+       0.45,
+       0.58
+      ]
+     }
+    ]
+   },
+   {
+    "id": "h5-math",
+    "area": "Elements: HTML5",
+    "feature": "<math> (MathML)",
+    "expects": "fraction: numerator above denominator",
+    "checks": [
+     {
+      "t": "dy",
+      "a": "TARGET",
+      "b": "DENOM",
+      "min": 0.05
+     }
+    ]
+   },
+   {
+    "id": "h5-ruby",
+    "area": "Elements: HTML5",
+    "feature": "<ruby> / <rt> / <rp>",
+    "expects": "annotation above the base text, parentheses hidden",
+    "checks": [
+     {
+      "t": "dy",
+      "a": "RUBYTEXT",
+      "b": "TARGET",
+      "min": 0.05
+     },
+     {
+      "t": "text",
+      "re": "\\(\\s*RUBYTEXT",
+      "present": false
+     }
+    ]
+   },
+   {
+    "id": "h5-datalist",
+    "area": "Elements: HTML5",
+    "feature": "<datalist>",
+    "expects": "hidden",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:h5-audio--><div class="pg"><div class="lab">PROBE h5-audio &lt;audio&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <audio controls="controls">TARGET</audio> AFTER</div></div><!--/probe:h5-audio--><!--probe:h5-canvas--><div class="pg brk"><div class="lab">PROBE h5-canvas &lt;canvas&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <canvas width="160" height="90">TARGET</canvas> AFTER</div></div><!--/probe:h5-canvas--><!--probe:h5-picture--><div class="pg brk"><div class="lab">PROBE h5-picture &lt;picture&gt; / &lt;source&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <picture><source srcset="{{ASSETS}}/sample.png" type="image/png"/><img src="{{ASSETS}}/sample.png" width="96" height="96"/></picture> AFTER</div></div><!--/probe:h5-picture--><!--probe:h5-embed--><div class="pg brk"><div class="lab">PROBE h5-embed &lt;embed&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <embed src="{{ASSETS}}/sample.png" type="image/png" width="96" height="96"/> AFTER</div></div><!--/probe:h5-embed--><!--probe:h5-svg--><div class="pg brk"><div class="lab">PROBE h5-svg &lt;svg&gt; (inline)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <svg xmlns="http://www.w3.org/2000/svg" width="100" height="50"><rect width="100" height="50" fill="#ff0000"/></svg> AFTER</div></div><!--/probe:h5-svg--><!--probe:h5-math--><div class="pg brk"><div class="lab">PROBE h5-math &lt;math&gt; (MathML)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>TARGET</mi><mi>DENOM</mi></mfrac></math> AFTER</div></div><!--/probe:h5-math--><!--probe:h5-ruby--><div class="pg brk"><div class="lab">PROBE h5-ruby &lt;ruby&gt; / &lt;rt&gt; / &lt;rp&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <ruby>TARGET<rp>(</rp><rt>RUBYTEXT</rt><rp>)</rp></ruby> AFTER</div></div><!--/probe:h5-ruby--><!--probe:h5-datalist--><div class="pg brk"><div class="lab">PROBE h5-datalist &lt;datalist&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <datalist><option>TARGET</option></datalist> AFTER</div></div><!--/probe:h5-datalist--></body></html>

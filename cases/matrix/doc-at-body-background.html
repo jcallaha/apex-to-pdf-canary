@@ -1,0 +1,29 @@
+<!--topdfcanary
+{
+ "title": "Matrix: <body background>",
+ "notes": "Support matrix, own document (Presentational and global attributes)",
+ "render_pages": 1,
+ "matrix": {
+  "probes": [
+   {
+    "id": "at-body-background",
+    "area": "Presentational and global attributes",
+    "feature": "<body background>",
+    "expects": "image tiled over the page",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#dc2828",
+      "tol": 50,
+      "w": [
+       3,
+       9
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body background="{{ASSETS}}/sample.png"><div class="pg"><div class="lab">PROBE at-body-background &lt;body background&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE TARGET AFTER</div></div></body></html>

@@ -1,0 +1,9 @@
+{
+  "ideas": [{"url": "https://ideas.salesforce.com/s/idea/a0BHp000016Kpp1MAC", "title": "Cant wrap long text with no whitespaces in VF page", "status": "Open / Submitted", "points": 30, "checked": "2026-12-06"}],
+  "title": "5000-character unbreakable word",
+  "generator": "UnbreakableString",
+  "params": {
+    "length": 5000
+  },
+  "notes": "Docs: lines without break points overflow the page edge."
+}

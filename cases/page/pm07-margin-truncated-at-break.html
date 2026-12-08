@@ -1,0 +1,47 @@
+<!--topdfcanary
+{
+  "title": "Top margin is dropped after an unforced page break",
+  "notes": "CSS 2.1 13.3.3: at an unforced break the margins around it are set to 0, so block 4 starts at the top of page 2's page area (0.75in), not 1in lower. WPT pagination/page-break-margins-*.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-07",
+    "kind": "feature",
+    "since": "none",
+    "date": "CSS 2.1",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "words",
+        "pattern": "^BLK4$",
+        "page": 2,
+        "top_in": [
+          0.7,
+          1.15
+        ]
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "BLK4",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+.b { height: 2in; margin-top: 1in; border: 1px solid #888; }
+</style>
+</head>
+<body>
+<div class='b'>BLK1</div>
+<div class='b'>BLK2</div>
+<div class='b'>BLK3</div>
+<div class='b'>BLK4</div>
+</body>
+</html>

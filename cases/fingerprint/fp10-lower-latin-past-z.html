@@ -1,0 +1,51 @@
+<!--topdfcanary
+{
+  "title": "lower-latin list markers past 26",
+  "notes": "Fixed Sep 2014 (https://github.com/flyingsaucerproject/flyingsaucer/commit/3196ba2e). Before the fix item 26 shows 'a@' instead of 'z'.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FP-10",
+    "kind": "fingerprint",
+    "since": "9.0.7",
+    "date": "2014-10",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "z\\.\\s*LATIN26",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "aa\\.\\s*LATIN27",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "@",
+        "present": false
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "LATIN28",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.5in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+
+</style>
+</head>
+<body>
+<p style="font-size:8pt;color:#666">FP-10 lower-latin 26+</p>
+<ol style='list-style-type:lower-latin;font-size:9pt;line-height:1.2'><li>LATIN01</li><li>LATIN02</li><li>LATIN03</li><li>LATIN04</li><li>LATIN05</li><li>LATIN06</li><li>LATIN07</li><li>LATIN08</li><li>LATIN09</li><li>LATIN10</li><li>LATIN11</li><li>LATIN12</li><li>LATIN13</li><li>LATIN14</li><li>LATIN15</li><li>LATIN16</li><li>LATIN17</li><li>LATIN18</li><li>LATIN19</li><li>LATIN20</li><li>LATIN21</li><li>LATIN22</li><li>LATIN23</li><li>LATIN24</li><li>LATIN25</li><li>LATIN26</li><li>LATIN27</li><li>LATIN28</li></ol>
+</body>
+</html>

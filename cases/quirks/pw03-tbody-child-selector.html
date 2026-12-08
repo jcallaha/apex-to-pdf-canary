@@ -1,0 +1,59 @@
+<!--topdfcanary
+{
+  "title": "table > tbody > tr > td matches nothing without a written <tbody>",
+  "notes": "Source: Portwood (https://github.com/Portwood-Global-Solutions/Portwood), html-template-authoring skill and DocGenTemplateLinter: the parse tree has no implied <tbody>, so a child selector through tbody silently matches nothing. A browser (HTML5 parser) adds tbody and paints the left cell red. Right: same selector with an explicit <tbody> (control). Pass = left cell not red.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "PW-03",
+    "kind": "quirk",
+    "since": "none",
+    "date": "",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "region",
+        "rect_in": [
+          0.7,
+          1.2,
+          2.3,
+          1.8
+        ],
+        "color": "#ff0000",
+        "tol": 60,
+        "max_frac": 0.05
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "region",
+        "rect_in": [
+          4.2,
+          1.2,
+          5.8,
+          1.8
+        ],
+        "color": "#ff0000",
+        "tol": 60,
+        "min_frac": 0.8
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+td.c { width: 2in; height: 1in; vertical-align: top; font-size: 9pt; }
+table > tbody > tr > td.c { background: #ff0000; }
+</style>
+</head>
+<body>
+<div class="label">PW-03 tbody child selector</div>
+<div class="abs" style="left:0.5in; top:1in"><table cellspacing="0" cellpadding="0"><tr><td class="c">NOTBODY</td></tr></table></div>
+<div class="abs" style="left:4in; top:1in"><table cellspacing="0" cellpadding="0"><tbody><tr><td class="c">WITHTBODY</td></tr></tbody></table></div>
+</body>
+</html>

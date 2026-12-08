@@ -1,0 +1,40 @@
+<!--topdfcanary
+{
+ "title": "An @font-face font (Bitstream Vera from a static resource) is embedded and used",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Worked on Flying Saucer, broken on the accessible engine when it was measured. Pass = it works; a newly passing case opens a regression-fixed issue.",
+ "render_pages": 3,
+ "fingerprint": {
+  "id": "RG-06",
+  "kind": "regression",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "fail",
+  "checks": [
+   {
+    "type": "font",
+    "name": "(?i)vera",
+    "present": true
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "RG06",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>RG06</title>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+@font-face { font-family: 'Bitstream Vera Sans'; src: url('{{ASSETS}}/fonts/Vera.ttf'); -fs-pdf-font-embed: embed; -fs-pdf-font-encoding: Identity-H; } .c { font-family: 'Bitstream Vera Sans', serif; font-size: 20pt; }
+</style>
+</head>
+<body>
+<p class='c'>RG06 CUSTOMFONT Hamburgefonstiv</p>
+</body>
+</html>

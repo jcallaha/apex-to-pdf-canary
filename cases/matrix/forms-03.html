@@ -1,0 +1,159 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Form controls (3)",
+ "notes": "Support matrix group; <input type=\"search\"> (HTML5), <input type=\"number\"> (HTML5), <input type=\"date\"> (HTML5), <input type=\"time\"> (HTML5), <input type=\"datetime-local\"> (HTML5), <input type=\"month\"> (HTML5), <input type=\"week\"> (HTML5)",
+ "render_pages": 7,
+ "matrix": {
+  "probes": [
+   {
+    "id": "fc-search",
+    "area": "Form controls",
+    "feature": "<input type=\"search\"> (HTML5)",
+    "expects": "box with the value in it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "box_around",
+      "word": "TARGET",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-number",
+    "area": "Form controls",
+    "feature": "<input type=\"number\"> (HTML5)",
+    "expects": "box with the value in it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "12345"
+     },
+     {
+      "t": "box_around",
+      "word": "12345",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-date",
+    "area": "Form controls",
+    "feature": "<input type=\"date\"> (HTML5)",
+    "expects": "box with the value in it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "2026\\-12\\-06"
+     },
+     {
+      "t": "box_around",
+      "word": "2026\\-12\\-06",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-time",
+    "area": "Form controls",
+    "feature": "<input type=\"time\"> (HTML5)",
+    "expects": "box with the value in it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "12:30"
+     },
+     {
+      "t": "box_around",
+      "word": "12:30",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-datetime-local",
+    "area": "Form controls",
+    "feature": "<input type=\"datetime-local\"> (HTML5)",
+    "expects": "box with the value in it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "2026\\-12\\-06T12:30"
+     },
+     {
+      "t": "box_around",
+      "word": "2026\\-12\\-06T12:30",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-month",
+    "area": "Form controls",
+    "feature": "<input type=\"month\"> (HTML5)",
+    "expects": "box with the value in it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "2026\\-12"
+     },
+     {
+      "t": "box_around",
+      "word": "2026\\-12",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-week",
+    "area": "Form controls",
+    "feature": "<input type=\"week\"> (HTML5)",
+    "expects": "box with the value in it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "2026\\-W49"
+     },
+     {
+      "t": "box_around",
+      "word": "2026\\-W49",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:fc-search--><div class="pg"><div class="lab">PROBE fc-search &lt;input type="search"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="search" value="TARGET"/> AFTER</div></div><!--/probe:fc-search--><!--probe:fc-number--><div class="pg brk"><div class="lab">PROBE fc-number &lt;input type="number"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="number" value="12345"/> AFTER</div></div><!--/probe:fc-number--><!--probe:fc-date--><div class="pg brk"><div class="lab">PROBE fc-date &lt;input type="date"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="date" value="2026-12-06"/> AFTER</div></div><!--/probe:fc-date--><!--probe:fc-time--><div class="pg brk"><div class="lab">PROBE fc-time &lt;input type="time"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="time" value="12:30"/> AFTER</div></div><!--/probe:fc-time--><!--probe:fc-datetime-local--><div class="pg brk"><div class="lab">PROBE fc-datetime-local &lt;input type="datetime-local"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="datetime-local" value="2026-12-06T12:30"/> AFTER</div></div><!--/probe:fc-datetime-local--><!--probe:fc-month--><div class="pg brk"><div class="lab">PROBE fc-month &lt;input type="month"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="month" value="2026-12"/> AFTER</div></div><!--/probe:fc-month--><!--probe:fc-week--><div class="pg brk"><div class="lab">PROBE fc-week &lt;input type="week"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="week" value="2026-W49"/> AFTER</div></div><!--/probe:fc-week--></body></html>

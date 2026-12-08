@@ -1,0 +1,130 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Elements: HTML 4.01 / XHTML 1.0 (5)",
+ "notes": "Support matrix group; <object> (image), <object> (unknown type), <param>, <applet>, <iframe>, <noscript>, <script>, <style> in body",
+ "render_pages": 8,
+ "matrix": {
+  "probes": [
+   {
+    "id": "el-object-img",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<object> (image)",
+    "expects": "image drawn, fallback text hidden",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#dc2828",
+      "tol": 50
+     },
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     }
+    ]
+   },
+   {
+    "id": "el-object-fallback",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<object> (unknown type)",
+    "expects": "fallback content shown",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-param",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<param>",
+    "expects": "not rendered",
+    "checks": [
+     {
+      "t": "text",
+      "re": "PARAMVAL",
+      "present": false
+     }
+    ]
+   },
+   {
+    "id": "el-applet",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<applet>",
+    "expects": "fallback content shown (no Java)",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-iframe",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<iframe>",
+    "expects": "a 200 x 60 px frame box; fallback text hidden",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     },
+     {
+      "t": "ink_between",
+      "a": "BEFORE",
+      "b": "AFTER",
+      "gap": 1.5,
+      "min": 0.01
+     }
+    ]
+   },
+   {
+    "id": "el-noscript",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<noscript>",
+    "expects": "content shown (there is no scripting)",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-script",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<script>",
+    "expects": "neither shown nor run",
+    "checks": [
+     {
+      "t": "text",
+      "re": "JSRAN",
+      "present": false
+     },
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-style-body",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<style> in body",
+    "expects": "rules apply",
+    "checks": [
+     {
+      "t": "color",
+      "color": "#ff0000",
+      "word": "TARGET",
+      "tol": 70
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:el-object-img--><div class="pg"><div class="lab">PROBE el-object-img &lt;object&gt; (image)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <object data="{{ASSETS}}/sample.png" type="image/png" width="96" height="96">TARGET</object> AFTER</div></div><!--/probe:el-object-img--><!--probe:el-object-fallback--><div class="pg brk"><div class="lab">PROBE el-object-fallback &lt;object&gt; (unknown type)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <object data="movie.swf" type="application/x-shockwave-flash" width="100" height="40">TARGET</object> AFTER</div></div><!--/probe:el-object-fallback--><!--probe:el-param--><div class="pg brk"><div class="lab">PROBE el-param &lt;param&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <object type="application/x-unknown"><param name="p1" value="PARAMVAL"/>TARGET</object> AFTER</div></div><!--/probe:el-param--><!--probe:el-applet--><div class="pg brk"><div class="lab">PROBE el-applet &lt;applet&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <applet code="Missing.class" width="100" height="40">TARGET</applet> AFTER</div></div><!--/probe:el-applet--><!--probe:el-iframe--><div class="pg brk"><div class="lab">PROBE el-iframe &lt;iframe&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <iframe src="about:blank" width="200" height="60">TARGET</iframe> AFTER</div></div><!--/probe:el-iframe--><!--probe:el-noscript--><div class="pg brk"><div class="lab">PROBE el-noscript &lt;noscript&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <noscript>TARGET</noscript> AFTER</div></div><!--/probe:el-noscript--><!--probe:el-script--><div class="pg brk"><div class="lab">PROBE el-script &lt;script&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <script type="text/javascript">document.write("JSRAN");</script>TARGET AFTER</div></div><!--/probe:el-script--><!--probe:el-style-body--><div class="pg brk"><div class="lab">PROBE el-style-body &lt;style&gt; in body</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <style type="text/css">.sb { color: #ff0000; }</style><span class="sb">TARGET</span> AFTER</div></div><!--/probe:el-style-body--></body></html>

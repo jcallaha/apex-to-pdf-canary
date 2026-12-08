@@ -1,0 +1,44 @@
+<!--topdfcanary
+{
+  "title": "@page size with three values",
+  "notes": "'size: 100mm 50mm landscape' parsed from 9.9.3. Either orientation passes; the default page fails.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FP-20",
+    "kind": "fingerprint",
+    "since": "9.9.3",
+    "date": "2024-09",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "page_size",
+        "size_pt": [
+          283.46,
+          141.73
+        ],
+        "tol": 3
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "THREEVALUES",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: 100mm 50mm landscape; margin: 5mm; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+
+</style>
+</head>
+<body>
+<p style="font-size:8pt;color:#666">FP-20</p>
+<p>THREEVALUES</p>
+</body>
+</html>

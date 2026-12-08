@@ -1,0 +1,9 @@
+{
+  "title": "Character sweep U+0020-U+024F in Helvetica",
+  "generator": "CharacterSweep",
+  "params": {
+    "start": 32,
+    "end": 591,
+    "font_family": "Helvetica"
+  }
+}

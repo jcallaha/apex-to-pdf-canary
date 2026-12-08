@@ -1,0 +1,106 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Elements: tables (1)",
+ "notes": "Support matrix group; <table> / <tr> / <td>, <th>, <caption>, <thead> / <tfoot> / <tbody>, <col>, <colgroup>",
+ "render_pages": 6,
+ "matrix": {
+  "probes": [
+   {
+    "id": "tb-table",
+    "area": "Elements: tables",
+    "feature": "<table> / <tr> / <td>",
+    "expects": "cells side by side, table on its own line",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     },
+     {
+      "t": "same_line",
+      "a": "TARGET",
+      "b": "CELLB"
+     }
+    ]
+   },
+   {
+    "id": "tb-th",
+    "area": "Elements: tables",
+    "feature": "<th>",
+    "expects": "bold",
+    "checks": [
+     {
+      "t": "font",
+      "font": "Bold",
+      "word": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "tb-caption",
+    "area": "Elements: tables",
+    "feature": "<caption>",
+    "expects": "above the table",
+    "checks": [
+     {
+      "t": "dy",
+      "a": "TARGET",
+      "b": "CELLB",
+      "min": 0.05
+     }
+    ]
+   },
+   {
+    "id": "tb-sections",
+    "area": "Elements: tables",
+    "feature": "<thead> / <tfoot> / <tbody>",
+    "expects": "head, then body, then foot (tfoot written before tbody)",
+    "checks": [
+     {
+      "t": "dy",
+      "a": "TARGET",
+      "b": "BODYROW",
+      "min": 0.05
+     },
+     {
+      "t": "dy",
+      "a": "BODYROW",
+      "b": "FOOT",
+      "min": 0.05
+     }
+    ]
+   },
+   {
+    "id": "tb-col",
+    "area": "Elements: tables",
+    "feature": "<col>",
+    "expects": "column width from the col (3in)",
+    "checks": [
+     {
+      "t": "gap",
+      "a": "TARGET",
+      "b": "CELLB",
+      "min": 1.8
+     }
+    ]
+   },
+   {
+    "id": "tb-colgroup",
+    "area": "Elements: tables",
+    "feature": "<colgroup>",
+    "expects": "column width from the colgroup's col (288px)",
+    "checks": [
+     {
+      "t": "gap",
+      "a": "TARGET",
+      "b": "CELLB",
+      "min": 1.8
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:tb-table--><div class="pg"><div class="lab">PROBE tb-table &lt;table&gt; / &lt;tr&gt; / &lt;td&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table><tr><td>TARGET</td><td>CELLB</td></tr></table> AFTER</div></div><!--/probe:tb-table--><!--probe:tb-th--><div class="pg brk"><div class="lab">PROBE tb-th &lt;th&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table><tr><th>TARGET</th></tr></table> AFTER</div></div><!--/probe:tb-th--><!--probe:tb-caption--><div class="pg brk"><div class="lab">PROBE tb-caption &lt;caption&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table border="1"><caption>TARGET</caption><tr><td>CELLB</td></tr></table> AFTER</div></div><!--/probe:tb-caption--><!--probe:tb-sections--><div class="pg brk"><div class="lab">PROBE tb-sections &lt;thead&gt; / &lt;tfoot&gt; / &lt;tbody&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table><thead><tr><td>TARGET</td></tr></thead><tfoot><tr><td>FOOT</td></tr></tfoot><tbody><tr><td>BODYROW</td></tr></tbody></table> AFTER</div></div><!--/probe:tb-sections--><!--probe:tb-col--><div class="pg brk"><div class="lab">PROBE tb-col &lt;col&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table><col style="width:3in"/><col/><tr><td>TARGET</td><td>CELLB</td></tr></table> AFTER</div></div><!--/probe:tb-col--><!--probe:tb-colgroup--><div class="pg brk"><div class="lab">PROBE tb-colgroup &lt;colgroup&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table><colgroup><col width="288"/></colgroup><tr><td>TARGET</td><td>CELLB</td></tr></table> AFTER</div></div><!--/probe:tb-colgroup--></body></html>

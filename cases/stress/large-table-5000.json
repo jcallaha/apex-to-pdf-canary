@@ -1,0 +1,9 @@
+{
+  "title": "5000-row table",
+  "generator": "LargeTable",
+  "params": {
+    "rows": 5000,
+    "cols": 8
+  },
+  "render_pages": 1
+}

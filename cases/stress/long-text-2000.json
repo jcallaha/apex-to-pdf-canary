@@ -1,0 +1,8 @@
+{
+  "title": "2000 justified paragraphs",
+  "generator": "LongParagraphs",
+  "params": {
+    "paragraphs": 2000
+  },
+  "render_pages": 1
+}

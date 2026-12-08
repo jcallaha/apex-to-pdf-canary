@@ -1,0 +1,7 @@
+<!--topdfcanary
+{
+  "title": "<link> stylesheet and @import",
+  "notes": "No stylesheet ships in the org, so both should fail to load quietly. Shows whether external CSS fetches are attempted."
+}
+-->
+<html><head><link rel="stylesheet" type="text/css" href="{{ASSETS}}/missing.css"/><style>@import url("{{ASSETS}}/missing2.css"); body{font-family:sans-serif}</style></head><body><p>External stylesheet references.</p></body></html>

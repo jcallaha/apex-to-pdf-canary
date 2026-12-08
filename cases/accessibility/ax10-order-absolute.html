@@ -1,0 +1,42 @@
+<!--topdfcanary
+{
+ "title": "Reading order follows the HTML when absolute positioning draws content first",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Pass = the tagged PDF carries it; Flying Saucer output is untagged.",
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "AX-10",
+  "kind": "accessibility",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "unknown",
+  "checks": [
+   {
+    "type": "struct_alt_order",
+    "patterns": [
+     "ORDER-1",
+     "ORDER-2"
+    ]
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "AX10",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>AX AX10</title>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<div style='margin-top:2in'><img src="{{ASSETS}}/sample.png" style="width:0.5in;height:0.5in" alt="ORDER-1"/><p>AX10 first in HTML, drawn lower</p></div><div style='position:absolute;top:0;left:0'><img src="{{ASSETS}}/sample.png" style="width:0.5in;height:0.5in" alt="ORDER-2"/><p>second in HTML, drawn at top</p></div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!--topdfcanary
+{
+  "title": "Links: mailto:, tel:, javascript:, missing anchor, name= anchor, org URL",
+  "notes": "observed.json lists the link annotations. Which schemes survive, and what does a link to a missing id do?",
+  "render_pages": 3
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p><a href='mailto:someone@example.com'>LMAIL</a> <a href='tel:+15555550100'>LTEL</a> <a href='javascript:alert(1)'>LJS</a> <a href='#nowhere'>LMISSING</a> <a href='#named'>LNAMED</a> <a href='{{ORG_URL}}'>LORG</a> <a href='relative/page.html'>LREL</a> <a href='ftp://example.com/f'>LFTP</a></p><p style='page-break-before:always'><a name='named'>NAMEDTARGET</a></p>
+</body>
+</html>

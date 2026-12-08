@@ -1,0 +1,43 @@
+<!--topdfcanary
+{
+ "title": "Reading order follows the HTML when a float moves content to the right",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Pass = the tagged PDF carries it; Flying Saucer output is untagged.",
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "AX-09",
+  "kind": "accessibility",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "unknown",
+  "checks": [
+   {
+    "type": "struct_alt_order",
+    "patterns": [
+     "ORDER-1",
+     "ORDER-2",
+     "ORDER-3"
+    ]
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "AX09",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>AX AX09</title>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<div style='float:right;width:2in'><img src="{{ASSETS}}/sample.png" style="width:0.5in;height:0.5in" alt="ORDER-1"/><p>first in HTML, drawn right</p></div><div><img src="{{ASSETS}}/sample.png" style="width:0.5in;height:0.5in" alt="ORDER-2"/><p>AX09 second in HTML, drawn left</p></div><div style='clear:both'><img src="{{ASSETS}}/sample.png" style="width:0.5in;height:0.5in" alt="ORDER-3"/></div>
+</body>
+</html>

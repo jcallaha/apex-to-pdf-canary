@@ -1,0 +1,46 @@
+<!--topdfcanary
+{
+  "ideas": [{"url": "https://ideas.salesforce.com/s/idea/a0BHp000016Kpp1MAC", "title": "Cant wrap long text with no whitespaces in VF page", "status": "Open / Submitted", "points": 30, "checked": "2026-12-06"}],
+  "title": "word-break: break-all",
+  "notes": "A 200-character word must stay inside a 2in column (x 1 to 3in).",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FUT-01",
+    "kind": "future",
+    "since": "9.11.0",
+    "date": "2024-11",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "words",
+        "pattern": "BREAKALL|xxx",
+        "mode": "all",
+        "max_in": 3.15
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "words",
+        "pattern": "BREAKALL",
+        "mode": "all",
+        "min_in": 0
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">FUT-01 word-break</div>
+<div class='abs' style='left:1in;top:1in;width:2in;font-size:10pt;word-break:break-all'>BREAKALLxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</div>
+</body>
+</html>

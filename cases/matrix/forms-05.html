@@ -1,0 +1,109 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Form controls (5)",
+ "notes": "Support matrix group; <button>, <fieldset> / <legend>, <label>, placeholder (HTML5), <input size=\"40\">",
+ "render_pages": 5,
+ "matrix": {
+  "probes": [
+   {
+    "id": "fc-button-element",
+    "area": "Form controls",
+    "feature": "<button>",
+    "expects": "button with the content as label",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "box_around",
+      "word": "TARGET",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-fieldset",
+    "area": "Form controls",
+    "feature": "<fieldset> / <legend>",
+    "expects": "border round the content, legend shown",
+    "checks": [
+     {
+      "t": "text",
+      "re": "LEGENDW"
+     },
+     {
+      "t": "vline_left",
+      "word": "TARGET"
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-label",
+    "area": "Form controls",
+    "feature": "<label>",
+    "expects": "inline text",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-placeholder",
+    "area": "Form controls",
+    "feature": "placeholder (HTML5)",
+    "expects": "placeholder text shown in the empty box",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-size",
+    "area": "Form controls",
+    "feature": "<input size=\"40\">",
+    "expects": "box about 40 characters wide",
+    "checks": [
+     {
+      "t": "ink_between",
+      "a": "BEFORE",
+      "b": "AFTER",
+      "gap": 2.0,
+      "min": 0.01
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:fc-button-element--><div class="pg"><div class="lab">PROBE fc-button-element &lt;button&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <button type="button">TARGET</button> AFTER</div></div><!--/probe:fc-button-element--><!--probe:fc-fieldset--><div class="pg brk"><div class="lab">PROBE fc-fieldset &lt;fieldset&gt; / &lt;legend&gt;</div><div class="ctl">CTRL control</div><div class="slot"><fieldset><legend>LEGENDW</legend><div>TARGET</div></fieldset></div></div><!--/probe:fc-fieldset--><!--probe:fc-label--><div class="pg brk"><div class="lab">PROBE fc-label &lt;label&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <label>TARGET</label> AFTER</div></div><!--/probe:fc-label--><!--probe:fc-placeholder--><div class="pg brk"><div class="lab">PROBE fc-placeholder placeholder (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="text" placeholder="TARGET"/> AFTER</div></div><!--/probe:fc-placeholder--><!--probe:fc-size--><div class="pg brk"><div class="lab">PROBE fc-size &lt;input size="40"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="text" size="40"/> AFTER</div></div><!--/probe:fc-size--></body></html>

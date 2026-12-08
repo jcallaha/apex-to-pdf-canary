@@ -1,0 +1,8 @@
+<!--topdfcanary
+{
+  "title": "MathML, namespaced SVG, xml:lang, custom elements, bdo, ruby",
+  "notes": "Elements the renderer has no layout for: do they render as inline text, vanish, or fail?",
+  "render_pages": 3
+}
+-->
+<html xmlns='http://www.w3.org/1999/xhtml' xmlns:svg='http://www.w3.org/2000/svg' xml:lang='en'><head><title>ns</title></head><body><p>MATH <math xmlns='http://www.w3.org/1998/Math/MathML'><mi>x</mi><mo>=</mo><mn>2</mn></math></p><p>SVGNS <svg:svg width='40' height='20'><svg:rect width='40' height='20' fill='red'/></svg:svg></p><p><my-widget>CUSTOMEL</my-widget> <bdo dir='rtl'>BDORTL</bdo> <ruby>漢<rt>kan</rt></ruby> RUBY</p><p xml:lang='fr' lang='fr'>« FRQUOTE »</p></body></html>

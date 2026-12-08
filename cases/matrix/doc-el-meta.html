@@ -1,0 +1,35 @@
+<!--topdfcanary
+{
+ "title": "Matrix: <meta name=author|subject|keywords>",
+ "notes": "Support matrix, own document (Elements: document and head)",
+ "render_pages": 1,
+ "matrix": {
+  "probes": [
+   {
+    "id": "el-meta",
+    "area": "Elements: document and head",
+    "feature": "<meta name=author|subject|keywords>",
+    "expects": "copied to the PDF document info",
+    "checks": [
+     {
+      "t": "info",
+      "field": "Author",
+      "re": "MetaAuthor"
+     },
+     {
+      "t": "info",
+      "field": "Subject",
+      "re": "MetaSubject"
+     },
+     {
+      "t": "info",
+      "field": "Keywords",
+      "re": "MetaKeywords"
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style><meta name="author" content="MetaAuthor"/><meta name="subject" content="MetaSubject"/><meta name="keywords" content="MetaKeywords"/></head><body><div class="pg"><div class="lab">PROBE el-meta &lt;meta name=author|subject|keywords&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE TARGET AFTER</div></div></body></html>

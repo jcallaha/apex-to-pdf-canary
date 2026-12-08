@@ -1,0 +1,69 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Elements: HTML 4.01 / XHTML 1.0 (8)",
+ "notes": "Support matrix group; <isindex prompt>, <p>, <pre>",
+ "render_pages": 3,
+ "matrix": {
+  "probes": [
+   {
+    "id": "el-isindex",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<isindex prompt>",
+    "expects": "prompt text and a text field (HTML 4; dropped in HTML5)",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-p",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<p>",
+    "expects": "block with 1em vertical margins",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     },
+     {
+      "t": "dy",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "min": 0.28
+     }
+    ]
+   },
+   {
+    "id": "el-pre",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<pre>",
+    "expects": "monospace, spaces kept",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     },
+     {
+      "t": "font",
+      "font": "Courier|Mono",
+      "word": "TARGET"
+     },
+     {
+      "t": "gap",
+      "a": "TARGET",
+      "b": "GAP",
+      "min": 0.3
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:el-isindex--><div class="pg"><div class="lab">PROBE el-isindex &lt;isindex prompt&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <isindex prompt="TARGET"/> AFTER</div></div><!--/probe:el-isindex--><!--probe:el-p--><div class="pg brk"><div class="lab">PROBE el-p &lt;p&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <p>TARGET</p> AFTER</div></div><!--/probe:el-p--><!--probe:el-pre--><div class="pg brk"><div class="lab">PROBE el-pre &lt;pre&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <pre>TARGET       GAP</pre> AFTER</div></div><!--/probe:el-pre--></body></html>

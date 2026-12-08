@@ -1,0 +1,55 @@
+<!--topdfcanary
+{
+  "title": "Characters outside the BMP (surrogate pairs)",
+  "notes": "W-4940489 (Closed): supplementary-plane characters such as U+20BB7 (𠮷) and U+29E3D (𩸽) disappear under renderAs=\"pdf\" with Arial Unicode MS. Note Arial Unicode MS itself has no glyphs above U+FFFF, so passing needs a fallback font or a new engine. Pass = both characters survive into the PDF text.",
+  "known_issues": [
+    {
+      "id": "W-4940489",
+      "url": "https://help.salesforce.com/s/issue?id=a028c00000gAxKlAAK",
+      "title": "Surrogate pair characters are not displayed when using renderAs=\"pdf\" in Visualforce",
+      "status": "Closed",
+      "checked": "2026-12-07"
+    }
+  ],
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "KI-09",
+    "kind": "known-issue",
+    "since": "none",
+    "date": "",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "𠮷",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "𩸽",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "KISURR",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html lang="en-US">
+<head>
+<title>Characters outside the BMP (surrogate pairs)</title>
+<style>
+@page { size: letter; margin: 1in; }
+body { font-family: sans-serif; font-size: 11pt; }
+p { font-family: 'Arial Unicode MS'; font-size: 14pt; }
+</style>
+</head>
+<body>
+<p>KISURR 𠮷 yoshi 𩸽 hokke END</p>
+</body>
+</html>

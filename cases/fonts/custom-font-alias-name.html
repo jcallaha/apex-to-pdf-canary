@@ -1,0 +1,17 @@
+<!--topdfcanary
+{
+  "title": "Custom font: made-up family name",
+  "notes": "Today the file loads but is ignored and the text falls back to serif: the family name must match the font file. Font: Bitstream Vera Sans (free licence, ToPdfCanaryAssets/fonts). See the Reddit post 'How to use custom fonts natively in Salesforce with Blob.toPDF()' (Portwood). A missing font file fails the whole render (fonts/font-face).",
+  "expect": {
+    "ok": true
+  }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style>
+@page { size: letter; margin: 0.75in; }
+@font-face { font-family: 'ToPdfCanaryVera'; src: url('{{ASSETS}}/fonts/Vera.ttf'); -fs-pdf-font-embed: embed; -fs-pdf-font-encoding: Identity-H; font-weight: 400; font-style: normal; }
+.c { font-family: 'ToPdfCanaryVera', serif; font-size: 28pt; }
+</style></head><body>
+<p class='c'>CUSTOMFONT Hamburgefonstiv 0123456789 &#224;&#233;&#238;&#245;&#252; &#8364;</p>
+<p style='font-family: serif; font-size: 28pt'>FALLBACK serif: Hamburgefonstiv 0123456789</p>
+</body></html>

@@ -1,0 +1,48 @@
+<!--topdfcanary
+{
+  "title": "No line break where an inline element starts inside a word",
+  "notes": "Fixed in 10.8.0 (#752). Older builds break SPLIT<b>WORD</b>TAIL at the <b>. (Replaces linear-gradient: Flying Saucer parses gradients but its PDF output does not draw them, even in 10.8.0.)",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FUT-03",
+    "kind": "future",
+    "since": "10.8.0",
+    "date": "2026-11",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "SPLITWORDTAIL",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "SPLIT",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "TAIL",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">FUT-03 inline element in word</div>
+<div class='abs' style='left:1in;top:1in;width:1.2in;font-size:12pt'>aa bb SPLIT<b>WORD</b>TAIL end</div>
+</body>
+</html>

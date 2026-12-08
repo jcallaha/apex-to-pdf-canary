@@ -1,0 +1,97 @@
+<!--topdfcanary
+{
+  "title": "Blob.toPdf release-update smoke test: /resource images and a style block",
+  "notes": "W-24605419 (Summer '26 release update 'Use Visualforce PDF Rendering Service with Apex Blob.toPdf()' not enforced in some orgs; there these inputs threw InvalidParameterValueException), W-10251970 (static resource image threw the same) and W-11379452 (image callouts to Hyperforce timed out). Their repro, adapted: a root-relative /resource image, an absolute My Domain /resource image and a style rule. Pass = it renders, the red and blue squares are drawn and the paragraph is red.",
+  "known_issues": [
+    {
+      "id": "W-24605419",
+      "url": "https://help.salesforce.com/s/issue?id=a02g700000CA4zVAAT",
+      "title": "Blob.toPdf() feature was not automatically enforced for some orgs after 262 release",
+      "status": "In Review",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "W-10251970",
+      "url": "https://help.salesforce.com/s/issue?id=a028c00000gAz8bAAC",
+      "title": "Blob.toPdf throws System.InvalidParameterValueException when image reference is a static resource",
+      "status": "Solution Deployed (Spring '22)",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "W-11379452",
+      "url": "https://help.salesforce.com/s/issue?id=a028c00000gAwqqAAC",
+      "title": "Blob.toPdf() image callouts to Hyperforce environments timeout and return System.InvalidParameterValueException",
+      "status": "Solution Deploying (Spring '26)",
+      "checked": "2026-12-07"
+    }
+  ],
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "KI-06",
+    "kind": "known-issue",
+    "since": "none",
+    "date": "",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "region",
+        "rect_in": [
+          1.1,
+          1.85,
+          1.5,
+          2.25
+        ],
+        "color": "#ff0000",
+        "tol": 60,
+        "min_frac": 0.8
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          2.7,
+          1.85,
+          3.1,
+          2.25
+        ],
+        "color": "#0000ff",
+        "tol": 60,
+        "min_frac": 0.8
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.0,
+          1.0,
+          3.0,
+          1.25
+        ],
+        "color": "#ff0000",
+        "tol": 80,
+        "min_frac": 0.02
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "KIREDTEXT",
+        "present": true
+      }
+    ],
+    "render_error": "fail"
+  }
+}
+-->
+<html lang="en-US">
+<head>
+<title>Blob.toPdf release-update smoke test: /resource images and a style block</title>
+<style>
+@page { size: letter; margin: 1in; }
+body { font-family: sans-serif; font-size: 11pt; }
+p { color: red; font-size: 16pt; }
+</style>
+</head>
+<body>
+<p style="margin:0">KIREDTEXT KIREDTEXT KIREDTEXT</p>
+<div style="margin-top:0.4in"><img src="/resource/ToPdfCanaryAssets/pw-red.png" style="width:0.6in;height:0.6in"/><img src="{{ASSETS}}/pw-blue.png" style="width:0.6in;height:0.6in;margin-left:0.9in"/></div>
+</body>
+</html>

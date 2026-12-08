@@ -1,0 +1,115 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Presentational and global attributes (2)",
+ "notes": "Support matrix group; <td align=\"right\">, <td valign=\"bottom|top\">, <td nowrap>, <table bgcolor>, <tr bgcolor>, <td bgcolor>, <td background>, <table border=\"1\">",
+ "render_pages": 8,
+ "matrix": {
+  "probes": [
+   {
+    "id": "at-td-align",
+    "area": "Presentational and global attributes",
+    "feature": "<td align=\"right\">",
+    "expects": "cell text right-aligned",
+    "checks": [
+     {
+      "t": "right",
+      "tol": 0.35
+     }
+    ]
+   },
+   {
+    "id": "at-td-valign",
+    "area": "Presentational and global attributes",
+    "feature": "<td valign=\"bottom|top\">",
+    "expects": "bottom cell text sits lower than top cell text",
+    "checks": [
+     {
+      "t": "dy",
+      "a": "CELLB",
+      "b": "TARGET",
+      "min": 0.7
+     }
+    ]
+   },
+   {
+    "id": "at-td-nowrap",
+    "area": "Presentational and global attributes",
+    "feature": "<td nowrap>",
+    "expects": "no wrapping in a narrow table",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "TARGET",
+      "b": "LASTW"
+     }
+    ]
+   },
+   {
+    "id": "at-table-bgcolor",
+    "area": "Presentational and global attributes",
+    "feature": "<table bgcolor>",
+    "expects": "red background",
+    "checks": [
+     {
+      "t": "bg",
+      "color": "#ff0000",
+      "word": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "at-tr-bgcolor",
+    "area": "Presentational and global attributes",
+    "feature": "<tr bgcolor>",
+    "expects": "red background",
+    "checks": [
+     {
+      "t": "bg",
+      "color": "#ff0000",
+      "word": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "at-td-bgcolor",
+    "area": "Presentational and global attributes",
+    "feature": "<td bgcolor>",
+    "expects": "red background",
+    "checks": [
+     {
+      "t": "bg",
+      "color": "#ff0000",
+      "word": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "at-td-background",
+    "area": "Presentational and global attributes",
+    "feature": "<td background>",
+    "expects": "image tiled behind the cell",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#dc2828",
+      "tol": 50
+     }
+    ]
+   },
+   {
+    "id": "at-table-border",
+    "area": "Presentational and global attributes",
+    "feature": "<table border=\"1\">",
+    "expects": "cell borders drawn",
+    "checks": [
+     {
+      "t": "vline_left",
+      "word": "TARGET"
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:at-td-align--><div class="pg"><div class="lab">PROBE at-td-align &lt;td align="right"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table width="100%"><tr><td align="right">TARGET</td></tr></table> AFTER</div></div><!--/probe:at-td-align--><!--probe:at-td-valign--><div class="pg brk"><div class="lab">PROBE at-td-valign &lt;td valign="bottom|top"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table><tr><td height="120" valign="bottom">TARGET</td><td height="120" valign="top">CELLB</td></tr></table> AFTER</div></div><!--/probe:at-td-valign--><!--probe:at-td-nowrap--><div class="pg brk"><div class="lab">PROBE at-td-nowrap &lt;td nowrap&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table style="width:1.2in"><tr><td nowrap="nowrap">TARGET one two three four LASTW</td></tr></table> AFTER</div></div><!--/probe:at-td-nowrap--><!--probe:at-table-bgcolor--><div class="pg brk"><div class="lab">PROBE at-table-bgcolor &lt;table bgcolor&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table bgcolor="#ff0000"><tr><td>TARGET</td></tr></table> AFTER</div></div><!--/probe:at-table-bgcolor--><!--probe:at-tr-bgcolor--><div class="pg brk"><div class="lab">PROBE at-tr-bgcolor &lt;tr bgcolor&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table><tr bgcolor="#ff0000"><td>TARGET</td></tr></table> AFTER</div></div><!--/probe:at-tr-bgcolor--><!--probe:at-td-bgcolor--><div class="pg brk"><div class="lab">PROBE at-td-bgcolor &lt;td bgcolor&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table><tr><td bgcolor="#ff0000">TARGET</td></tr></table> AFTER</div></div><!--/probe:at-td-bgcolor--><!--probe:at-td-background--><div class="pg brk"><div class="lab">PROBE at-td-background &lt;td background&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table><tr><td background="{{ASSETS}}/sample.png" width="200" height="100">TARGET</td></tr></table> AFTER</div></div><!--/probe:at-td-background--><!--probe:at-table-border--><div class="pg brk"><div class="lab">PROBE at-table-border &lt;table border="1"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table border="1"><tr><td>TARGET</td></tr></table> AFTER</div></div><!--/probe:at-table-border--></body></html>

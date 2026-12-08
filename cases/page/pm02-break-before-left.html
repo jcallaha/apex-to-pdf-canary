@@ -1,0 +1,47 @@
+<!--topdfcanary
+{
+  "title": "page-break-before: left skips to the next left page",
+  "notes": "Pages 1 and 2 are filled; the next left page is 4, so page 3 is blank. Validated: fails in earlier Flying Saucer releases, passes from 9.0.2, so it also feeds the version estimate.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-02",
+    "kind": "fingerprint",
+    "since": "9.0.2",
+    "date": "2013-04",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 4,
+        "pattern": "LEFTSTART",
+        "present": true
+      },
+      {
+        "type": "pages",
+        "min": 4
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "P2START",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p>P1START</p>
+<p style='page-break-before:always'>P2START</p>
+<p style='page-break-before:left'>LEFTSTART</p>
+</body>
+</html>

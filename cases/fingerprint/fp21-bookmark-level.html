@@ -1,0 +1,39 @@
+<!--topdfcanary
+{
+  "title": "bookmark-level builds a PDF outline",
+  "notes": "css-gcpm-3 bookmarks. Flying Saucer before 9.1.1 only builds outlines from its <bookmarks> head element; 9.1.1 (2016-11) and later also read bookmark-level. Validated against real releases.",
+  "render_pages": 3,
+  "fingerprint": {
+    "id": "FP-21",
+    "kind": "fingerprint",
+    "since": "9.1.1",
+    "date": "2016-11",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "outline",
+        "min": 2,
+        "pattern": "BMCHAPTWO"
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "BMCHAPTWO",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+h1 { bookmark-level: 1; bookmark-label: content(); }
+</style>
+</head>
+<body>
+<h1>BMCHAPONE</h1><h1 style='page-break-before:always'>BMCHAPTWO</h1>
+</body>
+</html>

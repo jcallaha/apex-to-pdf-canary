@@ -1,0 +1,72 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Character entities (3)",
+ "notes": "Support matrix group; Entity without semicolon (&copy 2026), Bare ampersand (AT&T), Unknown named entity (&bogus;), &#0;, Lone surrogate &#xD800;",
+ "render_pages": 5,
+ "matrix": {
+  "probes": [
+   {
+    "id": "en-nosemi",
+    "area": "Character entities",
+    "feature": "Entity without semicolon (&copy 2026)",
+    "expects": "HTML parsers still resolve it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "\\[nosemi:©\\ 2026\\]"
+     }
+    ]
+   },
+   {
+    "id": "en-bare-amp",
+    "area": "Character entities",
+    "feature": "Bare ampersand (AT&T)",
+    "expects": "kept as text",
+    "checks": [
+     {
+      "t": "text",
+      "re": "\\[bare:AT\\&T\\]"
+     }
+    ]
+   },
+   {
+    "id": "en-unknown",
+    "area": "Character entities",
+    "feature": "Unknown named entity (&bogus;)",
+    "expects": "kept as literal text",
+    "checks": [
+     {
+      "t": "text",
+      "re": "\\[unknown:\\&bogus;\\]"
+     }
+    ]
+   },
+   {
+    "id": "en-nul",
+    "area": "Character entities",
+    "feature": "&#0;",
+    "expects": "replaced (U+FFFD) or dropped, document still renders",
+    "checks": [
+     {
+      "t": "text",
+      "re": "\\[nul:[^\\]&#]{0,2}\\]"
+     }
+    ]
+   },
+   {
+    "id": "en-surrogate",
+    "area": "Character entities",
+    "feature": "Lone surrogate &#xD800;",
+    "expects": "replaced (U+FFFD) or dropped, document still renders",
+    "checks": [
+     {
+      "t": "text",
+      "re": "\\[sur:[^\\]&#]{0,2}\\]"
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:en-nosemi--><div class="pg"><div class="lab">PROBE en-nosemi Entity without semicolon (&amp;copy 2026)</div><div class="ctl">CTRL control</div><div class="slot ent"><div>[nosemi:&copy 2026]</div></div></div><!--/probe:en-nosemi--><!--probe:en-bare-amp--><div class="pg brk"><div class="lab">PROBE en-bare-amp Bare ampersand (AT&amp;T)</div><div class="ctl">CTRL control</div><div class="slot ent"><div>[bare:AT&T]</div></div></div><!--/probe:en-bare-amp--><!--probe:en-unknown--><div class="pg brk"><div class="lab">PROBE en-unknown Unknown named entity (&amp;bogus;)</div><div class="ctl">CTRL control</div><div class="slot ent"><div>[unknown:&bogus;]</div></div></div><!--/probe:en-unknown--><!--probe:en-nul--><div class="pg brk"><div class="lab">PROBE en-nul &amp;#0;</div><div class="ctl">CTRL control</div><div class="slot ent"><div>[nul:&#0;]</div></div></div><!--/probe:en-nul--><!--probe:en-surrogate--><div class="pg brk"><div class="lab">PROBE en-surrogate Lone surrogate &amp;#xD800;</div><div class="ctl">CTRL control</div><div class="slot ent"><div>[sur:&#xD800;]</div></div></div><!--/probe:en-surrogate--></body></html>

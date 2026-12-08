@@ -1,0 +1,65 @@
+<!--topdfcanary
+{
+ "title": "Headings h1 to h6 become H1 to H6 structure elements",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Pass = the tagged PDF carries it; Flying Saucer output is untagged.",
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "AX-01",
+  "kind": "accessibility",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "unknown",
+  "checks": [
+   {
+    "type": "struct_tag",
+    "tag": "H1",
+    "min": 1
+   },
+   {
+    "type": "struct_tag",
+    "tag": "H2",
+    "min": 1
+   },
+   {
+    "type": "struct_tag",
+    "tag": "H3",
+    "min": 1
+   },
+   {
+    "type": "struct_tag",
+    "tag": "H4",
+    "min": 1
+   },
+   {
+    "type": "struct_tag",
+    "tag": "H5",
+    "min": 1
+   },
+   {
+    "type": "struct_tag",
+    "tag": "H6",
+    "min": 1
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "AX01",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>AX AX01</title>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<h1>AX01 HEADING 1</h1><h2>AX01 HEADING 2</h2><h3>AX01 HEADING 3</h3><h4>AX01 HEADING 4</h4><h5>AX01 HEADING 5</h5><h6>AX01 HEADING 6</h6>
+</body>
+</html>

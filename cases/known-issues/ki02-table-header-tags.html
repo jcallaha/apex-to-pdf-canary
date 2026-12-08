@@ -1,0 +1,52 @@
+<!--topdfcanary
+{
+  "title": "Tagged PDF: table header cells are TH",
+  "notes": "W-9824130: table headers in generated PDFs have no header markup. Pass = the structure tree has at least two TH elements (from a thead and from a th in the body).",
+  "known_issues": [
+    {
+      "id": "W-9824130",
+      "url": "https://help.salesforce.com/s/issue?id=a028c00000gAw2WAAS",
+      "title": "[Accessibility] Table headers lack markup when generating a PDF",
+      "status": "Solution Scheduled",
+      "checked": "2026-12-07"
+    }
+  ],
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "KI-02",
+    "kind": "known-issue",
+    "since": "none",
+    "date": "",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "struct_tag",
+        "tag": "TH",
+        "min": 2
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "KIHEAD",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html lang="en-US">
+<head>
+<title>Tagged PDF: table header cells are TH</title>
+<style>
+@page { size: letter; margin: 1in; }
+body { font-family: sans-serif; font-size: 11pt; }
+</style>
+</head>
+<body>
+<table border="1">
+<thead><tr><th>KIHEAD Name</th><th>Qty</th></tr></thead>
+<tbody><tr><td>Widget</td><td>3</td></tr><tr><td>Gadget</td><td>5</td></tr></tbody>
+</table>
+</body>
+</html>

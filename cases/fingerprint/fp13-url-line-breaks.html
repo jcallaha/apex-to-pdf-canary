@@ -1,0 +1,45 @@
+<!--topdfcanary
+{
+  "title": "Long URL wraps at slashes",
+  "notes": "Line breaking moved to word boundaries in 9.0.7 (Oct 2014) and got URL rules in 9.0.8 (https://github.com/flyingsaucerproject/flyingsaucer/commit/563e797a); real builds: 9.0.6 overflows, 9.0.7 wraps. Every piece of the URL must stay inside a 2in column (x 1 to 3in).",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FP-13",
+    "kind": "fingerprint",
+    "since": "9.0.7",
+    "date": "2014-10",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "words",
+        "pattern": "example|aaaa|bbbb|cccc|dddd|eeee|ffff|gggg|URLEND",
+        "mode": "all",
+        "max_in": 3.15
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "words",
+        "pattern": "URLEND|gggg",
+        "mode": "any",
+        "min_in": 0
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">FP-13 URL line breaks</div>
+<div class='abs' style='left:1in;top:1in;width:2in;font-size:10pt'>https://example.com/aaaaaaaaaa/bbbbbbbbbb/cccccccccc/dddddddddd/eeeeeeeeee/ffffffffff/gggggggggg/URLEND</div>
+</body>
+</html>

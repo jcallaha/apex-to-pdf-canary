@@ -1,0 +1,40 @@
+<!--topdfcanary
+{
+ "title": "With no title element the PDF Title is the 'Generated PDF' default",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Flying Saucer left these properties empty.",
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "DP-03",
+  "kind": "accessibility",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "unknown",
+  "checks": [
+   {
+    "type": "info",
+    "field": "Title",
+    "pattern": "^Generated PDF$"
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "DP03",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p>DP03</p>
+</body>
+</html>

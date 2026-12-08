@@ -1,0 +1,50 @@
+<!--topdfcanary
+{
+ "title": "meta subject, keywords and author fill the PDF document properties",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Flying Saucer left these properties empty.",
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "DP-02",
+  "kind": "accessibility",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "unknown",
+  "checks": [
+   {
+    "type": "info",
+    "field": "Subject",
+    "pattern": "DP02 subject"
+   },
+   {
+    "type": "info",
+    "field": "Keywords",
+    "pattern": "dp02"
+   },
+   {
+    "type": "info",
+    "field": "Author",
+    "pattern": "DP02 Author"
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "DP02",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>DP02 TITLE</title><meta name="subject" content="DP02 subject"/><meta name="keywords" content="dp02, keywords"/><meta name="author" content="DP02 Author"/><meta name="description" content="DP02 description"/>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p>DP02</p>
+</body>
+</html>

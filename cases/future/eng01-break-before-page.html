@@ -1,0 +1,45 @@
+<!--topdfcanary
+{
+  "title": "break-before: page (css-break-3 name)",
+  "notes": "Flying Saucer only reads page-break-before. Not in any Flying Saucer release up to 10.8.0; passing means the engine changed.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "ENG-01",
+    "kind": "engine-change",
+    "since": "none",
+    "date": "",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "EB2",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "EB1",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "EB2",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p>EB1</p><p style='break-before:page'>EB2</p>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "title": "1000 pages",
+  "generator": "ManyPages",
+  "params": {
+    "pages": 1000
+  },
+  "render_pages": 1
+}

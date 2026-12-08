@@ -1,0 +1,40 @@
+<!--topdfcanary
+{
+  "title": "target-counter() page numbers for a table of contents",
+  "notes": "Flying Saucer has target-counter(attr(href), page) since R8. The TOC on page 1 should say chapter 3 is on page 4.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PX-01",
+    "kind": "feature",
+    "since": "R8",
+    "date": "R8",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "TOCC3\\s*p4",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "page_text",
+        "page": 4,
+        "pattern": "CHAPTERTHREE",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+a.toc::after { content: ' p' target-counter(attr(href), page); }
+</style>
+</head>
+<body>
+<p><a class='toc' href='#c1'>TOCC1</a></p><p><a class='toc' href='#c3'>TOCC3</a></p><h2 id='c1' style='page-break-before:always'>CHAPTERONE</h2><p>Body 1</p><h2 id='c2' style='page-break-before:always'>CHAPTERTWO</h2><p>Body 2</p><h2 id='c3' style='page-break-before:always'>CHAPTERTHREE</h2><p>Body 3</p>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!--topdfcanary
+{
+  "title": "box-decoration-break: clone redraws borders at a page break",
+  "notes": "css-break-3. With clone, the red box gets a bottom border at the foot of page 1. Not in any Flying Saucer release up to 10.8.0; passing means the engine changed.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "ENG-07",
+    "kind": "engine-change",
+    "since": "none",
+    "date": "",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "region",
+        "rect_in": [
+          1.5,
+          9.9,
+          7.0,
+          10.3
+        ],
+        "color": "#dc2828",
+        "min_frac": 0.02
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "pixel",
+        "at_in": [
+          0.78,
+          5.0
+        ],
+        "color": "#dc2828"
+      },
+      {
+        "type": "pages",
+        "min": 2
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<div style='border:6px solid #dc2828;box-decoration-break:clone'><div style='height:12in'>CLONEBOX</div></div>
+</body>
+</html>

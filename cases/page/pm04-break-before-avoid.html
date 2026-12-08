@@ -1,0 +1,47 @@
+<!--topdfcanary
+{
+  "title": "page-break-before: avoid on the box after a heading",
+  "notes": "Same layout as PM-03, but the avoid is on the image instead of the heading.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-04",
+    "kind": "feature",
+    "since": "R8",
+    "date": "CSS 2.1",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "HEADBEFORE",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "SPACER",
+        "present": true
+      },
+      {
+        "type": "pages",
+        "min": 2
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<div style='height:8.3in'>SPACER</div>
+<h2 style='margin:0;font-size:14pt'>HEADBEFORE</h2>
+<img src='{{ASSETS}}/sample.png' style='display:block;height:2in;width:3in;page-break-before:avoid'/>
+<p>AFTERIMG</p>
+</body>
+</html>

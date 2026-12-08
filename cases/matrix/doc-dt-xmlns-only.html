@@ -1,0 +1,49 @@
+<!--topdfcanary
+{
+ "title": "Matrix: XHTML namespace, no doctype",
+ "notes": "Support matrix, own document (Doctype, namespace and parsing)",
+ "render_pages": 1,
+ "matrix": {
+  "probes": [
+   {
+    "id": "dt-xmlns-only",
+    "area": "Doctype, namespace and parsing",
+    "feature": "XHTML namespace, no doctype",
+    "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "color",
+      "color": "#ff0000",
+      "word": "TARGET",
+      "tol": 70
+     },
+     {
+      "t": "font",
+      "font": "Bold",
+      "word": "BOLDW"
+     },
+     {
+      "t": "text",
+      "re": "\\[copy:©\\]"
+     },
+     {
+      "t": "bg",
+      "color": "#00ff00",
+      "word": "BGCELL"
+     },
+     {
+      "t": "text",
+      "re": "INPUTVAL",
+      "info": true
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">.c { color: #ff0000; } .lab { font-family: monospace; font-size: 8pt; color: #666666; } @page { size: letter; margin: 0.5in; } body { margin: 0; }</style></head><body><div class="lab">PROBE dt-xmlns-only</div><div>CTRL control</div><p class="c">TARGET <b>BOLDW</b> [copy:&copy;]</p><table bgcolor="#00ff00"><tr><td>BGCELL</td></tr></table><p><input type="text" value="INPUTVAL"/></p></body></html>

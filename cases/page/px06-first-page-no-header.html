@@ -1,0 +1,47 @@
+<!--topdfcanary
+{
+  "title": "@page :first removes the header on page 1",
+  "notes": "Common title-page pattern: content:none in an @page :first margin box.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PX-06",
+    "kind": "feature",
+    "since": "R8",
+    "date": "R8",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 1,
+        "pattern": "HDRMARK",
+        "present": false
+      },
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "HDRMARK",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "SECONDPAGE",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+@page { @top-center { content: 'HDRMARK'; } } @page :first { @top-center { content: none; } }
+</style>
+</head>
+<body>
+<p>FIRSTPAGE</p><p style='page-break-before:always'>SECONDPAGE</p>
+</body>
+</html>

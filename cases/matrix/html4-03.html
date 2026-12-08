@@ -1,0 +1,166 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Elements: HTML 4.01 / XHTML 1.0 (3)",
+ "notes": "Support matrix group; <small>, <sub>, <sup>, <u>, <ins>, <s>, <strike>, <del>",
+ "render_pages": 8,
+ "matrix": {
+  "probes": [
+   {
+    "id": "el-small",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<small>",
+    "expects": "smaller text",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "size",
+      "word": "TARGET",
+      "min": 0,
+      "max": 0.93
+     }
+    ]
+   },
+   {
+    "id": "el-sub",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<sub>",
+    "expects": "lowered and smaller",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "size",
+      "word": "TARGET",
+      "min": 0,
+      "max": 0.95
+     },
+     {
+      "t": "dy",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "min": 0.015
+     }
+    ]
+   },
+   {
+    "id": "el-sup",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<sup>",
+    "expects": "raised and smaller",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "size",
+      "word": "TARGET",
+      "min": 0,
+      "max": 0.95
+     },
+     {
+      "t": "dy",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "max": -0.015
+     }
+    ]
+   },
+   {
+    "id": "el-u",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<u>",
+    "expects": "underlined",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "line",
+      "where": "under"
+     }
+    ]
+   },
+   {
+    "id": "el-ins",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<ins>",
+    "expects": "underlined",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "line",
+      "where": "under"
+     }
+    ]
+   },
+   {
+    "id": "el-s",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<s>",
+    "expects": "struck through",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "line",
+      "where": "through"
+     }
+    ]
+   },
+   {
+    "id": "el-strike",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<strike>",
+    "expects": "struck through",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "line",
+      "where": "through"
+     }
+    ]
+   },
+   {
+    "id": "el-del",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<del>",
+    "expects": "struck through",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "line",
+      "where": "through"
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:el-small--><div class="pg"><div class="lab">PROBE el-small &lt;small&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <small>TARGET</small> AFTER</div></div><!--/probe:el-small--><!--probe:el-sub--><div class="pg brk"><div class="lab">PROBE el-sub &lt;sub&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <sub>TARGET</sub> AFTER</div></div><!--/probe:el-sub--><!--probe:el-sup--><div class="pg brk"><div class="lab">PROBE el-sup &lt;sup&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <sup>TARGET</sup> AFTER</div></div><!--/probe:el-sup--><!--probe:el-u--><div class="pg brk"><div class="lab">PROBE el-u &lt;u&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <u>TARGET</u> AFTER</div></div><!--/probe:el-u--><!--probe:el-ins--><div class="pg brk"><div class="lab">PROBE el-ins &lt;ins&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <ins>TARGET</ins> AFTER</div></div><!--/probe:el-ins--><!--probe:el-s--><div class="pg brk"><div class="lab">PROBE el-s &lt;s&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <s>TARGET</s> AFTER</div></div><!--/probe:el-s--><!--probe:el-strike--><div class="pg brk"><div class="lab">PROBE el-strike &lt;strike&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <strike>TARGET</strike> AFTER</div></div><!--/probe:el-strike--><!--probe:el-del--><div class="pg brk"><div class="lab">PROBE el-del &lt;del&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <del>TARGET</del> AFTER</div></div><!--/probe:el-del--></body></html>

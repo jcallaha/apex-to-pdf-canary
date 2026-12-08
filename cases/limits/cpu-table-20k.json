@@ -1,0 +1,10 @@
+{
+  "limits": true,
+  "render_pages": 1,
+  "title": "CPU ladder: 20,000-row table (synchronous, 10 s CPU limit)",
+  "generator": "LargeTable",
+  "params": {
+    "rows": 20000
+  },
+  "notes": "Where Blob.toPdf() CPU crosses the 10 s synchronous limit. Measured 2026-12-07: the 5,000-row table took about 1.5 s CPU on Flying Saucer and 2.9 s on the accessible engine. Flying Saucer: 10k 3.9 s / 2.9 MB, 15k 7.8 s, 20k 9.7 s / 5.7 MB, 30k CPU limit. Accessible: 10k 8.6 s / 23.8 MB, 15k 12.6 s / 35.8 MB, 20k CPU limit, 30k 60 MB size limit. result.json records renderCpuMs and pdfSize."
+}

@@ -1,0 +1,41 @@
+<!--topdfcanary
+{
+  "title": "Closed <details> hides its body",
+  "notes": "Added in 10.6.0.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FUT-15",
+    "kind": "future",
+    "since": "10.6.0",
+    "date": "2026-10",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "DETAILSBODY",
+        "present": false
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "DETAILSSUMMARY",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 1in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+
+</style>
+</head>
+<body>
+<p style="font-size:8pt;color:#666">FUT-15 details</p>
+<details><summary>DETAILSSUMMARY</summary><p>DETAILSBODY</p></details>
+</body>
+</html>

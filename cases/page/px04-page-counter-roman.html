@@ -1,0 +1,41 @@
+<!--topdfcanary
+{
+  "title": "counter(page, upper-roman) in a footer",
+  "notes": "Page 3's footer reads PGR III.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PX-04",
+    "kind": "feature",
+    "since": "R8",
+    "date": "R8",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 3,
+        "pattern": "PGR\\s*III",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "page_text",
+        "page": 3,
+        "pattern": "THIRDPAGE",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+@page { @bottom-center { content: 'PGR ' counter(page, upper-roman); } }
+</style>
+</head>
+<body>
+<p>FIRSTPAGE</p><p style='page-break-before:always'>SECONDPAGE</p><p style='page-break-before:always'>THIRDPAGE</p>
+</body>
+</html>

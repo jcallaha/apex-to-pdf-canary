@@ -1,0 +1,160 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Form controls (2)",
+ "notes": "Support matrix group; <input type=\"button\">, <input type=\"image\">, <input type=\"hidden\">, <input type=\"file\">, <input type=\"email\"> (HTML5), <input type=\"url\"> (HTML5), <input type=\"tel\"> (HTML5)",
+ "render_pages": 7,
+ "matrix": {
+  "probes": [
+   {
+    "id": "fc-button",
+    "area": "Form controls",
+    "feature": "<input type=\"button\">",
+    "expects": "button with the value as label",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "box_around",
+      "word": "TARGET",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-image",
+    "area": "Form controls",
+    "feature": "<input type=\"image\">",
+    "expects": "the image; alt text hidden",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#dc2828",
+      "tol": 50
+     },
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-hidden",
+    "area": "Form controls",
+    "feature": "<input type=\"hidden\">",
+    "expects": "nothing rendered, no space taken",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     },
+     {
+      "t": "gap",
+      "a": "BEFORE",
+      "b": "AFTER",
+      "max": 0.2
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-file",
+    "area": "Form controls",
+    "feature": "<input type=\"file\">",
+    "expects": "a file chooser box",
+    "checks": [
+     {
+      "t": "ink_between",
+      "a": "BEFORE",
+      "b": "AFTER",
+      "gap": 0.4,
+      "min": 0.01
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-email",
+    "area": "Form controls",
+    "feature": "<input type=\"email\"> (HTML5)",
+    "expects": "box with the value in it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "a@b\\.example"
+     },
+     {
+      "t": "box_around",
+      "word": "a@b\\.example",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-url",
+    "area": "Form controls",
+    "feature": "<input type=\"url\"> (HTML5)",
+    "expects": "box with the value in it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "https://example\\.com/"
+     },
+     {
+      "t": "box_around",
+      "word": "https://example\\.com/",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-tel",
+    "area": "Form controls",
+    "feature": "<input type=\"tel\"> (HTML5)",
+    "expects": "box with the value in it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "5550100"
+     },
+     {
+      "t": "box_around",
+      "word": "5550100",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:fc-button--><div class="pg"><div class="lab">PROBE fc-button &lt;input type="button"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="button" value="TARGET"/> AFTER</div></div><!--/probe:fc-button--><!--probe:fc-image--><div class="pg brk"><div class="lab">PROBE fc-image &lt;input type="image"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="image" src="{{ASSETS}}/sample.png" alt="TARGET" width="96" height="96"/> AFTER</div></div><!--/probe:fc-image--><!--probe:fc-hidden--><div class="pg brk"><div class="lab">PROBE fc-hidden &lt;input type="hidden"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="hidden" value="TARGET"/> AFTER</div></div><!--/probe:fc-hidden--><!--probe:fc-file--><div class="pg brk"><div class="lab">PROBE fc-file &lt;input type="file"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="file"/> AFTER</div></div><!--/probe:fc-file--><!--probe:fc-email--><div class="pg brk"><div class="lab">PROBE fc-email &lt;input type="email"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="email" value="a@b.example"/> AFTER</div></div><!--/probe:fc-email--><!--probe:fc-url--><div class="pg brk"><div class="lab">PROBE fc-url &lt;input type="url"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="url" value="https://example.com/"/> AFTER</div></div><!--/probe:fc-url--><!--probe:fc-tel--><div class="pg brk"><div class="lab">PROBE fc-tel &lt;input type="tel"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="tel" value="5550100"/> AFTER</div></div><!--/probe:fc-tel--></body></html>

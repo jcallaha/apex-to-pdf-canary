@@ -1,0 +1,10 @@
+{
+  "title": "Character sweep U+2000-U+27BF (punctuation, currency, arrows, math, dingbats)",
+  "generator": "CharacterSweep",
+  "params": {
+    "start": 8192,
+    "end": 10175,
+    "font_family": "Arial Unicode MS"
+  },
+  "render_pages": 6
+}

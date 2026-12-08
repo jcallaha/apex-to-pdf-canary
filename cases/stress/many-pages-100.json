@@ -1,0 +1,12 @@
+{
+  "title": "100 pages with page x of y footer",
+  "generator": "ManyPages",
+  "params": {
+    "pages": 100
+  },
+  "render_pages": 2,
+  "expect": {
+    "ok": true,
+    "pages": 100
+  }
+}

@@ -1,0 +1,66 @@
+<!--topdfcanary
+{
+  "title": "page-break-after on a full-page artboard is kept when its flow region spills",
+  "notes": "Source: Portwood (https://github.com/Portwood-Global-Solutions/Portwood), canvasModel.js: 'page-break-after on the previous one gets swallowed when a flow region spills, and the next artboard then paints its pinned boxes on top of the overflow', so Portwood uses page-break-before. NOT reproduced on Salesforce (org, 2026-12-06), neither with a plain block nor with this copy of the Canvas artboard (position:relative, full-page min-height, a pinned box, a position:relative flow region of 40 lines that spills onto page 2, a pinned NEXTPIN box on the next artboard); plain Flying Saucer R8 keeps the break too. Recorded as spec behaviour: pass = NEXTPIN starts page 3. A fail would mean the break is now lost, as Portwood describes.",
+  "render_pages": 3,
+  "fingerprint": {
+    "id": "PW-08",
+    "kind": "feature",
+    "since": "R8",
+    "date": "2008",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "NEXTPIN",
+        "present": false
+      },
+      {
+        "type": "page_text",
+        "page": 3,
+        "pattern": "NEXTPIN",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "SPILLEND"
+      },
+      {
+        "type": "text",
+        "pattern": "NEXTPIN",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "PIN-ONE",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.5in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+.ln { font-size: 20pt; line-height: 0.4in; margin: 0; }
+.board { position: relative; width: 7.5in; min-height: 10in; }
+</style>
+</head>
+<body>
+<div class="board" style="page-break-after:always">
+<div style="position:absolute; left:5in; top:0.2in"><p class="ln">PIN-ONE</p></div>
+<div style="position:relative"><p class="ln">SPILL-1</p><p class="ln">SPILL-2</p><p class="ln">SPILL-3</p><p class="ln">SPILL-4</p><p class="ln">SPILL-5</p><p class="ln">SPILL-6</p><p class="ln">SPILL-7</p><p class="ln">SPILL-8</p><p class="ln">SPILL-9</p><p class="ln">SPILL-10</p><p class="ln">SPILL-11</p><p class="ln">SPILL-12</p><p class="ln">SPILL-13</p><p class="ln">SPILL-14</p><p class="ln">SPILL-15</p><p class="ln">SPILL-16</p><p class="ln">SPILL-17</p><p class="ln">SPILL-18</p><p class="ln">SPILL-19</p><p class="ln">SPILL-20</p><p class="ln">SPILL-21</p><p class="ln">SPILL-22</p><p class="ln">SPILL-23</p><p class="ln">SPILL-24</p><p class="ln">SPILL-25</p><p class="ln">SPILL-26</p><p class="ln">SPILL-27</p><p class="ln">SPILL-28</p><p class="ln">SPILL-29</p><p class="ln">SPILL-30</p><p class="ln">SPILL-31</p><p class="ln">SPILL-32</p><p class="ln">SPILL-33</p><p class="ln">SPILL-34</p><p class="ln">SPILL-35</p><p class="ln">SPILL-36</p><p class="ln">SPILL-37</p><p class="ln">SPILL-38</p><p class="ln">SPILL-39</p><p class="ln">SPILLEND</p></div>
+</div>
+<div class="board">
+<div style="position:absolute; left:0.5in; top:0.5in"><p class="ln">NEXTPIN</p></div>
+</div>
+</body>
+</html>

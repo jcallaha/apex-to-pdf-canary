@@ -1,0 +1,18 @@
+<!--topdfcanary
+{
+  "title": "@font-face web font from the org",
+  "notes": "Docs say web fonts are not supported. No font file is shipped, so this only checks the rule does not break rendering."
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; }
+body { font-family: sans-serif; font-size: 11pt; }
+@font-face { font-family: 'Custom'; src: url('{{ASSETS}}/missing.ttf'); } .c { font-family: 'Custom', serif; }
+</style>
+</head>
+<body>
+<p class='c'>Text that asks for a @font-face font.</p>
+</body>
+</html>

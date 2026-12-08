@@ -1,0 +1,151 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Elements: HTML5 (3)",
+ "notes": "Support matrix group; <wbr>, <details> / <summary> (closed), <dialog> (closed), <dialog open>, <template>, <progress>, <meter>, <video>",
+ "render_pages": 8,
+ "matrix": {
+  "probes": [
+   {
+    "id": "h5-wbr",
+    "area": "Elements: HTML5",
+    "feature": "<wbr>",
+    "expects": "a narrow line breaks at <wbr>, and not at a plain element boundary",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "TARGETA+",
+      "b": "SECONDB+",
+      "want": false
+     },
+     {
+      "t": "same_line",
+      "a": "NOWBRA+",
+      "b": "NOWBRB+"
+     }
+    ]
+   },
+   {
+    "id": "h5-details",
+    "area": "Elements: HTML5",
+    "feature": "<details> / <summary> (closed)",
+    "expects": "summary shown, body hidden",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "HIDDENBODY",
+      "present": false
+     }
+    ]
+   },
+   {
+    "id": "h5-dialog",
+    "area": "Elements: HTML5",
+    "feature": "<dialog> (closed)",
+    "expects": "hidden",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     }
+    ]
+   },
+   {
+    "id": "h5-dialog-open",
+    "area": "Elements: HTML5",
+    "feature": "<dialog open>",
+    "expects": "shown, with a border",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "box_around",
+      "word": "TARGET",
+      "min": 0.02
+     }
+    ]
+   },
+   {
+    "id": "h5-template",
+    "area": "Elements: HTML5",
+    "feature": "<template>",
+    "expects": "content not rendered",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     }
+    ]
+   },
+   {
+    "id": "h5-progress",
+    "area": "Elements: HTML5",
+    "feature": "<progress>",
+    "expects": "a bar; fallback text hidden",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     },
+     {
+      "t": "ink_between",
+      "a": "BEFORE",
+      "b": "AFTER",
+      "gap": 0.5,
+      "min": 0.01
+     }
+    ]
+   },
+   {
+    "id": "h5-meter",
+    "area": "Elements: HTML5",
+    "feature": "<meter>",
+    "expects": "a gauge; fallback text hidden",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     },
+     {
+      "t": "ink_between",
+      "a": "BEFORE",
+      "b": "AFTER",
+      "gap": 0.5,
+      "min": 0.01
+     }
+    ]
+   },
+   {
+    "id": "h5-video",
+    "area": "Elements: HTML5",
+    "feature": "<video>",
+    "expects": "a 160 x 90 px box; fallback text hidden",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     },
+     {
+      "t": "ink_between",
+      "a": "BEFORE",
+      "b": "AFTER",
+      "gap": 1.2,
+      "min": 0.01
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:h5-wbr--><div class="pg"><div class="lab">PROBE h5-wbr &lt;wbr&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <div style="width:1in">TARGETAAAAAAAA<wbr/>SECONDBBBBBBBB</div><div style="width:1in">NOWBRAAAAAAAA<span>NOWBRBBBBBBBB</span></div> AFTER</div></div><!--/probe:h5-wbr--><!--probe:h5-details--><div class="pg brk"><div class="lab">PROBE h5-details &lt;details&gt; / &lt;summary&gt; (closed)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <details><summary>TARGET</summary>HIDDENBODY</details> AFTER</div></div><!--/probe:h5-details--><!--probe:h5-dialog--><div class="pg brk"><div class="lab">PROBE h5-dialog &lt;dialog&gt; (closed)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <dialog>TARGET</dialog> AFTER</div></div><!--/probe:h5-dialog--><!--probe:h5-dialog-open--><div class="pg brk"><div class="lab">PROBE h5-dialog-open &lt;dialog open&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <dialog open="open">TARGET</dialog> AFTER</div></div><!--/probe:h5-dialog-open--><!--probe:h5-template--><div class="pg brk"><div class="lab">PROBE h5-template &lt;template&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <template>TARGET</template> AFTER</div></div><!--/probe:h5-template--><!--probe:h5-progress--><div class="pg brk"><div class="lab">PROBE h5-progress &lt;progress&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <progress value="70" max="100">TARGET</progress> AFTER</div></div><!--/probe:h5-progress--><!--probe:h5-meter--><div class="pg brk"><div class="lab">PROBE h5-meter &lt;meter&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <meter value="0.7">TARGET</meter> AFTER</div></div><!--/probe:h5-meter--><!--probe:h5-video--><div class="pg brk"><div class="lab">PROBE h5-video &lt;video&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <video width="160" height="90" controls="controls">TARGET</video> AFTER</div></div><!--/probe:h5-video--></body></html>

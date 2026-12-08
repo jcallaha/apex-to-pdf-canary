@@ -1,0 +1,117 @@
+<!--topdfcanary
+{
+  "title": "All 16 @page margin boxes",
+  "notes": "css-page-3 margin boxes, in Flying Saucer since R8. The existing margin-boxes case uses 5. Codes MB01..MB16 follow this order: MB01=top-left-corner, MB02=top-left, MB03=top-center, MB04=top-right, MB05=top-right-corner, MB06=left-top, MB07=left-middle, MB08=left-bottom, MB09=right-top, MB10=right-middle, MB11=right-bottom, MB12=bottom-left-corner, MB13=bottom-left, MB14=bottom-center, MB15=bottom-right, MB16=bottom-right-corner.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PX-03",
+    "kind": "feature",
+    "since": "R8",
+    "date": "R8",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "MB01",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB02",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB03",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB04",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB05",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB06",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB07",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB08",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB09",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB10",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB11",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB12",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB13",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB14",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB15",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "MB16",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "MBBODY",
+        "present": true
+      }
+    ],
+    "exceptions": {
+      "9.11.0": "fail"
+    }
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+@page { margin: 1in; @top-left-corner { content: 'MB01'; font-size: 7pt; } @top-left { content: 'MB02'; font-size: 7pt; } @top-center { content: 'MB03'; font-size: 7pt; } @top-right { content: 'MB04'; font-size: 7pt; } @top-right-corner { content: 'MB05'; font-size: 7pt; } @left-top { content: 'MB06'; font-size: 7pt; } @left-middle { content: 'MB07'; font-size: 7pt; } @left-bottom { content: 'MB08'; font-size: 7pt; } @right-top { content: 'MB09'; font-size: 7pt; } @right-middle { content: 'MB10'; font-size: 7pt; } @right-bottom { content: 'MB11'; font-size: 7pt; } @bottom-left-corner { content: 'MB12'; font-size: 7pt; } @bottom-left { content: 'MB13'; font-size: 7pt; } @bottom-center { content: 'MB14'; font-size: 7pt; } @bottom-right { content: 'MB15'; font-size: 7pt; } @bottom-right-corner { content: 'MB16'; font-size: 7pt; } }
+</style>
+</head>
+<body>
+<p>MBBODY</p>
+</body>
+</html>

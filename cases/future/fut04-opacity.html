@@ -1,0 +1,52 @@
+<!--topdfcanary
+{
+  "title": "opacity: 0.5",
+  "notes": "Added in 9.12.0. A black box at 50% opacity reads grey.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FUT-04",
+    "kind": "future",
+    "since": "9.12.0",
+    "date": "2025-04",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "pixel",
+        "at_in": [
+          2.0,
+          1.5
+        ],
+        "color": "#808080",
+        "tol": 50
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "pixel",
+        "at_in": [
+          2.0,
+          1.5
+        ],
+        "color": "#ffffff",
+        "tol": 20,
+        "negate": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">FUT-04 opacity</div>
+<div class='abs' style='left:1in;top:1in;width:2in;height:1in;background:#000000;opacity:0.5'></div>
+</body>
+</html>

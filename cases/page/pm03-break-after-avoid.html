@@ -1,0 +1,47 @@
+<!--topdfcanary
+{
+  "title": "page-break-after: avoid keeps a heading with the next box",
+  "notes": "The 2in image does not fit under the heading on page 1. With 'avoid' the heading moves to page 2 with it.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-03",
+    "kind": "feature",
+    "since": "R8",
+    "date": "CSS 2.1",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "HEADAVOID",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "SPACER",
+        "present": true
+      },
+      {
+        "type": "pages",
+        "min": 2
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<div style='height:8.3in'>SPACER</div>
+<h2 style='page-break-after:avoid;margin:0;font-size:14pt'>HEADAVOID</h2>
+<img src='{{ASSETS}}/sample.png' style='display:block;height:2in;width:3in'/>
+<p>AFTERIMG</p>
+</body>
+</html>

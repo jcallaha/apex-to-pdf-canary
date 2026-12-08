@@ -1,0 +1,39 @@
+<!--topdfcanary
+{
+  "title": "Tagged PDF (structure tree)",
+  "notes": "Accessibility tagging added in 10.5.0, but only when the caller turns it on (ITextRenderer.setTagged), so it passes only if Salesforce enables it. Checks for StructTreeRoot and MarkInfo/Marked.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FUT-14",
+    "kind": "future",
+    "since": "10.5.0",
+    "date": "2026-08",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "tagged"
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "TAGGEDHEADING",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 1in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+
+</style>
+</head>
+<body>
+<p style="font-size:8pt;color:#666">FUT-14 tagged PDF</p>
+<h1>TAGGEDHEADING</h1><p>Paragraph.</p><table><tr><th>H</th></tr><tr><td>D</td></tr></table>
+</body>
+</html>

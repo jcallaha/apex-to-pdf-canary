@@ -1,0 +1,145 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Elements: HTML5 (2)",
+ "notes": "Support matrix group; <search>, <figure>, <figcaption>, <mark>, <time>, <data>, <output>, <bdi>",
+ "render_pages": 8,
+ "matrix": {
+  "probes": [
+   {
+    "id": "h5-search",
+    "area": "Elements: HTML5",
+    "feature": "<search>",
+    "expects": "block",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     }
+    ]
+   },
+   {
+    "id": "h5-figure",
+    "area": "Elements: HTML5",
+    "feature": "<figure>",
+    "expects": "block, 40px side margins",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     },
+     {
+      "t": "dx",
+      "word": "TARGET",
+      "min": 0.3
+     }
+    ]
+   },
+   {
+    "id": "h5-figcaption",
+    "area": "Elements: HTML5",
+    "feature": "<figcaption>",
+    "expects": "block",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     }
+    ]
+   },
+   {
+    "id": "h5-mark",
+    "area": "Elements: HTML5",
+    "feature": "<mark>",
+    "expects": "yellow background",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "bg",
+      "color": "#ffff00",
+      "word": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "h5-time",
+    "area": "Elements: HTML5",
+    "feature": "<time>",
+    "expects": "inline text",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "h5-data",
+    "area": "Elements: HTML5",
+    "feature": "<data>",
+    "expects": "inline text",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "h5-output",
+    "area": "Elements: HTML5",
+    "feature": "<output>",
+    "expects": "inline text",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "h5-bdi",
+    "area": "Elements: HTML5",
+    "feature": "<bdi>",
+    "expects": "inline text",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:h5-search--><div class="pg"><div class="lab">PROBE h5-search &lt;search&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <search>TARGET</search> AFTER</div></div><!--/probe:h5-search--><!--probe:h5-figure--><div class="pg brk"><div class="lab">PROBE h5-figure &lt;figure&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <figure>TARGET</figure> AFTER</div></div><!--/probe:h5-figure--><!--probe:h5-figcaption--><div class="pg brk"><div class="lab">PROBE h5-figcaption &lt;figcaption&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <figure><figcaption>TARGET</figcaption></figure> AFTER</div></div><!--/probe:h5-figcaption--><!--probe:h5-mark--><div class="pg brk"><div class="lab">PROBE h5-mark &lt;mark&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <mark>TARGET</mark> AFTER</div></div><!--/probe:h5-mark--><!--probe:h5-time--><div class="pg brk"><div class="lab">PROBE h5-time &lt;time&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <time datetime="2026-12-06">TARGET</time> AFTER</div></div><!--/probe:h5-time--><!--probe:h5-data--><div class="pg brk"><div class="lab">PROBE h5-data &lt;data&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <data value="1">TARGET</data> AFTER</div></div><!--/probe:h5-data--><!--probe:h5-output--><div class="pg brk"><div class="lab">PROBE h5-output &lt;output&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <output>TARGET</output> AFTER</div></div><!--/probe:h5-output--><!--probe:h5-bdi--><div class="pg brk"><div class="lab">PROBE h5-bdi &lt;bdi&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <bdi>TARGET</bdi> AFTER</div></div><!--/probe:h5-bdi--></body></html>

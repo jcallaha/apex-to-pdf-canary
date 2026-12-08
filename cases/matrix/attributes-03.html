@@ -1,0 +1,131 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Presentational and global attributes (3)",
+ "notes": "Support matrix group; <table cellpadding=\"24\">, <table cellspacing=\"24\">, <td colspan=\"2\">, <td rowspan=\"2\">, <caption align=\"bottom\">, <table rules=\"all\" frame=\"void\">, <ol type=\"a|A|i|I\">, <ol start=\"5\">",
+ "render_pages": 8,
+ "matrix": {
+  "probes": [
+   {
+    "id": "at-cellpadding",
+    "area": "Presentational and global attributes",
+    "feature": "<table cellpadding=\"24\">",
+    "expects": "text 24px inside the cell",
+    "checks": [
+     {
+      "t": "dx",
+      "word": "TARGET",
+      "min": 0.24
+     }
+    ]
+   },
+   {
+    "id": "at-cellspacing",
+    "area": "Presentational and global attributes",
+    "feature": "<table cellspacing=\"24\">",
+    "expects": "cells 24px apart",
+    "checks": [
+     {
+      "t": "dx",
+      "word": "TARGET",
+      "min": 0.24
+     }
+    ]
+   },
+   {
+    "id": "at-colspan",
+    "area": "Presentational and global attributes",
+    "feature": "<td colspan=\"2\">",
+    "expects": "red cell spans both columns",
+    "checks": [
+     {
+      "t": "pixel_at",
+      "x_of": "CELLB+",
+      "y_of": "TARGET",
+      "color": "#ff0000"
+     }
+    ]
+   },
+   {
+    "id": "at-rowspan",
+    "area": "Presentational and global attributes",
+    "feature": "<td rowspan=\"2\">",
+    "expects": "red cell spans both rows",
+    "checks": [
+     {
+      "t": "pixel_at",
+      "x_of": "TARGET",
+      "y_of": "CELLB",
+      "color": "#ff0000"
+     }
+    ]
+   },
+   {
+    "id": "at-caption-align",
+    "area": "Presentational and global attributes",
+    "feature": "<caption align=\"bottom\">",
+    "expects": "caption below the table",
+    "checks": [
+     {
+      "t": "dy",
+      "a": "CELLB",
+      "b": "TARGET",
+      "min": 0.05
+     }
+    ]
+   },
+   {
+    "id": "at-table-rules",
+    "area": "Presentational and global attributes",
+    "feature": "<table rules=\"all\" frame=\"void\">",
+    "expects": "rule between the cells, none outside",
+    "checks": [
+     {
+      "t": "ink_between",
+      "a": "TARGET",
+      "b": "CELLB",
+      "gap": 0,
+      "min": 0.01
+     }
+    ]
+   },
+   {
+    "id": "at-ol-type",
+    "area": "Presentational and global attributes",
+    "feature": "<ol type=\"a|A|i|I\">",
+    "expects": "markers a. A. i. I.",
+    "checks": [
+     {
+      "t": "text",
+      "re": "\\ba\\.\\s*TA\\b"
+     },
+     {
+      "t": "text",
+      "re": "\\bA\\.\\s*TB\\b"
+     },
+     {
+      "t": "text",
+      "re": "\\bi\\.\\s*TC\\b"
+     },
+     {
+      "t": "text",
+      "re": "\\bI\\.\\s*TD\\b"
+     }
+    ]
+   },
+   {
+    "id": "at-ol-start",
+    "area": "Presentational and global attributes",
+    "feature": "<ol start=\"5\">",
+    "expects": "first item numbered 5",
+    "checks": [
+     {
+      "t": "text",
+      "re": "5\\.\\s*TARGET"
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:at-cellpadding--><div class="pg"><div class="lab">PROBE at-cellpadding &lt;table cellpadding="24"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table border="1" cellpadding="24"><tr><td>TARGET</td></tr></table> AFTER</div></div><!--/probe:at-cellpadding--><!--probe:at-cellspacing--><div class="pg brk"><div class="lab">PROBE at-cellspacing &lt;table cellspacing="24"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table border="1" cellspacing="24"><tr><td>TARGET</td></tr></table> AFTER</div></div><!--/probe:at-cellspacing--><!--probe:at-colspan--><div class="pg brk"><div class="lab">PROBE at-colspan &lt;td colspan="2"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table><tr><td colspan="2" style="background-color:#ff0000">TARGET</td></tr><tr><td>CELLA</td><td>CELLBBBBBBBB</td></tr></table> AFTER</div></div><!--/probe:at-colspan--><!--probe:at-rowspan--><div class="pg brk"><div class="lab">PROBE at-rowspan &lt;td rowspan="2"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table><tr><td rowspan="2" style="background-color:#ff0000; vertical-align:top">TARGET</td><td>CELLA</td></tr><tr><td>CELLB</td></tr></table> AFTER</div></div><!--/probe:at-rowspan--><!--probe:at-caption-align--><div class="pg brk"><div class="lab">PROBE at-caption-align &lt;caption align="bottom"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table border="1"><caption align="bottom">TARGET</caption><tr><td>CELLB</td></tr></table> AFTER</div></div><!--/probe:at-caption-align--><!--probe:at-table-rules--><div class="pg brk"><div class="lab">PROBE at-table-rules &lt;table rules="all" frame="void"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <table rules="all" frame="void" cellpadding="6"><tr><td>TARGET</td><td>CELLB</td></tr></table> AFTER</div></div><!--/probe:at-table-rules--><!--probe:at-ol-type--><div class="pg brk"><div class="lab">PROBE at-ol-type &lt;ol type="a|A|i|I"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <ol type="a"><li>TA</li></ol><ol type="A"><li>TB</li></ol><ol type="i"><li>TC</li></ol><ol type="I"><li>TD</li></ol> AFTER</div></div><!--/probe:at-ol-type--><!--probe:at-ol-start--><div class="pg brk"><div class="lab">PROBE at-ol-start &lt;ol start="5"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <ol start="5"><li>TARGET</li></ol> AFTER</div></div><!--/probe:at-ol-start--></body></html>

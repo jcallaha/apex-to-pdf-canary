@@ -1,0 +1,152 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Elements: HTML 4.01 / XHTML 1.0 (6)",
+ "notes": "Support matrix group; <address>, <blockquote>, <center>, <div>, <dl> / <dt> / <dd>, <ul> / <li>, <ol>, <dir>",
+ "render_pages": 8,
+ "matrix": {
+  "probes": [
+   {
+    "id": "el-address",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<address>",
+    "expects": "block, italic",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     },
+     {
+      "t": "font",
+      "font": "Italic|Oblique",
+      "word": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-blockquote",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<blockquote>",
+    "expects": "block, indented 40px",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     },
+     {
+      "t": "dx",
+      "word": "TARGET",
+      "min": 0.3
+     }
+    ]
+   },
+   {
+    "id": "el-center",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<center>",
+    "expects": "centred",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     },
+     {
+      "t": "center",
+      "tol": 0.35
+     }
+    ]
+   },
+   {
+    "id": "el-div",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<div>",
+    "expects": "block",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     }
+    ]
+   },
+   {
+    "id": "el-dl",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<dl> / <dt> / <dd>",
+    "expects": "dt on its own line, dd indented 40px",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     },
+     {
+      "t": "dx",
+      "word": "DDWORD",
+      "min": 0.3
+     }
+    ]
+   },
+   {
+    "id": "el-ul",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<ul> / <li>",
+    "expects": "bullet, indented",
+    "checks": [
+     {
+      "t": "dx",
+      "word": "TARGET",
+      "min": 0.3
+     },
+     {
+      "t": "ink_left",
+      "word": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-ol",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<ol>",
+    "expects": "numbered 1., indented",
+    "checks": [
+     {
+      "t": "dx",
+      "word": "TARGET",
+      "min": 0.3
+     },
+     {
+      "t": "text",
+      "re": "1\\.\\s*TARGET"
+     }
+    ]
+   },
+   {
+    "id": "el-dir",
+    "area": "Elements: HTML 4.01 / XHTML 1.0",
+    "feature": "<dir>",
+    "expects": "list: bullet, indented",
+    "checks": [
+     {
+      "t": "dx",
+      "word": "TARGET",
+      "min": 0.3
+     },
+     {
+      "t": "ink_left",
+      "word": "TARGET"
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:el-address--><div class="pg"><div class="lab">PROBE el-address &lt;address&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <address>TARGET</address> AFTER</div></div><!--/probe:el-address--><!--probe:el-blockquote--><div class="pg brk"><div class="lab">PROBE el-blockquote &lt;blockquote&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <blockquote>TARGET</blockquote> AFTER</div></div><!--/probe:el-blockquote--><!--probe:el-center--><div class="pg brk"><div class="lab">PROBE el-center &lt;center&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <center>TARGET</center> AFTER</div></div><!--/probe:el-center--><!--probe:el-div--><div class="pg brk"><div class="lab">PROBE el-div &lt;div&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <div>TARGET</div> AFTER</div></div><!--/probe:el-div--><!--probe:el-dl--><div class="pg brk"><div class="lab">PROBE el-dl &lt;dl&gt; / &lt;dt&gt; / &lt;dd&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <dl><dt>TARGET</dt><dd>DDWORD</dd></dl> AFTER</div></div><!--/probe:el-dl--><!--probe:el-ul--><div class="pg brk"><div class="lab">PROBE el-ul &lt;ul&gt; / &lt;li&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <ul><li>TARGET</li></ul> AFTER</div></div><!--/probe:el-ul--><!--probe:el-ol--><div class="pg brk"><div class="lab">PROBE el-ol &lt;ol&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <ol><li>TARGET</li></ol> AFTER</div></div><!--/probe:el-ol--><!--probe:el-dir--><div class="pg brk"><div class="lab">PROBE el-dir &lt;dir&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <dir><li>TARGET</li></dir> AFTER</div></div><!--/probe:el-dir--></body></html>

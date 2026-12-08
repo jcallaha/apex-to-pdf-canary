@@ -1,0 +1,40 @@
+<!--topdfcanary
+{
+ "title": "Unicode coverage: Hebrew draws and copies out as the same text (sans-serif)",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Pass = pdftotext gets the sample back exactly, so the font has the glyphs and a usable ToUnicode map. Complex scripts may draw correctly yet copy out reordered.",
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "UC-05",
+  "kind": "feature",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "unknown",
+  "checks": [
+   {
+    "type": "text",
+    "pattern": "עברית",
+    "present": true
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "UC05",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>UC05</title>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p style='font-size:18pt'>UC05</p><p style="font-size:18pt; font-family: sans-serif">עברית</p>
+</body>
+</html>

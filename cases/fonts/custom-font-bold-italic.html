@@ -1,0 +1,24 @@
+<!--topdfcanary
+{
+  "title": "Custom font: separate regular, bold and italic faces",
+  "notes": "One @font-face per face, as the Reddit post advises. Pass means all three Vera faces are embedded rather than synthesised. Font: Bitstream Vera Sans (free licence, ToPdfCanaryAssets/fonts). See the Reddit post 'How to use custom fonts natively in Salesforce with Blob.toPDF()' (Portwood). A missing font file fails the whole render (fonts/font-face).",
+  "expect": {
+    "ok": true,
+    "fonts_include": [
+      "BitstreamVeraSans-Roman",
+      "BitstreamVeraSans-Bold",
+      "BitstreamVeraSans-Oblique"
+    ]
+  }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style>
+@page { size: letter; margin: 0.75in; }
+@font-face { font-family: 'Bitstream Vera Sans'; src: url('/resource/ToPdfCanaryAssets/fonts/Vera.ttf'); font-weight: normal; font-style: normal; -fs-pdf-font-embed: embed; -fs-pdf-font-encoding: Identity-H; }
+@font-face { font-family: 'Bitstream Vera Sans'; src: url('/resource/ToPdfCanaryAssets/fonts/VeraBd.ttf'); font-weight: bold; font-style: normal; -fs-pdf-font-embed: embed; -fs-pdf-font-encoding: Identity-H; }
+@font-face { font-family: 'Bitstream Vera Sans'; src: url('/resource/ToPdfCanaryAssets/fonts/VeraIt.ttf'); font-weight: normal; font-style: italic; -fs-pdf-font-embed: embed; -fs-pdf-font-encoding: Identity-H; }
+p { font-family: 'Bitstream Vera Sans', serif; font-size: 28pt; }
+</style></head><body>
+<p>CUSTOMFONT regular</p><p><b>CUSTOMFONT bold</b></p><p><i>CUSTOMFONT italic</i></p>
+<p style='font-family: serif; font-size: 28pt'>FALLBACK serif: Hamburgefonstiv 0123456789</p>
+</body></html>

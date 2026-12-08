@@ -1,0 +1,11 @@
+{
+  "limits": true,
+  "render_pages": 1,
+  "title": "Output size: 5000 pages (async)",
+  "generator": "ManyPages",
+  "params": {
+    "pages": 5000
+  },
+  "async": true,
+  "notes": "Documented output cap is 60 MB (https://developer.salesforce.com/docs/atlas.en-us.pages.meta/pages/pages_output_pdf_considerations.htm), but the PDF must fit in Apex heap (12 MB async), so 60 MB is unreachable from Blob.toPdf(). This records the largest text-only output we can get."
+}

@@ -1,0 +1,8 @@
+{
+  "title": "500 nested divs",
+  "generator": "DeepNesting",
+  "params": {
+    "depth": 500
+  },
+  "render_pages": 1
+}

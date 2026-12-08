@@ -1,0 +1,14 @@
+<!--topdfcanary
+{
+  "title": "XML declaration says ISO-8859-1, content is Unicode",
+  "notes": "Apex strings are Unicode, so the declared encoding is a lie. Does the parser re-decode (mojibake), ignore it, or fail?",
+  "render_pages": 3,
+  "expect": {
+    "text_contains": [
+      "ENCTEST"
+    ]
+  }
+}
+-->
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<html xmlns='http://www.w3.org/1999/xhtml'><head><title>enc</title></head><body><p>ENCTEST café naïve 日本 €</p></body></html>

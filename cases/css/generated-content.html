@@ -1,0 +1,17 @@
+<!--topdfcanary
+{
+  "title": "::before/::after content, counters, quotes"
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; }
+body { font-family: sans-serif; font-size: 11pt; }
+h3{counter-increment:sec} h3:before{content:counter(sec) '. '} .q:before{content:open-quote} .q:after{content:close-quote} .u:after{content:' [' attr(data-u) ']';color:#888}
+</style>
+</head>
+<body>
+<h3>First</h3><h3>Second</h3><h3>Third</h3><p class='q'>quoted</p><p class='u' data-u='attr() value'>attr()</p>
+</body>
+</html>

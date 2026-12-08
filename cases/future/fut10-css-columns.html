@@ -1,0 +1,45 @@
+<!--topdfcanary
+{
+  "title": "CSS columns",
+  "notes": "Added in 10.3.0 (columns balance block children, not lines). With 2 columns some words start right of x=4in.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FUT-10",
+    "kind": "future",
+    "since": "10.3.0",
+    "date": "2026-06",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "words",
+        "pattern": "^COLW\\d+$",
+        "mode": "any",
+        "min_in": 4.0
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "words",
+        "pattern": "COLW01",
+        "mode": "all",
+        "min_in": 0
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">FUT-10 columns</div>
+<div class='abs' style='left:1in;top:1in;width:6in;columns:2;column-gap:0.5in;font-size:10pt'><div>COLW01</div><div>COLW02</div><div>COLW03</div><div>COLW04</div><div>COLW05</div><div>COLW06</div><div>COLW07</div><div>COLW08</div><div>COLW09</div><div>COLW10</div><div>COLW11</div><div>COLW12</div><div>COLW13</div><div>COLW14</div><div>COLW15</div><div>COLW16</div><div>COLW17</div><div>COLW18</div><div>COLW19</div><div>COLW20</div><div>COLW21</div><div>COLW22</div><div>COLW23</div><div>COLW24</div><div>COLW25</div><div>COLW26</div><div>COLW27</div><div>COLW28</div><div>COLW29</div><div>COLW30</div><div>COLW31</div><div>COLW32</div><div>COLW33</div><div>COLW34</div><div>COLW35</div><div>COLW36</div><div>COLW37</div><div>COLW38</div><div>COLW39</div><div>COLW40</div></div>
+</body>
+</html>

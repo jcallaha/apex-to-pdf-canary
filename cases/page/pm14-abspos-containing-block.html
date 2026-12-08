@@ -1,0 +1,51 @@
+<!--topdfcanary
+{
+  "title": "position: absolute is placed against the page area",
+  "notes": "CSS 2.1: in paged media the initial containing block is the page area, so top:1in;left:2in lands at (2.75in, 1.75in). WPT page-box/page-container-*.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-14",
+    "kind": "feature",
+    "since": "R8",
+    "date": "CSS 2.1",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "words",
+        "pattern": "^ABSPOS$",
+        "left_in": [
+          2.7,
+          2.85
+        ],
+        "top_in": [
+          1.7,
+          1.95
+        ]
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "ABSPOS",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "FLOWTEXT",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p>FLOWTEXT</p><div style='position:absolute;top:1in;left:2in'>ABSPOS</div>
+</body>
+</html>

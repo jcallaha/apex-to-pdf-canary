@@ -1,0 +1,71 @@
+<!--topdfcanary
+{
+  "title": "upper-alpha / lower-alpha list markers after item 26",
+  "notes": "W-10955744 (Closed): the Flying Saucer R8 alphabetic counter renders item 26 as 'A@'/'a@' instead of 'Z'/'z', item 52 as 'B@' and so on. Fixed in later Flying Saucer releases, so a pass also hints at an engine change. Pass = markers Z, AA, z and aa appear and no '@' marker does.",
+  "known_issues": [
+    {
+      "id": "W-10955744",
+      "url": "https://help.salesforce.com/s/issue?id=a028c00000gAwLLAA0",
+      "title": "VF page as PDF with list-style-type:upper-alpha and lower-alpha renders ordered list 'z' as 'a@' and 'Z' as 'A@'",
+      "status": "Closed",
+      "checked": "2026-12-07"
+    }
+  ],
+  "render_pages": 3,
+  "fingerprint": {
+    "id": "KI-07",
+    "kind": "known-issue",
+    "since": "none",
+    "date": "",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "(?m)^\\s*Z\\.\\s+ITEM26",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "(?m)^\\s*AA\\.\\s+ITEM27",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "(?m)^\\s*z\\.\\s+ITEM26",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "(?m)^\\s*aa\\.\\s+ITEM27",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "[A-Za-z]@",
+        "present": false
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "ITEM28",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html lang="en-US">
+<head>
+<title>upper-alpha / lower-alpha list markers after item 26</title>
+<style>
+@page { size: letter; margin: 1in; }
+body { font-family: sans-serif; font-size: 11pt; }
+ol { margin: 0 0 0 0.5in; } li { font-size: 9pt; }
+</style>
+</head>
+<body>
+<ol style="list-style-type:upper-alpha"><li>ITEM01</li><li>ITEM02</li><li>ITEM03</li><li>ITEM04</li><li>ITEM05</li><li>ITEM06</li><li>ITEM07</li><li>ITEM08</li><li>ITEM09</li><li>ITEM10</li><li>ITEM11</li><li>ITEM12</li><li>ITEM13</li><li>ITEM14</li><li>ITEM15</li><li>ITEM16</li><li>ITEM17</li><li>ITEM18</li><li>ITEM19</li><li>ITEM20</li><li>ITEM21</li><li>ITEM22</li><li>ITEM23</li><li>ITEM24</li><li>ITEM25</li><li>ITEM26</li><li>ITEM27</li><li>ITEM28</li></ol>
+<ol style="list-style-type:lower-alpha"><li>ITEM01</li><li>ITEM02</li><li>ITEM03</li><li>ITEM04</li><li>ITEM05</li><li>ITEM06</li><li>ITEM07</li><li>ITEM08</li><li>ITEM09</li><li>ITEM10</li><li>ITEM11</li><li>ITEM12</li><li>ITEM13</li><li>ITEM14</li><li>ITEM15</li><li>ITEM16</li><li>ITEM17</li><li>ITEM18</li><li>ITEM19</li><li>ITEM20</li><li>ITEM21</li><li>ITEM22</li><li>ITEM23</li><li>ITEM24</li><li>ITEM25</li><li>ITEM26</li><li>ITEM27</li><li>ITEM28</li></ol>
+</body>
+</html>

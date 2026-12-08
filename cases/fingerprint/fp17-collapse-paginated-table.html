@@ -1,0 +1,49 @@
+<!--topdfcanary
+{
+  "title": "border-collapse honoured on a paginated table",
+  "notes": "Fixed Dec 2018 (https://github.com/flyingsaucerproject/flyingsaucer/commit/302183b0): -fs-table-paginate used to force separated borders. With collapse the yellow header cell starts at the table edge (1in); separated, it starts 0.3in in.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FP-17",
+    "kind": "fingerprint",
+    "since": "9.1.17",
+    "date": "2018-12",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "pixel",
+        "at_in": [
+          1.15,
+          1.45
+        ],
+        "color": "#fac800",
+        "tol": 70
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "pixel",
+        "at_in": [
+          2.0,
+          1.45
+        ],
+        "color": "#fac800",
+        "tol": 70
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 1in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+table.t { -fs-table-paginate: paginate; border-collapse: collapse; border-spacing: 0.3in; width: 4in; margin: 0; } th { background: #fac800; height: 0.6in; border: 1pt solid #000; padding: 0; } td { border: 1pt solid #000; } p { margin: 0; height: 0; overflow: hidden; }
+</style>
+</head>
+<body>
+<p style="font-size:8pt;color:#666"></p>
+<table class='t'><thead><tr><th>COLLHEAD</th><th>B</th></tr></thead><tbody><tr><td>x</td><td>y</td></tr></tbody></table>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!--topdfcanary
+{
+ "title": "A thead repeats at the top of every page a table spans",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Worked on Flying Saucer, broken on the accessible engine when it was measured. Pass = it works; a newly passing case opens a regression-fixed issue.",
+ "render_pages": 3,
+ "fingerprint": {
+  "id": "RG-01",
+  "kind": "regression",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "fail",
+  "checks": [
+   {
+    "type": "page_text",
+    "page": 2,
+    "pattern": "RG01HEAD",
+    "present": true
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "pages",
+    "min": 2
+   },
+   {
+    "type": "page_text",
+    "page": 2,
+    "pattern": "RG01-ROW-",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>RG01</title>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+table.t { width:100%; border-collapse:collapse; -fs-table-paginate: paginate; } .t td, .t th { font-size:20pt; height:0.4in; border:1px solid #999; }
+</style>
+</head>
+<body>
+<table class='t'><thead><tr><th>RG01HEAD</th></tr></thead><tbody><tr><td>RG01-ROW-1</td></tr><tr><td>RG01-ROW-2</td></tr><tr><td>RG01-ROW-3</td></tr><tr><td>RG01-ROW-4</td></tr><tr><td>RG01-ROW-5</td></tr><tr><td>RG01-ROW-6</td></tr><tr><td>RG01-ROW-7</td></tr><tr><td>RG01-ROW-8</td></tr><tr><td>RG01-ROW-9</td></tr><tr><td>RG01-ROW-10</td></tr><tr><td>RG01-ROW-11</td></tr><tr><td>RG01-ROW-12</td></tr><tr><td>RG01-ROW-13</td></tr><tr><td>RG01-ROW-14</td></tr><tr><td>RG01-ROW-15</td></tr><tr><td>RG01-ROW-16</td></tr><tr><td>RG01-ROW-17</td></tr><tr><td>RG01-ROW-18</td></tr><tr><td>RG01-ROW-19</td></tr><tr><td>RG01-ROW-20</td></tr><tr><td>RG01-ROW-21</td></tr><tr><td>RG01-ROW-22</td></tr><tr><td>RG01-ROW-23</td></tr><tr><td>RG01-ROW-24</td></tr><tr><td>RG01-ROW-25</td></tr><tr><td>RG01-ROW-26</td></tr><tr><td>RG01-ROW-27</td></tr><tr><td>RG01-ROW-28</td></tr><tr><td>RG01-ROW-29</td></tr><tr><td>RG01-ROW-30</td></tr><tr><td>RG01-ROW-31</td></tr><tr><td>RG01-ROW-32</td></tr><tr><td>RG01-ROW-33</td></tr><tr><td>RG01-ROW-34</td></tr><tr><td>RG01-ROW-35</td></tr><tr><td>RG01-ROW-36</td></tr><tr><td>RG01-ROW-37</td></tr><tr><td>RG01-ROW-38</td></tr><tr><td>RG01-ROW-39</td></tr><tr><td>RG01-ROW-40</td></tr></tbody></table>
+</body>
+</html>

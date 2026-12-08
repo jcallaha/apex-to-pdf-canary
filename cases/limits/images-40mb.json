@@ -1,0 +1,10 @@
+{
+  "limits": true,
+  "render_pages": 1,
+  "title": "Image size ladder: 10 distinct ~3.9 MB JPEGs (~39 MB)",
+  "generator": "BigImages",
+  "params": {
+    "count": 10
+  },
+  "notes": "Documented cap: 30 MB of images per PDF (https://developer.salesforce.com/docs/atlas.en-us.pages.meta/pages/pages_output_pdf_considerations.htm). Each URL carries its own query string so the image cannot be reused. observed.json records the image count and PDF size."
+}

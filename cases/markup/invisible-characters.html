@@ -1,0 +1,20 @@
+<!--topdfcanary
+{
+  "title": "Soft hyphens, NBSP runs, ZWJ/ZWNJ, CRLF and tabs, white-space modes",
+  "notes": "Narrow 1.2in column: does &shy; hyphenate? Do NBSP runs keep their width? pre-wrap and nowrap behave?",
+  "render_pages": 3
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<div style='width:1.2in;border:1px solid #888'>Super&#173;cali&#173;fragi&#173;listic&#173;expiali&#173;docious SHY</div><p>NBSP[&#160;&#160;&#160;&#160;&#160;]RUN ZWJ[a&#8205;b] ZWNJ[a&#8204;b] WJ[a&#8288;b]</p><pre>TAB	STOP
+CRLF
+LINE</pre><p style='white-space:pre-wrap'>PREWRAP    kept   spaces</p><div style='width:1in;white-space:nowrap;border:1px solid #888'>NOWRAP runs past the box edge</div>
+</body>
+</html>

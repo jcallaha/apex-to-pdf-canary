@@ -1,0 +1,45 @@
+<!--topdfcanary
+{
+  "title": "page-break-before: right skips to the next right page",
+  "notes": "CSS 2.1 13.3.1: 'right' forces one or two breaks so the box starts on a right page. Page 1 is a right page, so RIGHTSTART belongs on page 3 with a blank page 2. WPT https://github.com/web-platform-tests/wpt/tree/master/css/CSS2/pagination (page-break-before-0xx). Validated: fails in earlier Flying Saucer releases, passes from 9.0.2, so it also feeds the version estimate.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-01",
+    "kind": "fingerprint",
+    "since": "9.0.2",
+    "date": "2013-04",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 3,
+        "pattern": "RIGHTSTART",
+        "present": true
+      },
+      {
+        "type": "pages",
+        "min": 3
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "P1START",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p>P1START</p>
+<p style='page-break-before:right'>RIGHTSTART</p>
+</body>
+</html>

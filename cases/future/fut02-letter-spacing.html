@@ -1,0 +1,44 @@
+<!--topdfcanary
+{
+  "title": "letter-spacing",
+  "notes": "Added in 10.5.0. With 0.3in spacing the letters of LSAB come apart and B starts right of x=1.5in. (Replaces split border-radius corners: real builds showed that bug only existed in 9.11.0 to 9.11.4.)",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FUT-02",
+    "kind": "future",
+    "since": "10.5.0",
+    "date": "2026-08",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "words",
+        "pattern": "^B$",
+        "mode": "all",
+        "min_in": 1.5
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "SPACINGLABEL",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">FUT-02 letter-spacing</div>
+<div class='abs' style='left:1in;top:0.7in;font-size:8pt'>SPACINGLABEL</div><div class='abs' style='left:1in;top:1in;font-size:12pt;letter-spacing:0.3in'>LSAB</div>
+</body>
+</html>

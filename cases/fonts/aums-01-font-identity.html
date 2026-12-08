@@ -1,0 +1,33 @@
+<!--topdfcanary
+{
+  "title": "Arial Unicode MS: the embedded font is version 1.01 (50,377 glyphs)",
+  "notes": "Identifies the font Salesforce uses for extended characters by the glyph count of the embedded file (a subset keeps the original count). 1.01 has 50,377 glyphs, 0.84 has 51,180. A fail means the font was swapped. https://en.wikipedia.org/wiki/Arial_Unicode_MS",
+  "expect": {
+    "ok": true,
+    "fonts_include": [
+      "ArialUnicodeMS"
+    ]
+  },
+  "fingerprint": {
+    "id": "AUMS-01",
+    "kind": "font",
+    "since": "1.01",
+    "date": "font",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "embedded_font",
+        "name": "ArialUnicodeMS",
+        "glyphs": 50377
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "FONTID"
+      }
+    ]
+  }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style>@page { size: letter; margin: 0; } body { margin: 0; font-family: "Arial Unicode MS"; } .p { position: absolute; left: 1.5in; line-height: 1; white-space: nowrap; } .lab { position: absolute; left: 0.3in; font-family: monospace; font-size: 7pt; color: #555; } .r { color: #ff0000; }</style></head><body><div class="lab" style="top:0.5in">Arial Unicode MS</div><div class="p" style="top:0.5in; font-size:24pt">FONTID &#x4e2d;&#x6587; &#x0915; &#x0e01;</div></body></html>

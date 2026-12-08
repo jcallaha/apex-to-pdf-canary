@@ -1,0 +1,18 @@
+<!--topdfcanary
+{
+  "title": "CSS parser edge cases: escapes, !important, unknown at-rules, bad declarations",
+  "notes": "Error recovery per CSS 2.1 4.2: the valid declarations around broken ones must still apply.",
+  "render_pages": 3
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+@charset 'UTF-8'; @unknown-rule { foo: bar; } .esc::after { content: ' \41 BC'; } .imp { color: #dc2828 !important; } .rec { colr: red; color: #28a03c; width: 10qx; font-weight: bold } #\78 1 { text-decoration: underline; } /* comment */ @media bogus { .rec { display: none; } }
+</style>
+</head>
+<body>
+<p class='esc'>ESC</p><p class='imp' style='color:#2850dc'>IMPORTANT</p><p class='rec'>RECOVER</p><p id='x1'>ESCID</p>
+</body>
+</html>

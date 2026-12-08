@@ -1,0 +1,41 @@
+<!--topdfcanary
+{
+  "title": "text-transform inside :first-letter",
+  "notes": "Added Mar 2013 (https://github.com/flyingsaucerproject/flyingsaucer/commit/417fb649).",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FP-08",
+    "kind": "fingerprint",
+    "since": "9.0.2",
+    "date": "2013-04",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "X\\s?ylophone",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "(?i)x\\s?ylophone",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 1in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+p.fl:first-letter { text-transform: uppercase; }
+</style>
+</head>
+<body>
+<p style="font-size:8pt;color:#666">FP-08 first-letter text-transform</p>
+<p class='fl'>xylophone music</p>
+</body>
+</html>

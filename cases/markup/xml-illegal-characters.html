@@ -1,0 +1,8 @@
+<!--topdfcanary
+{
+  "title": "XML-illegal characters: C0 controls, &#0;, lone surrogates",
+  "notes": "Raw U+0001-U+0008, U+000B, U+000C, U+001F plus numeric references &#0; &#xD800; &#xFFFE;. A strict XML parser rejects the whole document; records what Salesforce does.",
+  "render_pages": 3
+}
+-->
+<html><head><title>ctl</title></head><body><p>CTLRAW ABCDEFG</p><p>CTLREF &#0; &#xD800; &#xFFFE; &#x1;</p><p>CTLEND</p></body></html>

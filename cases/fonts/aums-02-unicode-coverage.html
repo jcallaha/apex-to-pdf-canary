@@ -1,0 +1,153 @@
+<!--topdfcanary
+{
+  "title": "Arial Unicode MS: no glyphs for scripts added after Unicode 2.1",
+  "notes": "Arial Unicode MS covers a large subset of Unicode 2.1, so Sinhala, Myanmar, Ethiopic, Cherokee, Khmer, Mongolian, Braille, the rupee and bitcoin signs render blank. Pass = all blank (still Arial Unicode MS); a fail means a newer font now covers them. Controls: euro, Thai, Devanagari. https://en.wikipedia.org/wiki/Arial_Unicode_MS",
+  "expect": {
+    "ok": true
+  },
+  "fingerprint": {
+    "id": "AUMS-02",
+    "kind": "font",
+    "since": "1.01",
+    "date": "font",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          2.8000000000000003,
+          2.6,
+          3.5500000000000003
+        ],
+        "color": "#ff0000",
+        "max_frac": 0.001
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          3.6,
+          2.6,
+          4.35
+        ],
+        "color": "#ff0000",
+        "max_frac": 0.001
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          4.4,
+          2.6,
+          5.15
+        ],
+        "color": "#ff0000",
+        "max_frac": 0.001
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          5.200000000000001,
+          2.6,
+          5.950000000000001
+        ],
+        "color": "#ff0000",
+        "max_frac": 0.001
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          6.000000000000001,
+          2.6,
+          6.750000000000001
+        ],
+        "color": "#ff0000",
+        "max_frac": 0.001
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          6.800000000000001,
+          2.6,
+          7.550000000000001
+        ],
+        "color": "#ff0000",
+        "max_frac": 0.001
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          7.6000000000000005,
+          2.6,
+          8.350000000000001
+        ],
+        "color": "#ff0000",
+        "max_frac": 0.001
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          8.4,
+          2.6,
+          9.15
+        ],
+        "color": "#ff0000",
+        "max_frac": 0.001
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          9.200000000000001,
+          2.6,
+          9.950000000000001
+        ],
+        "color": "#ff0000",
+        "max_frac": 0.001
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          0.4,
+          2.6,
+          1.15
+        ],
+        "color": "#ff0000",
+        "min_frac": 0.01
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          1.2000000000000002,
+          2.6,
+          1.9500000000000002
+        ],
+        "color": "#ff0000",
+        "min_frac": 0.01
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.4,
+          2.0,
+          2.6,
+          2.75
+        ],
+        "color": "#ff0000",
+        "min_frac": 0.01
+      }
+    ]
+  }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style>@page { size: letter; margin: 0; } body { margin: 0; font-family: "Arial Unicode MS"; } .p { position: absolute; left: 1.5in; line-height: 1; white-space: nowrap; } .lab { position: absolute; left: 0.3in; font-family: monospace; font-size: 7pt; color: #555; } .r { color: #ff0000; }</style></head><body><div class="lab" style="top:0.4in">U+20AC euro (2.1)</div><div class="p" style="top:0.4in; font-size:40pt"><span class="r">&#x20ac;</span></div><div class="lab" style="top:1.2000000000000002in">U+0E01 Thai</div><div class="p" style="top:1.2000000000000002in; font-size:40pt"><span class="r">&#xe01;</span></div><div class="lab" style="top:2.0in">U+0915 Devanagari</div><div class="p" style="top:2.0in; font-size:40pt"><span class="r">&#x915;</span></div><div class="lab" style="top:2.8000000000000003in">U+0D85 Sinhala (3.0)</div><div class="p" style="top:2.8000000000000003in; font-size:40pt"><span class="r">&#xd85;</span></div><div class="lab" style="top:3.6in">U+1000 Myanmar (3.0)</div><div class="p" style="top:3.6in; font-size:40pt"><span class="r">&#x1000;</span></div><div class="lab" style="top:4.4in">U+1200 Ethiopic (3.0)</div><div class="p" style="top:4.4in; font-size:40pt"><span class="r">&#x1200;</span></div><div class="lab" style="top:5.200000000000001in">U+13A0 Cherokee (3.0)</div><div class="p" style="top:5.200000000000001in; font-size:40pt"><span class="r">&#x13a0;</span></div><div class="lab" style="top:6.000000000000001in">U+1780 Khmer (3.0)</div><div class="p" style="top:6.000000000000001in; font-size:40pt"><span class="r">&#x1780;</span></div><div class="lab" style="top:6.800000000000001in">U+1820 Mongolian (3.0)</div><div class="p" style="top:6.800000000000001in; font-size:40pt"><span class="r">&#x1820;</span></div><div class="lab" style="top:7.6000000000000005in">U+2801 Braille (3.0)</div><div class="p" style="top:7.6000000000000005in; font-size:40pt"><span class="r">&#x2801;</span></div><div class="lab" style="top:8.4in">U+20B9 rupee (6.0)</div><div class="p" style="top:8.4in; font-size:40pt"><span class="r">&#x20b9;</span></div><div class="lab" style="top:9.200000000000001in">U+20BF bitcoin (10.0)</div><div class="p" style="top:9.200000000000001in; font-size:40pt"><span class="r">&#x20bf;</span></div></body></html>

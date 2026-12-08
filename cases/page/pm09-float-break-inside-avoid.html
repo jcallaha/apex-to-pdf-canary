@@ -1,0 +1,52 @@
+<!--topdfcanary
+{
+  "title": "page-break-inside: avoid on a float",
+  "notes": "WPT pagination/float-page-break-inside-avoid-*. The 1.7in float moves whole to page 2.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-09",
+    "kind": "feature",
+    "since": "R8",
+    "date": "CSS 2.1",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "FLTOP",
+        "present": true
+      },
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "FLBOTTOM",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "SPACER",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "FLBOTTOM",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<div style='height:8.5in'>SPACER</div>
+<div style='float:left;width:3in;page-break-inside:avoid;border:1px solid #888'>FLTOP<div style='height:1.5in'></div>FLBOTTOM</div>
+</body>
+</html>

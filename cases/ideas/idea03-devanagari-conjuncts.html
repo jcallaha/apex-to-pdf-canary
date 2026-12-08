@@ -1,0 +1,87 @@
+<!--topdfcanary
+{
+  "title": "Devanagari conjuncts are shaped (क्ष drawn as one letter)",
+  "notes": "IdeaExchange watch. Arial Unicode MS has the Devanagari glyphs, but the renderer is not expected to apply OpenType shaping, so क्ष (KA + VIRAMA + SSA) prints as three pieces. The red line holds 4 x क्ष, the blue line 6 x क; inline backgrounds show each line's width. Shaped, the red line is narrower than the blue one; unshaped it is wider. Pass = blue covers at least as much as red.",
+  "ideas": [
+    {
+      "url": "https://ideas.salesforce.com/s/idea/a0BHp000017JmoBMAS",
+      "title": "Visualforce PDF rendering support for Indian regional languages.",
+      "status": "Open / Submitted",
+      "points": 10,
+      "checked": "2026-12-06"
+    }
+  ],
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "IDEA-03",
+    "kind": "idea",
+    "since": "none",
+    "date": "",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "region_ratio",
+        "rect_in": [
+          0.5,
+          2.0,
+          8.4,
+          2.6
+        ],
+        "ref_rect_in": [
+          0.5,
+          1.0,
+          8.4,
+          1.6
+        ],
+        "color": "#0000ff",
+        "ref_color": "#ff0000",
+        "tol": 60,
+        "min_ratio": 1.0
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "region",
+        "rect_in": [
+          0.5,
+          1.0,
+          8.4,
+          1.6
+        ],
+        "color": "#ff0000",
+        "tol": 60,
+        "min_frac": 0.02
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          0.5,
+          2.0,
+          8.4,
+          2.6
+        ],
+        "color": "#0000ff",
+        "tol": 60,
+        "min_frac": 0.02
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">IDEA-03 Devanagari conjuncts (red: 4 x KSSA, blue: 6 x KA)</div>
+<div class="abs" style="left:0.5in; top:1in; font-family:'Arial Unicode MS'; font-size:28pt"><span style="background:#ff0000">क्षक्षक्षक्ष</span></div>
+<div class="abs" style="left:0.5in; top:2in; font-family:'Arial Unicode MS'; font-size:28pt"><span style="background:#0000ff">कककककक</span></div>
+<div class="abs" style="left:0.5in; top:3in; font-size:9pt">DEVANAGARI</div>
+</body>
+</html>

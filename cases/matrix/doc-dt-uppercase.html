@@ -1,0 +1,49 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Upper-case tags and attributes",
+ "notes": "Support matrix, own document (Doctype, namespace and parsing)",
+ "render_pages": 1,
+ "matrix": {
+  "probes": [
+   {
+    "id": "dt-uppercase",
+    "area": "Doctype, namespace and parsing",
+    "feature": "Upper-case tags and attributes",
+    "expects": "rendered; a CSS class rule, <b>, &copy; and <table bgcolor> all work (input value reported only)",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "color",
+      "color": "#ff0000",
+      "word": "TARGET",
+      "tol": 70
+     },
+     {
+      "t": "font",
+      "font": "Bold",
+      "word": "BOLDW"
+     },
+     {
+      "t": "text",
+      "re": "\\[copy:©\\]"
+     },
+     {
+      "t": "bg",
+      "color": "#00ff00",
+      "word": "BGCELL"
+     },
+     {
+      "t": "text",
+      "re": "INPUTVAL",
+      "info": true
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<HTML><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">.c { color: #ff0000; } .lab { font-family: monospace; font-size: 8pt; color: #666666; } @page { size: letter; margin: 0.5in; } body { margin: 0; }</style></head><BODY><DIV CLASS="lab">PROBE dt-uppercase</DIV><DIV>CTRL control</DIV><P CLASS="c">TARGET <B>BOLDW</B> [copy:&copy;]</P><TABLE BGCOLOR="#00ff00"><TR><TD>BGCELL</TD></TR></TABLE><P><INPUT TYPE="text" VALUE="INPUTVAL"/></P></BODY></HTML>

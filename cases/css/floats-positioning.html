@@ -1,0 +1,17 @@
+<!--topdfcanary
+{
+  "title": "Floats, clear, relative/absolute positioning, z-index"
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; }
+body { font-family: sans-serif; font-size: 11pt; }
+.f{width:1.5in;height:0.8in;border:1px solid #000;margin:4px}
+</style>
+</head>
+<body>
+<div class='f' style='float:left;background:#fdd'>float left</div><div class='f' style='float:right;background:#dfd'>float right</div><p>Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. Text flowing around floats. </p><div style='clear:both'></div><div style='position:relative;height:1.5in;border:1px dashed #888'><div style='position:absolute;top:10px;left:10px;width:1in;height:0.6in;background:#ccf;z-index:1'>abs z1</div><div style='position:absolute;top:30px;left:40px;width:1in;height:0.6in;background:rgba(255,200,0,0.8);z-index:2'>abs z2</div><div style='position:relative;left:2.5in;top:0.3in'>relative</div></div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!--topdfcanary
+{
+  "title": "Image taller than the page area",
+  "notes": "A 14in image on a 9.5in page area: clipped, scaled, or split? Baseline only. WPT css-page/monolithic-overflow-*.",
+  "render_pages": 3
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p>BEFOREIMG</p><img src='{{ASSETS}}/sample.png' style='width:4in;height:14in'/><p>AFTERIMG</p>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!--topdfcanary
+{
+ "title": "lang on an element becomes /Lang on its structure element",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Pass = the tagged PDF carries it; Flying Saucer output is untagged.",
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "AX-08",
+  "kind": "accessibility",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "unknown",
+  "checks": [
+   {
+    "type": "struct_attr",
+    "key": "Lang",
+    "pattern": "(?i)^de",
+    "min": 1
+   },
+   {
+    "type": "struct_attr",
+    "key": "Lang",
+    "pattern": "(?i)^es",
+    "min": 1
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "AX08",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>AX AX08</title>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p>AX08 English, <span lang='de'>Guten Tag</span>.</p><p lang='es'>Hola, mundo.</p>
+</body>
+</html>

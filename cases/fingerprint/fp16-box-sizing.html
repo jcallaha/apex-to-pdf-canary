@@ -1,0 +1,51 @@
+<!--topdfcanary
+{
+  "title": "box-sizing: border-box",
+  "notes": "Added Jul 2018 (https://github.com/flyingsaucerproject/flyingsaucer/commit/21228577). With border-box the box ends at x=3in; with content-box at 4in.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FP-16",
+    "kind": "fingerprint",
+    "since": "9.1.14",
+    "date": "2018-07",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "pixel",
+        "at_in": [
+          3.6,
+          1.6
+        ],
+        "color": "#ffffff",
+        "tol": 70
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "pixel",
+        "at_in": [
+          2.0,
+          1.6
+        ],
+        "color": "#fac800",
+        "tol": 70
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">FP-16 box-sizing</div>
+<div class='abs' style='left:1in;top:1in;width:2in;height:1in;border:0.25in solid #2850dc;padding:0.25in;background:#fac800;box-sizing:border-box'></div>
+</body>
+</html>

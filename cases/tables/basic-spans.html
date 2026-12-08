@@ -1,0 +1,17 @@
+<!--topdfcanary
+{
+  "title": "Table borders, colspan, rowspan, caption"
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; }
+body { font-family: sans-serif; font-size: 11pt; }
+table{border-collapse:collapse;width:100%} td,th{border:1px solid #333;padding:4px} caption{font-weight:bold}
+</style>
+</head>
+<body>
+<table><caption>Caption</caption><tr><th colspan='3'>colspan 3</th></tr><tr><td rowspan='2'>rowspan 2</td><td>b</td><td>c</td></tr><tr><td>e</td><td>f</td></tr><tr><td style='background:#ffd'>bg</td><td style='text-align:right'>right</td><td style='vertical-align:bottom;height:0.5in'>bottom</td></tr></table><br/><table style='border-collapse:separate;border-spacing:6px'><tr><td>separate</td><td>spacing 6px</td></tr></table><table style='table-layout:fixed;width:4in'><col width='25%'/><col width='75%'/><tr><td>fixed 25%</td><td>fixed 75% with a long unbreakable word Supercalifragilisticexpialidocious</td></tr></table>
+</body>
+</html>

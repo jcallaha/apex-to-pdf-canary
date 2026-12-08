@@ -1,0 +1,13 @@
+{
+  "title": "1000 nested tables (far above the failure zone: Salesforce System Error)",
+  "notes": "Failed every time on Winter '27 (0 of 20 at 1000; 0 of 100 from 300 to 5000). 200 deep is not safe: it rendered 1 time in 33. See deep-nesting-tables-60 for the measured bounds.",
+  "generator": "DeepNesting",
+  "params": {
+    "depth": 1000,
+    "tag": "table"
+  },
+  "expect": {
+    "ok": false
+  },
+  "render_pages": 1
+}

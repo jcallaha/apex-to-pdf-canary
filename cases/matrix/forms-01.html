@@ -1,0 +1,169 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Form controls (1)",
+ "notes": "Support matrix group; <form>, <input type=\"text\">, <input type=\"password\">, <input type=\"checkbox\"> (and checked), <input type=\"radio\"> (and checked), <input type=\"submit\">, <input type=\"reset\">",
+ "render_pages": 7,
+ "matrix": {
+  "probes": [
+   {
+    "id": "fc-form",
+    "area": "Form controls",
+    "feature": "<form>",
+    "expects": "block, content shown",
+    "checks": [
+     {
+      "t": "same_line",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "want": false
+     },
+     {
+      "t": "text",
+      "re": "TARGET"
+     }
+    ]
+   },
+   {
+    "id": "fc-text",
+    "area": "Form controls",
+    "feature": "<input type=\"text\">",
+    "expects": "box with the value in it",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "box_around",
+      "word": "TARGET",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-password",
+    "area": "Form controls",
+    "feature": "<input type=\"password\">",
+    "expects": "box; value not shown as plain text",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     },
+     {
+      "t": "ink_between",
+      "a": "BEFORE",
+      "b": "AFTER",
+      "gap": 0.5,
+      "min": 0.01
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-checkbox",
+    "area": "Form controls",
+    "feature": "<input type=\"checkbox\"> (and checked)",
+    "expects": "a box; the checked one shows a mark",
+    "checks": [
+     {
+      "t": "ink_between",
+      "a": "BEFORE",
+      "b": "MID",
+      "gap": 0.08,
+      "min": 0.01
+     },
+     {
+      "t": "ink_more",
+      "a": "BEFORE",
+      "b": "MID",
+      "c": "AFTER",
+      "ratio": 1.15
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-radio",
+    "area": "Form controls",
+    "feature": "<input type=\"radio\"> (and checked)",
+    "expects": "a circle; the checked one shows a dot",
+    "checks": [
+     {
+      "t": "ink_between",
+      "a": "BEFORE",
+      "b": "MID",
+      "gap": 0.08,
+      "min": 0.01
+     },
+     {
+      "t": "ink_more",
+      "a": "BEFORE",
+      "b": "MID",
+      "c": "AFTER",
+      "ratio": 1.15
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-submit",
+    "area": "Form controls",
+    "feature": "<input type=\"submit\">",
+    "expects": "button with the value as label",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "box_around",
+      "word": "TARGET",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-reset",
+    "area": "Form controls",
+    "feature": "<input type=\"reset\">",
+    "expects": "button with the value as label",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "box_around",
+      "word": "TARGET",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:fc-form--><div class="pg"><div class="lab">PROBE fc-form &lt;form&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <form action="https://example.com/"><div>TARGET</div></form> AFTER</div></div><!--/probe:fc-form--><!--probe:fc-text--><div class="pg brk"><div class="lab">PROBE fc-text &lt;input type="text"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="text" value="TARGET"/> AFTER</div></div><!--/probe:fc-text--><!--probe:fc-password--><div class="pg brk"><div class="lab">PROBE fc-password &lt;input type="password"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="password" value="TARGET"/> AFTER</div></div><!--/probe:fc-password--><!--probe:fc-checkbox--><div class="pg brk"><div class="lab">PROBE fc-checkbox &lt;input type="checkbox"&gt; (and checked)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="checkbox"/> MID <input type="checkbox" checked="checked"/> AFTER</div></div><!--/probe:fc-checkbox--><!--probe:fc-radio--><div class="pg brk"><div class="lab">PROBE fc-radio &lt;input type="radio"&gt; (and checked)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="radio" name="r"/> MID <input type="radio" name="r" checked="checked"/> AFTER</div></div><!--/probe:fc-radio--><!--probe:fc-submit--><div class="pg brk"><div class="lab">PROBE fc-submit &lt;input type="submit"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="submit" value="TARGET"/> AFTER</div></div><!--/probe:fc-submit--><!--probe:fc-reset--><div class="pg brk"><div class="lab">PROBE fc-reset &lt;input type="reset"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="reset" value="TARGET"/> AFTER</div></div><!--/probe:fc-reset--></body></html>

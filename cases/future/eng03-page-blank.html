@@ -1,0 +1,50 @@
+<!--topdfcanary
+{
+  "title": "@page :blank selector",
+  "notes": "css-page-3. page-break-before:right forces a blank page 2; only :blank puts BLANKHDR on it. Inconclusive before 9.0.2, which cannot make blank pages (see PM-01). Not in any Flying Saucer release up to 10.8.0; passing means the engine changed.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "ENG-03",
+    "kind": "engine-change",
+    "since": "none",
+    "date": "",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "BLANKHDR",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "pages",
+        "min": 3
+      },
+      {
+        "type": "page_text",
+        "page": 3,
+        "pattern": "RIGHTSTART",
+        "present": true
+      }
+    ],
+    "inconclusive_in": [
+      "R8",
+      "9.0.0",
+      "9.0.1"
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+@page :blank { @top-center { content: 'BLANKHDR'; } }
+</style>
+</head>
+<body>
+<p>P1START</p><p style='page-break-before:right'>RIGHTSTART</p>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!--topdfcanary
+{
+ "title": "A position:fixed header and footer repeat on every page",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Worked on Flying Saucer, broken on the accessible engine when it was measured. Pass = it works; a newly passing case opens a regression-fixed issue.",
+ "render_pages": 3,
+ "fingerprint": {
+  "id": "RG-02",
+  "kind": "regression",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "fail",
+  "checks": [
+   {
+    "type": "text_count",
+    "pattern": "RG02FIXEDHEAD",
+    "min": 3
+   },
+   {
+    "type": "text_count",
+    "pattern": "RG02FIXEDFOOT",
+    "min": 3
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "pages",
+    "min": 3
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>RG02</title>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+.hd { position: fixed; top: 0; left: 0; right: 0; } .ft { position: fixed; bottom: 0; left: 0; right: 0; } body { padding: 0.4in 0; }
+</style>
+</head>
+<body>
+<div class='hd'>RG02FIXEDHEAD</div><div class='ft'>RG02FIXEDFOOT</div><p style='height:1in'>RG02 paragraph 1</p><p style='height:1in'>RG02 paragraph 2</p><p style='height:1in'>RG02 paragraph 3</p><p style='height:1in'>RG02 paragraph 4</p><p style='height:1in'>RG02 paragraph 5</p><p style='height:1in'>RG02 paragraph 6</p><p style='height:1in'>RG02 paragraph 7</p><p style='height:1in'>RG02 paragraph 8</p><p style='height:1in'>RG02 paragraph 9</p><p style='height:1in'>RG02 paragraph 10</p><p style='height:1in'>RG02 paragraph 11</p><p style='height:1in'>RG02 paragraph 12</p><p style='height:1in'>RG02 paragraph 13</p><p style='height:1in'>RG02 paragraph 14</p><p style='height:1in'>RG02 paragraph 15</p><p style='height:1in'>RG02 paragraph 16</p><p style='height:1in'>RG02 paragraph 17</p><p style='height:1in'>RG02 paragraph 18</p><p style='height:1in'>RG02 paragraph 19</p><p style='height:1in'>RG02 paragraph 20</p><p style='height:1in'>RG02 paragraph 21</p><p style='height:1in'>RG02 paragraph 22</p><p style='height:1in'>RG02 paragraph 23</p><p style='height:1in'>RG02 paragraph 24</p>
+</body>
+</html>

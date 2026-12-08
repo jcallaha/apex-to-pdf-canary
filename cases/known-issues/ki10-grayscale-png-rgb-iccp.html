@@ -1,0 +1,93 @@
+<!--topdfcanary
+{
+  "title": "Grayscale PNG with an RGB iCCP profile",
+  "notes": "W-10119423 (Closed): a grayscale PNG that carries an RGB ICC profile renders distorted. ki-gray-rgb-iccp.png is 300x100 px, three stripes (black, gray 128, white), with an sRGB iCCP chunk, drawn at 3in x 1in. Pass = each stripe keeps its place and shade (the middle one may come out anywhere from gray 90 to 210: Flying Saucer 10.8.0 draws it at 188 because of the profile).",
+  "known_issues": [
+    {
+      "id": "W-10119423",
+      "url": "https://help.salesforce.com/s/issue?id=a02Ka00000jg6AyIAI",
+      "title": "PDF renderer renders distorted image when the image is grayscale and has a RGB iCCP profile",
+      "status": "Closed",
+      "checked": "2026-12-07"
+    }
+  ],
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "KI-10",
+    "kind": "known-issue",
+    "since": "none",
+    "date": "",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "region",
+        "rect_in": [
+          1.2,
+          1.3,
+          1.8,
+          1.7
+        ],
+        "color": "#000000",
+        "tol": 40,
+        "min_frac": 0.9
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          2.2,
+          1.3,
+          2.8,
+          1.7
+        ],
+        "color": "#969696",
+        "tol": 60,
+        "min_frac": 0.9
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          3.2,
+          1.3,
+          3.8,
+          1.7
+        ],
+        "color": "#ffffff",
+        "tol": 20,
+        "min_frac": 0.9
+      },
+      {
+        "type": "region",
+        "rect_in": [
+          1.2,
+          1.3,
+          3.8,
+          1.7
+        ],
+        "color": "#00ff00",
+        "tol": 90,
+        "max_frac": 0.01
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "KIGRAY",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html lang="en-US">
+<head>
+<title>Grayscale PNG with an RGB iCCP profile</title>
+<style>
+@page { size: letter; margin: 1in; }
+body { font-family: sans-serif; font-size: 11pt; }
+</style>
+</head>
+<body>
+<p style="margin:0; height:0.25in">KIGRAY stripes:</p>
+<img src="{{ASSETS}}/ki-gray-rgb-iccp.png" style="width:3in; height:1in"/>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!--topdfcanary
+{
+ "title": "Matrix: <body> default margin",
+ "notes": "Support matrix, own document (Elements: document and head)",
+ "render_pages": 1,
+ "matrix": {
+  "probes": [
+   {
+    "id": "el-body-margin",
+    "area": "Elements: document and head",
+    "feature": "<body> default margin",
+    "expects": "8px margin round the page content",
+    "checks": [
+     {
+      "t": "abs",
+      "word": "CTRL",
+      "left": [
+       0.56,
+       0.62
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><div class="pg"><div class="lab">PROBE el-body-margin &lt;body&gt; default margin</div><div class="ctl">CTRL control</div><div class="slot">BEFORE TARGET AFTER</div></div></body></html>

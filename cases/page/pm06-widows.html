@@ -1,0 +1,52 @@
+<!--topdfcanary
+{
+  "title": "widows: 4 keeps at least 4 lines at the top of page 2",
+  "notes": "5 lines of 20pt fit on page 1, leaving 2 for page 2. widows:4 must leave at least WDL04..WDL07 on page 2.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-06",
+    "kind": "feature",
+    "since": "R8",
+    "date": "CSS 2.1",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "WDL04",
+        "present": true
+      },
+      {
+        "type": "page_text",
+        "page": 1,
+        "pattern": "WDL01",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "SPACER",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "WDL07",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<div style='height:8.0in'>SPACER</div>
+<p style='orphans:1;widows:4;line-height:20pt;margin:0'>WDL01<br/>WDL02<br/>WDL03<br/>WDL04<br/>WDL05<br/>WDL06<br/>WDL07</p>
+</body>
+</html>

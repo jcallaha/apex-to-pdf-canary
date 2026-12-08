@@ -1,0 +1,18 @@
+<!--topdfcanary
+{
+  "title": "Script tags, form inputs, iframe",
+  "notes": "JavaScript is documented as unsupported; checks scripts are ignored, and how inputs render."
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; }
+body { font-family: sans-serif; font-size: 11pt; }
+
+</style>
+</head>
+<body>
+<p id='t'>Static text.</p><script>document.getElementById('t').innerHTML='JS RAN';</script><form><input type='text' value='input value'/> <input type='checkbox' checked='checked'/> <select><option>opt</option></select> <textarea>textarea</textarea> <button>button</button></form><iframe src='https://example.com'></iframe>
+</body>
+</html>

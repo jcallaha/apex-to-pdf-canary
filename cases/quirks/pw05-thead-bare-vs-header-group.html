@@ -1,0 +1,72 @@
+<!--topdfcanary
+{
+  "title": "Paginated table: a bare <thead> repeats as well as a declared one",
+  "notes": "Source: Portwood (https://github.com/Portwood-Global-Solutions/Portwood), CHANGELOG ('Repeating table headers, confirmed rather than changed') and docs/element-linking-spike.md say a bare <thead> did not repeat and one declaring display: table-header-group did. Their bare probe (scripts/qa/flowspike.html) had no -fs-table-paginate, while the Canvas that showed the repeat sets it. Without -fs-table-paginate neither repeats (first version of this case, org 2026-12-06); with it, Flying Saucer R8 repeats both, because its default stylesheet already makes thead a header group. So the deciding property is -fs-table-paginate, not the display declaration. Both tables here set it: A (bare thead) over pages 1-2, B (declared) over pages 3-4. Pass = both headers repeat.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PW-05",
+    "kind": "feature",
+    "since": "R8",
+    "date": "2008",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "HEADA",
+        "present": true
+      },
+      {
+        "type": "page_text",
+        "page": 4,
+        "pattern": "HEADB",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "pages",
+        "min": 4,
+        "max": 4
+      },
+      {
+        "type": "text",
+        "pattern": "A-ROW-35",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "B-ROW-35",
+        "present": true
+      },
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "A-ROW-35"
+      },
+      {
+        "type": "page_text",
+        "page": 4,
+        "pattern": "B-ROW-35"
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.5in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+table.t { width: 100%; border-collapse: collapse; -fs-table-paginate: paginate; }
+.t td, .t th { font-size: 20pt; height: 0.4in; border: 1px solid #999; text-align: left; }
+</style>
+</head>
+<body>
+<table class="t"><thead><tr><th>HEADA</th></tr></thead><tbody><tr><td>A-ROW-1</td></tr><tr><td>A-ROW-2</td></tr><tr><td>A-ROW-3</td></tr><tr><td>A-ROW-4</td></tr><tr><td>A-ROW-5</td></tr><tr><td>A-ROW-6</td></tr><tr><td>A-ROW-7</td></tr><tr><td>A-ROW-8</td></tr><tr><td>A-ROW-9</td></tr><tr><td>A-ROW-10</td></tr><tr><td>A-ROW-11</td></tr><tr><td>A-ROW-12</td></tr><tr><td>A-ROW-13</td></tr><tr><td>A-ROW-14</td></tr><tr><td>A-ROW-15</td></tr><tr><td>A-ROW-16</td></tr><tr><td>A-ROW-17</td></tr><tr><td>A-ROW-18</td></tr><tr><td>A-ROW-19</td></tr><tr><td>A-ROW-20</td></tr><tr><td>A-ROW-21</td></tr><tr><td>A-ROW-22</td></tr><tr><td>A-ROW-23</td></tr><tr><td>A-ROW-24</td></tr><tr><td>A-ROW-25</td></tr><tr><td>A-ROW-26</td></tr><tr><td>A-ROW-27</td></tr><tr><td>A-ROW-28</td></tr><tr><td>A-ROW-29</td></tr><tr><td>A-ROW-30</td></tr><tr><td>A-ROW-31</td></tr><tr><td>A-ROW-32</td></tr><tr><td>A-ROW-33</td></tr><tr><td>A-ROW-34</td></tr><tr><td>A-ROW-35</td></tr></tbody></table>
+<div style="page-break-before: always"></div>
+<table class="t"><thead style="display: table-header-group"><tr><th>HEADB</th></tr></thead><tbody><tr><td>B-ROW-1</td></tr><tr><td>B-ROW-2</td></tr><tr><td>B-ROW-3</td></tr><tr><td>B-ROW-4</td></tr><tr><td>B-ROW-5</td></tr><tr><td>B-ROW-6</td></tr><tr><td>B-ROW-7</td></tr><tr><td>B-ROW-8</td></tr><tr><td>B-ROW-9</td></tr><tr><td>B-ROW-10</td></tr><tr><td>B-ROW-11</td></tr><tr><td>B-ROW-12</td></tr><tr><td>B-ROW-13</td></tr><tr><td>B-ROW-14</td></tr><tr><td>B-ROW-15</td></tr><tr><td>B-ROW-16</td></tr><tr><td>B-ROW-17</td></tr><tr><td>B-ROW-18</td></tr><tr><td>B-ROW-19</td></tr><tr><td>B-ROW-20</td></tr><tr><td>B-ROW-21</td></tr><tr><td>B-ROW-22</td></tr><tr><td>B-ROW-23</td></tr><tr><td>B-ROW-24</td></tr><tr><td>B-ROW-25</td></tr><tr><td>B-ROW-26</td></tr><tr><td>B-ROW-27</td></tr><tr><td>B-ROW-28</td></tr><tr><td>B-ROW-29</td></tr><tr><td>B-ROW-30</td></tr><tr><td>B-ROW-31</td></tr><tr><td>B-ROW-32</td></tr><tr><td>B-ROW-33</td></tr><tr><td>B-ROW-34</td></tr><tr><td>B-ROW-35</td></tr></tbody></table>
+</body>
+</html>

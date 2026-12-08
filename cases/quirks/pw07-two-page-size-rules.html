@@ -1,0 +1,45 @@
+<!--topdfcanary
+{
+  "title": "Two @page size rules: the later one should win",
+  "notes": "Source: Portwood (https://github.com/Portwood-Global-Solutions/Portwood), qa-report: 'two competing @page size declarations make Flying Saucer pick one silently'. The CSS cascade says the later rule wins: letter first, then A4 landscape in a second <style> block. Pass = A4 landscape. A letter page means the first rule won.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "PW-07",
+    "kind": "feature",
+    "since": "R8",
+    "date": "2008",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "page_size",
+        "size_pt": [
+          841.9,
+          595.3
+        ],
+        "tol": 3
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "TWOPAGESIZES",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; }
+</style>
+<style>
+@page { size: A4 landscape; }
+</style>
+</head>
+<body>
+<p style="margin:1in">TWOPAGESIZES</p>
+</body>
+</html>

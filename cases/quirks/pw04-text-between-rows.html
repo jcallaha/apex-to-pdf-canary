@@ -1,0 +1,64 @@
+<!--topdfcanary
+{
+  "title": "Text between <tr> rows stays in place (no HTML5 foster-parenting)",
+  "notes": "Source: Portwood (https://github.com/Portwood-Global-Solutions/Portwood), DocGenAiHtmlValidator rule 'Loop tag placed between rows' says text between <tr> elements is foster-parented out of the table. That happens in a browser's HTML5 parser (Portwood's editor), not in Blob.toPdf: on the org (2026-12-06) and in plain Flying Saucer R8, STRAYTEXT stays between ROWONE and ROWTWO. Recorded as Salesforce behaviour: pass = STRAYTEXT is still below ROWONE. A fail means the renderer now parses HTML the browser way.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "PW-04",
+    "kind": "quirk",
+    "since": "none",
+    "date": "",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "words",
+        "pattern": "ROWONE",
+        "top_in": [
+          1.9,
+          2.3
+        ]
+      },
+      {
+        "type": "words",
+        "pattern": "STRAYTEXT",
+        "top_in": [
+          2.25,
+          3.2
+        ]
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "ROWTWO",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "ROWONE",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "STRAYTEXT",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">PW-04 text between table rows</div>
+<div class="abs" style="left:0.5in; top:2in; font-size:20pt; line-height:1.2"><table cellspacing="0" cellpadding="0"><tr><td>ROWONE</td></tr>STRAYTEXT<tr><td>ROWTWO</td></tr></table></div>
+</body>
+</html>

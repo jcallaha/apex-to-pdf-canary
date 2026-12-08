@@ -1,0 +1,60 @@
+<!--topdfcanary
+{
+  "title": "hsla() colour draws nothing",
+  "notes": "Source: Portwood (https://github.com/Portwood-Global-Solutions/Portwood), DocGenAiHtmlValidator: 'hsla() resolves to nothing and the element renders invisible' (like rgba, FUT-05). Left box: hsla(0,100%,50%,1), which is opaque red. Middle box: hsl(0,100%,50%) (not checked). Right box: #ff0000 (control). Pass = left box is not red.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "PW-09",
+    "kind": "quirk",
+    "since": "none",
+    "date": "",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "region",
+        "rect_in": [
+          0.6,
+          1.1,
+          2.4,
+          1.9
+        ],
+        "color": "#ff0000",
+        "tol": 60,
+        "max_frac": 0.05
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "region",
+        "rect_in": [
+          5.6,
+          1.1,
+          7.4,
+          1.9
+        ],
+        "color": "#ff0000",
+        "tol": 60,
+        "min_frac": 0.8
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">PW-09 hsla(), hsl(), hex</div>
+<div class="abs" style="left:0.5in; top:1in; width:2in; height:1in; background-color:hsla(0,100%,50%,1)"></div>
+<div class="abs" style="left:3in; top:1in; width:2in; height:1in; background-color:hsl(0,100%,50%)"></div>
+<div class="abs" style="left:5.5in; top:1in; width:2in; height:1in; background-color:#ff0000"></div>
+<div class="abs" style="left:0.5in; top:2.3in; font-size:9pt">HSLA</div>
+</body>
+</html>

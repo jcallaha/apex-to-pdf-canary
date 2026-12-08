@@ -1,0 +1,41 @@
+<!--topdfcanary
+{
+  "title": "Producer field names Flying Saucer",
+  "notes": "From 10.0.3 the Producer field carries the Flying Saucer and OpenPDF versions.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FUT-08",
+    "kind": "future",
+    "since": "10.0.3",
+    "date": "2025-10",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "info",
+        "field": "Producer",
+        "pattern": "(?i)flying\\s*saucer"
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "PRODUCERFS",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 1in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+
+</style>
+</head>
+<body>
+<p style="font-size:8pt;color:#666">FUT-08 producer</p>
+<p>PRODUCERFS</p>
+</body>
+</html>

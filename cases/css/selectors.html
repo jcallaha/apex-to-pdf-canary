@@ -1,0 +1,17 @@
+<!--topdfcanary
+{
+  "title": "CSS2.1 and CSS3 selectors"
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; }
+body { font-family: sans-serif; font-size: 11pt; }
+li:first-child{color:red} li+li{color:green} li[data-x]{font-weight:bold} li[data-x='b']{text-decoration:underline} li:nth-child(4){color:blue} li:last-child{color:orange} li:not(.n){font-style:italic} ul > li.n{background:#eee} p::first-letter{font-size:200%} p:first-line{color:purple} a[href^='https']{color:teal}
+</style>
+</head>
+<body>
+<ul><li class='n'>first-child (red)</li><li data-x='a' class='n'>adjacent (green, bold)</li><li data-x='b' class='n'>attr value (underline)</li><li class='n'>nth-child(4) blue (CSS3)</li><li>not(.n) italic, last-child orange</li></ul><p>First-letter and first-line pseudo elements. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. More text. </p><a href='https://example.com'>attr prefix selector</a>
+</body>
+</html>

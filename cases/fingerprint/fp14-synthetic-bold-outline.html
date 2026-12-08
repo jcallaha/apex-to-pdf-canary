@@ -1,0 +1,76 @@
+<!--topdfcanary
+{
+  "ideas": [{"url": "https://ideas.salesforce.com/s/idea/a0B8W00000GdjLRUAZ", "title": "Arial Unicode MS - Bold in PDF", "status": "Open / Submitted", "points": 2350, "checked": "2026-12-06"}],
+  "title": "Synthetic bold has no black outline",
+  "notes": "Fixed Jul 2015 (https://github.com/flyingsaucerproject/flyingsaucer/commit/8cd6a350): emulated bold drew black outlines around coloured glyphs. Arial Unicode MS has no bold face, so bold is emulated. The second check needs the bold line to cover 20% more red than a regular copy, so R8 (no emulation) fails too. Passes trivially if Salesforce ships a real bold face.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FP-14",
+    "kind": "fingerprint",
+    "since": "9.0.8",
+    "date": "2015-09",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "region",
+        "rect_in": [
+          0.9,
+          0.9,
+          4.5,
+          1.8
+        ],
+        "color": "#000000",
+        "tol": 90,
+        "max_frac": 0.002
+      },
+      {
+        "type": "region_ratio",
+        "rect_in": [
+          0.9,
+          0.9,
+          4.5,
+          1.8
+        ],
+        "ref_rect_in": [
+          0.9,
+          2.1,
+          4.5,
+          3.0
+        ],
+        "color": "#ff0000",
+        "tol": 90,
+        "min_ratio": 1.2
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "region",
+        "rect_in": [
+          0.9,
+          0.9,
+          4.5,
+          1.8
+        ],
+        "color": "#ff0000",
+        "tol": 90,
+        "min_frac": 0.02
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">FP-14 synthetic bold</div>
+<div class='abs' style="left:1in;top:1in;font-family:'Arial Unicode MS';font-size:36pt;font-weight:bold;color:#ff0000">BOLDRED</div><div class='abs' style="left:1in;top:2.2in;font-family:'Arial Unicode MS';font-size:36pt;color:#ff0000">BOLDRED</div>
+</body>
+</html>

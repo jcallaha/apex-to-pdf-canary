@@ -1,0 +1,40 @@
+<!--topdfcanary
+{
+ "title": "Unicode coverage: Arabic draws and copies out as the same text (Arial Unicode MS)",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Pass = pdftotext gets the sample back exactly, so the font has the glyphs and a usable ToUnicode map. Complex scripts may draw correctly yet copy out reordered.",
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "UC-18",
+  "kind": "feature",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "unknown",
+  "checks": [
+   {
+    "type": "text",
+    "pattern": "العربية",
+    "present": true
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "UC18",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>UC18</title>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p style='font-size:18pt'>UC18</p><p style="font-size:18pt; font-family: 'Arial Unicode MS'">العربية</p>
+</body>
+</html>

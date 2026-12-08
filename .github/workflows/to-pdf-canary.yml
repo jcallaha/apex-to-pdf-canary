@@ -1,0 +1,418 @@
+name: Blob.toPdf canary
+
+on:
+  schedule:
+    # Mondays 06:17 UTC. Salesforce release weekends land on Fridays/Saturdays, so a weekly
+    # run catches each sandbox preview and production upgrade within a few days.
+    - cron: "17 6 * * 1"
+  push:
+    branches: [main]
+    paths: ["cases/**", "force-app/**", "scripts/**", "baselines/**", "tests/**", "tools/**", ".github/workflows/to-pdf-canary.yml"]
+  pull_request:
+    paths: ["cases/**", "force-app/**", "scripts/**", "baselines/**", "tests/**", "tools/**", ".github/workflows/to-pdf-canary.yml"]
+  workflow_dispatch:
+    inputs:
+      accept_baselines:
+        description: "Record this run's output as the new baselines (opens a pull request)"
+        type: boolean
+        default: false
+      only:
+        description: "Limit to case ids or categories, comma-separated (blank = all)"
+        type: string
+        default: ""
+      with_limits:
+        description: "Also run the size-limit ladder (cases/limits: big inputs, big images, async renders; slow)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: to-pdf-canary # one run at a time against the shared dev org
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+# Third-party code is pinned: actions by commit SHA (tag in the comment), the Salesforce CLI by
+# version, Python packages by version and hash (scripts/requirements.txt), and the runner image by
+# release. A floating toolchain would show up as Blob.toPdf() drift. Bump these on purpose.
+env:
+  SF_CLI_VERSION: "2.160.6"
+
+jobs:
+  unit:
+    # Checks the runner itself against a mock org. Needs no secrets.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+          pip install --require-hashes -r scripts/requirements.txt
+          pip install -r tests/requirements.txt
+          pytest -q tests
+
+  canary:
+    # Holds the Salesforce credentials, so it gets a read-only GitHub token and no stored git
+    # credentials. Issues, branches and pull requests are written by the `report` job below.
+    needs: unit
+    # Secrets are not available to pull requests from forks, so skip those.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    # Put SF_CONSUMER_KEY / SF_USERNAME / SF_JWT_KEY in this environment (Settings > Environments)
+    # and limit it to main to keep org credentials away from other branches. Repository secrets
+    # still work until then.
+    environment: salesforce-dev-org
+    permissions:
+      contents: read
+    outputs:
+      drift: ${{ steps.compare.outputs.drift }}
+      upgrade: ${{ steps.fingerprint.outputs.upgrade }}
+      matrix_changed: ${{ steps.matrix.outputs.changed }}
+      limits: ${{ steps.limits.outputs.limits }}
+      new_api: ${{ steps.apiversions.outputs.new_api }}
+      api_variance: ${{ steps.apisummary.outputs.variance }}
+    env:
+      SF_LOGIN_URL: ${{ vars.SF_LOGIN_URL || 'https://login.salesforce.com' }}
+      ONLY: ${{ inputs.only }}
+      WITH_LIMITS: ${{ inputs.with_limits }}
+      EVENT_NAME: ${{ github.event_name }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      ACCEPTING: ${{ inputs.accept_baselines }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+
+      - name: Decide whether to run the size-limit ladder
+        id: limits
+        # The ladder pushes the org to its limits, so it runs on the first scheduled run of each month
+        # (or when asked), not every week.
+        run: |
+          if [ "$WITH_LIMITS" = "true" ] || { [ "$EVENT_NAME" = "schedule" ] && [ "$(date -u +%d)" -le 7 ]; }; then
+            limits=--with-limits
+          else
+            limits=
+          fi
+          echo "LIMITS=$limits" >> "$GITHUB_ENV"
+          echo "limits=$limits" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: 22
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Install tools
+        run: |
+          npm install --global "@salesforce/cli@$SF_CLI_VERSION"
+          sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+          pip install --require-hashes -r scripts/requirements.txt
+          sf --version && pdftoppm -v
+
+      - name: Authenticate to the dev org (JWT)
+        env:
+          SF_CONSUMER_KEY: ${{ secrets.SF_CONSUMER_KEY }}
+          SF_USERNAME: ${{ secrets.SF_USERNAME }}
+          SF_JWT_KEY: ${{ secrets.SF_JWT_KEY }}
+        run: |
+          if [ -z "$SF_CONSUMER_KEY" ] || [ -z "$SF_USERNAME" ] || [ -z "$SF_JWT_KEY" ]; then
+            echo "::error::Set the SF_CONSUMER_KEY, SF_USERNAME and SF_JWT_KEY secrets (see README)."
+            exit 1
+          fi
+          umask 077
+          key="$RUNNER_TEMP/server.key"
+          trap 'rm -f "$key"' EXIT   # removed even when the login fails
+          printf '%s\n' "$SF_JWT_KEY" > "$key"
+          sf org login jwt --client-id "$SF_CONSUMER_KEY" --jwt-key-file "$key" \
+            --username "$SF_USERNAME" --instance-url "$SF_LOGIN_URL" --alias topdfcanary --set-default
+
+      - name: Deploy the test harness
+        run: |
+          sf project deploy start --source-dir force-app --target-org topdfcanary \
+            --test-level RunSpecifiedTests --tests ToPdfCanaryServiceTest --wait 30
+          # The REST service only answers users with the ToPdfCanary_Runner permission set.
+          # Assigning it again when it is already assigned is reported as an error; that is fine.
+          sf org assign permset --name ToPdfCanary_Runner --target-org topdfcanary || true
+
+      - name: Render all cases with Blob.toPdf()
+        run: |
+          ARGS=()
+          [ -n "$ONLY" ] && ARGS+=(--only "$ONLY")
+          python scripts/topdfcanary.py $LIMITS "${ARGS[@]}" run --target-org topdfcanary
+
+      - name: Compare with baselines
+        id: compare
+        run: |
+          ARGS=()
+          [ -n "$ONLY" ] && ARGS+=(--only "$ONLY")
+          set +e
+          python scripts/topdfcanary.py $LIMITS "${ARGS[@]}" compare --fail-on any \
+            --artifact-hint "Download the **to-pdf-canary-output** artifact and open **report.html** to see every page next to its baseline with changes in red. Page images and extracted text are in the same artifact of [this run]($RUN_URL)."
+          code=$?
+          set -e
+          echo "drift=$([ $code -eq 2 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          head -c 60000 out/report.md > out/report-short.md   # GitHub body/summary size limits
+          cat out/report-short.md >> "$GITHUB_STEP_SUMMARY"
+          [ $code -le 2 ] || exit $code
+
+      - name: Score the Flying Saucer fingerprint
+        id: fingerprint
+        run: |
+          ARGS=()
+          [ -n "$ONLY" ] && ARGS+=(--only "$ONLY")
+          set +e
+          python scripts/topdfcanary.py $LIMITS "${ARGS[@]}" fingerprint --fail-on future
+          code=$?
+          set -e
+          echo "upgrade=$([ $code -eq 2 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          if [ -f out/fingerprint.md ]; then
+            head -c 60000 out/fingerprint.md > out/fingerprint-short.md
+            cat out/fingerprint-short.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+          [ $code -le 2 ] || exit $code
+
+      - name: Score the HTML/XHTML support matrix
+        id: matrix
+        run: |
+          ARGS=()
+          [ -n "$ONLY" ] && ARGS+=(--only "$ONLY")
+          set +e
+          python scripts/topdfcanary.py $LIMITS "${ARGS[@]}" matrix --fail-on change
+          code=$?
+          set -e
+          echo "changed=$([ $code -eq 2 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          if [ -f out/support-matrix.md ]; then
+            head -c 60000 out/support-matrix.md > out/support-matrix-short.md
+            cat out/support-matrix-short.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+          [ $code -le 2 ] || exit $code
+
+      - name: Compare Blob.toPdf() across API versions
+        # Renders the probe cases through ToPdfCanaryApiNN shims (Apex classes saved at API NN.0) and compares
+        # them with the main run. Also notices when the org offers an API version no shim covers yet.
+        id: apiversions
+        run: |
+          ARGS=()
+          [ -n "$ONLY" ] && ARGS+=(--only "$ONLY")
+          python scripts/topdfcanary.py "${ARGS[@]}" apiversions --target-org topdfcanary
+          echo "new_api=$(jq -r '.newApiVersion // ""' out/api-versions.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Add and try a shim for a new API version
+        # The org was upgraded to an API version (e.g. 69.0) newer than every shim: write ToPdfCanaryApi69,
+        # deploy it, and run the comparison again so this run already covers it. The report job opens a PR.
+        if: steps.apiversions.outputs.new_api != ''
+        env:
+          NEW_API: ${{ steps.apiversions.outputs.new_api }}
+        run: |
+          python tools/add_api_shim.py "$NEW_API"
+          sf project deploy start --source-dir force-app --target-org topdfcanary \
+            --test-level RunSpecifiedTests --tests ToPdfCanaryServiceTest --wait 30
+          ARGS=()
+          [ -n "$ONLY" ] && ARGS+=(--only "$ONLY")
+          python scripts/topdfcanary.py "${ARGS[@]}" apiversions --target-org topdfcanary
+          # The new version is covered now; keep the alert in the summary for the issue and PR below.
+          jq --arg v "$NEW_API" '.newApiVersion = $v' out/api-versions.json > out/api-versions.tmp && mv out/api-versions.tmp out/api-versions.json
+
+      - name: Summarize the API-version comparison
+        id: apisummary
+        run: |
+          echo "variance=$(jq -r '(.variance | length) > 0' out/api-versions.json)" >> "$GITHUB_OUTPUT"
+          head -c 60000 out/api-versions.md > out/api-versions-short.md
+          cat out/api-versions-short.md >> "$GITHUB_STEP_SUMMARY"
+          python scripts/topdfcanary.py html > /dev/null
+
+      - name: Drop the raw PDFs from the artifact
+        # Artifacts of a public repository can be downloaded by anyone signed in to GitHub, and a PDF
+        # carries the org's My Domain URL in its links. Page images, text and stats stay; report.html is
+        # rebuilt without the "open current PDF" links. Run locally to get the PDFs themselves.
+        if: always()
+        run: |
+          find out -name '*.pdf' -type f -delete 2>/dev/null || true
+          if [ -f out/report.json ]; then python scripts/topdfcanary.py html > /dev/null || true; fi
+
+      - name: Upload output
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: to-pdf-canary-output
+          path: out/
+          retention-days: 90
+
+      - name: Fail on unreviewed drift
+        if: steps.compare.outputs.drift == 'true' && env.ACCEPTING != 'true' && github.event_name != 'schedule'
+        run: |
+          echo "::error::Output differs from baselines or an expectation failed. See the job summary."
+          exit 1
+
+  report:
+    # Writes to GitHub (issues, the baseline branch and its pull request) from the uploaded output.
+    # It never sees the Salesforce credentials.
+    needs: canary
+    if: always() && needs.canary.result != 'skipped' && (github.event_name == 'schedule' || inputs.accept_baselines)
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write       # push the baseline branch
+      pull-requests: write  # open the baseline pull request
+      issues: write         # open/update the drift issues on scheduled runs
+      actions: write        # keep the schedule enabled (see the last step)
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ONLY: ${{ inputs.only }}
+      LIMITS: ${{ needs.canary.outputs.limits }}
+      BASE_REF: ${{ github.ref_name }}
+      RUN_ID: ${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        continue-on-error: true   # no artifact when the canary job failed before uploading
+        with:
+          name: to-pdf-canary-output
+          path: out
+
+      - name: Open or update the drift issue
+        if: needs.canary.outputs.drift == 'true' && github.event_name == 'schedule'
+        run: |
+          title="Blob.toPdf() output changed"
+          gh label create pdf-drift --color D93F0B --description "Blob.toPdf() output changed" 2>/dev/null || true
+          num=$(gh issue list --label pdf-drift --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file out/report-short.md
+          else
+            gh issue create --title "$title" --label pdf-drift --body-file out/report-short.md
+          fi
+
+      - name: Open or update the renderer upgrade issue
+        # A future case (a Flying Saucer feature Blob.toPdf lacked) started passing, or an engine-change
+        # case (a CSS3 paged-media feature no Flying Saucer release has) did; the second gets its own label.
+        # A Known Issue case (cases/known-issues) newly passing on its own gets known-issue-fixed.
+        # An accessible-engine regression case (cases/regressions) newly passing on its own gets regression-fixed.
+        # An IdeaExchange watch case (cases/ideas) passing on its own gets the idea-shipped label.
+        if: needs.canary.outputs.upgrade == 'true' && github.event_name == 'schedule'
+        run: |
+          if [ "$(jq '.enginePassing | length' out/fingerprint.json)" -gt 0 ]; then
+            title="Blob.toPdf() renderer engine may have been replaced"
+            label=renderer-engine-change
+            gh label create "$label" --color B60205 --description "A CSS3 paged-media case no Flying Saucer release supports started passing" 2>/dev/null || true
+          elif [ "$(jq '[(.newlyPassing // [])[] | select(startswith("RG-") | not)] | length' out/fingerprint.json)" -eq 0 ]; then
+            title="A Blob.toPdf() regression on the accessible PDF engine may have been fixed"
+            label=regression-fixed
+            gh label create "$label" --color 0E8A16 --description "An accessible-engine regression watch case started passing" 2>/dev/null || true
+          elif [ "$(jq '[(.newlyPassing // [])[] | select(startswith("KI-") | not)] | length' out/fingerprint.json)" -eq 0 ]; then
+            title="A Salesforce Known Issue in Blob.toPdf() may have been fixed"
+            label=known-issue-fixed
+            gh label create "$label" --color 1D76DB --description "A Known Issue watch case started passing" 2>/dev/null || true
+          elif [ "$(jq '(.ideaPassing // []) | length' out/fingerprint.json)" -gt 0 ] && [ "$(jq '.futurePassing | length' out/fingerprint.json)" -eq 0 ]; then
+            title="A Salesforce IdeaExchange idea for Blob.toPdf() may have shipped"
+            label=idea-shipped
+            gh label create "$label" --color 0E8A16 --description "An IdeaExchange watch case started passing" 2>/dev/null || true
+          else
+            title="Blob.toPdf() renderer may have been upgraded"
+            label=renderer-upgrade
+            gh label create "$label" --color 5319E7 --description "A future Flying Saucer case started passing" 2>/dev/null || true
+          fi
+          num=$(gh issue list --label "$label" --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file out/fingerprint-short.md
+          else
+            gh issue create --title "$title" --label "$label" --body-file out/fingerprint-short.md
+          fi
+
+      - name: Open or update the support-matrix issue
+        # An HTML/XHTML feature changed status (for example Ignored -> Supported) since the accepted matrix.
+        if: needs.canary.outputs.matrix_changed == 'true' && github.event_name == 'schedule'
+        run: |
+          label=support-matrix-change
+          gh label create "$label" --color 0E8A16 --description "An HTML/XHTML feature changed support status" 2>/dev/null || true
+          num=$(gh issue list --label "$label" --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file out/support-matrix-short.md
+          else
+            gh issue create --title "Blob.toPdf() HTML/XHTML feature support changed" --label "$label" --body-file out/support-matrix-short.md
+          fi
+
+      - name: Open or update the new-API-version issue and propose its shim
+        if: needs.canary.outputs.new_api != '' && github.event_name == 'schedule'
+        env:
+          NEW_API: ${{ needs.canary.outputs.new_api }}
+        run: |
+          label=new-api-version
+          gh label create "$label" --color 1D76DB --description "The org offers an API version with no ToPdfCanaryApi shim" 2>/dev/null || true
+          title="Salesforce API $NEW_API is available: add ToPdfCanaryApi${NEW_API%%.*}"
+          num=$(gh issue list --label "$label" --state open --search "$NEW_API in:title" --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file out/api-versions-short.md
+          else
+            gh issue create --title "$title" --label "$label" --body-file out/api-versions-short.md
+          fi
+          branch="api-shim/${NEW_API%%.*}"
+          if git ls-remote --exit-code --heads origin "$branch" > /dev/null; then
+            echo "$branch already exists"; exit 0
+          fi
+          # The canary job tried the shim; write the same file again here (the generator is deterministic).
+          python3 tools/add_api_shim.py "$NEW_API"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add force-app/main/default/classes/ToPdfCanaryApi${NEW_API%%.*}.cls*
+          git commit -q -m "Add the API $NEW_API shim for the Blob.toPdf() version comparison"
+          git push -q origin "$branch"
+          gh pr create --base "$BASE_REF" --head "$branch" \
+            --title "Add the API $NEW_API Blob.toPdf() shim" --body-file out/api-versions-short.md \
+            || echo "::warning::Pushed $branch but could not open a pull request."
+
+      - name: Open or update the API-version variance issue
+        # A shim saved at another API version rendered a probe case differently from the main run.
+        if: needs.canary.outputs.api_variance == 'true' && github.event_name == 'schedule'
+        run: |
+          label=api-version-variance
+          gh label create "$label" --color FBCA04 --description "Blob.toPdf() output depends on the calling class's API version" 2>/dev/null || true
+          num=$(gh issue list --label "$label" --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file out/api-versions-short.md
+          else
+            gh issue create --title "Blob.toPdf() output depends on the caller's API version" --label "$label" --body-file out/api-versions-short.md
+          fi
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        if: inputs.accept_baselines && needs.canary.result == 'success'
+        with:
+          python-version: "3.12"
+
+      - name: Propose new baselines
+        if: inputs.accept_baselines && needs.canary.result == 'success'
+        run: |
+          pip install --require-hashes -r scripts/requirements.txt
+          ARGS=()
+          [ -n "$ONLY" ] && ARGS+=(--only "$ONLY")
+          python scripts/topdfcanary.py $LIMITS "${ARGS[@]}" accept
+          if git diff --quiet --exit-code -- baselines && [ -z "$(git ls-files --others --exclude-standard baselines)" ]; then
+            echo "Baselines already match this run."; exit 0
+          fi
+          branch="baselines/run-$RUN_ID"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add baselines
+          git commit -q -m "Update Blob.toPdf() baselines from run $RUN_ID"
+          git push -q origin "$branch"
+          gh pr create --base "$BASE_REF" --head "$branch" \
+            --title "Update Blob.toPdf() baselines ($(jq -r '.release + " / API " + .apiVersion' out/run.json))" \
+            --body-file out/report-short.md \
+            || echo "::warning::Pushed $branch but could not open a pull request. Enable 'Allow GitHub Actions to create pull requests' in Settings > Actions, or open it by hand."
+
+      - name: Keep the weekly schedule enabled
+        # GitHub disables scheduled workflows in public repositories after 60 days without repository
+        # activity. Re-enabling the workflow through the API on each scheduled run is meant to keep it
+        # alive; still check the Actions tab after a quiet stretch.
+        if: github.event_name == 'schedule'
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/to-pdf-canary.yml/enable"

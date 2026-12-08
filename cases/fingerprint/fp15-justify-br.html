@@ -1,0 +1,45 @@
+<!--topdfcanary
+{
+  "title": "text-align: justify does not stretch a line ended by <br>",
+  "notes": "Fixed Jul 2016 (https://github.com/flyingsaucerproject/flyingsaucer/commit/8abe0d17). Before, BRLINEEND was pushed to the right edge (5in).",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FP-15",
+    "kind": "fingerprint",
+    "since": "9.1.0",
+    "date": "2016-10",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "words",
+        "pattern": "BRLINEEND",
+        "mode": "all",
+        "max_in": 3.5
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "words",
+        "pattern": "BRLINEEND",
+        "mode": "all",
+        "min_in": 0
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">FP-15 justify with br</div>
+<div class='abs' style='left:1in;top:1in;width:4in;text-align:justify;font-size:11pt'>aa bb cc BRLINEEND<br/>dd ee ff gg hh ii jj kk ll mm nn oo pp qq rr ss tt dd ee ff gg hh ii jj kk ll mm nn oo pp qq rr ss tt dd ee ff gg hh ii jj kk ll mm nn oo pp qq rr ss tt</div>
+</body>
+</html>

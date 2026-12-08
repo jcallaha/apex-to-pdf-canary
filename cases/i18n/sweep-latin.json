@@ -1,0 +1,10 @@
+{
+  "ideas": [{"url": "https://ideas.salesforce.com/s/idea/a0B8W00000Gdf44UAB", "title": "Diacritics support (and other special characters) in PDF rendering of Quotes", "status": "Open / Submitted", "points": 330, "checked": "2026-12-06"}],
+  "title": "Character sweep U+0020-U+024F (Latin) in Arial Unicode MS",
+  "generator": "CharacterSweep",
+  "params": {
+    "start": 32,
+    "end": 591,
+    "font_family": "Arial Unicode MS"
+  }
+}

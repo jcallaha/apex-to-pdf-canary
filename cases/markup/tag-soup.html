@@ -1,0 +1,8 @@
+<!--topdfcanary
+{
+  "title": "Tag soup: p in p, nested a, tr outside a table, two bodies, unclosed tags",
+  "notes": "The renderer is XHTML-based; Salesforce cleans markup first. Records how each mistake is repaired.",
+  "render_pages": 3
+}
+-->
+<HTML><HEAD><TITLE>soup</TITLE></HEAD><BODY BGCOLOR=white><p>SOUP1<p>SOUP2 <div>block in p</div><a href='#x'>outer<a href='#y'>INNERA</a></a><tr><td>STRAYTR</td></tr><table>STRAYTEXT<tr><td>CELL</td></table><ul><li>LI1<li>LI2</ul><div/>AFTERSELFCLOSE<br></br><b><i>MISNEST</b></i></BODY><body><p>SECONDBODY</p></body></HTML>

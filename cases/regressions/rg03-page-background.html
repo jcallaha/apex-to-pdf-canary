@@ -1,0 +1,51 @@
+<!--topdfcanary
+{
+ "title": "@page background fills the margins and the root background the page area",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Worked on Flying Saucer, broken on the accessible engine when it was measured. Pass = it works; a newly passing case opens a regression-fixed issue.",
+ "render_pages": 3,
+ "fingerprint": {
+  "id": "RG-03",
+  "kind": "regression",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "fail",
+  "checks": [
+   {
+    "type": "pixel",
+    "at_in": [
+     0.3,
+     0.3
+    ],
+    "color": "#2850dc"
+   },
+   {
+    "type": "pixel",
+    "at_in": [
+     4.0,
+     6.0
+    ],
+    "color": "#dc2828"
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "RG03BGTEXT",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>RG03</title>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+@page { background: #2850dc; } html { background: #dc2828; }
+</style>
+</head>
+<body>
+<p>RG03BGTEXT</p>
+</body>
+</html>

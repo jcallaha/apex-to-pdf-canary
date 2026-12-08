@@ -1,0 +1,46 @@
+<!--topdfcanary
+{
+  "title": "lower-greek list markers",
+  "notes": "Added in 9.13.0. Uses Arial Unicode MS so the Greek glyphs exist.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FUT-07",
+    "kind": "future",
+    "since": "9.13.0",
+    "date": "2025-06",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "α\\.?\\s*GREEK1",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "β\\.?\\s*GREEK2",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "GREEK3",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 1in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+
+</style>
+</head>
+<body>
+<p style="font-size:8pt;color:#666">FUT-07 lower-greek</p>
+<ol style="list-style-type:lower-greek;font-family:'Arial Unicode MS'"><li>GREEK1</li><li>GREEK2</li><li>GREEK3</li></ol>
+</body>
+</html>

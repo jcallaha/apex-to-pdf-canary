@@ -1,0 +1,18 @@
+<!--topdfcanary
+{
+  "title": "Extreme values: font-size 0 and 400pt, negative margins, huge z-index",
+  "notes": "Records clipping and overflow at the edges of the page.",
+  "render_pages": 3
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p style='font-size:0'>ZEROFONT</p><p style='font-size:400pt;line-height:1;margin:0'>W</p><p style='margin-left:-2in'>NEGMARGIN runs off the left edge</p><p style='margin-top:-3in'>NEGTOP</p><div style='position:relative;z-index:2147483647'>ZMAX</div><div style='position:relative;z-index:-2147483648'>ZMIN</div><p style='width:99999in'>WIDEBOX</p><p>EXTREMEEND</p>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Form controls (4)",
+ "notes": "Support matrix group; <input type=\"range\"> (HTML5), <input type=\"color\"> (HTML5), <select>, <select multiple size=\"3\">, <option selected>, <optgroup label>, <textarea>",
+ "render_pages": 7,
+ "matrix": {
+  "probes": [
+   {
+    "id": "fc-range",
+    "area": "Form controls",
+    "feature": "<input type=\"range\"> (HTML5)",
+    "expects": "a slider",
+    "checks": [
+     {
+      "t": "ink_between",
+      "a": "BEFORE",
+      "b": "AFTER",
+      "gap": 0.5,
+      "min": 0.01
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-color",
+    "area": "Form controls",
+    "feature": "<input type=\"color\"> (HTML5)",
+    "expects": "a red swatch",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#ff0000",
+      "tol": 50,
+      "w": [
+       0.1,
+       1.0
+      ]
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-select",
+    "area": "Form controls",
+    "feature": "<select>",
+    "expects": "box showing the first option only",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "OTHER",
+      "present": false
+     },
+     {
+      "t": "box_around",
+      "word": "TARGET",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-select-multiple",
+    "area": "Form controls",
+    "feature": "<select multiple size=\"3\">",
+    "expects": "list box showing every option",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "OTHER"
+     },
+     {
+      "t": "box_around",
+      "word": "TARGET",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-option-selected",
+    "area": "Form controls",
+    "feature": "<option selected>",
+    "expects": "the selected option shown",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "OTHER",
+      "present": false
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-optgroup",
+    "area": "Form controls",
+    "feature": "<optgroup label>",
+    "expects": "group label and option in a list box",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "text",
+      "re": "GROUPLBL"
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   },
+   {
+    "id": "fc-textarea",
+    "area": "Form controls",
+    "feature": "<textarea>",
+    "expects": "box with the text",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET"
+     },
+     {
+      "t": "box_around",
+      "word": "TARGET",
+      "min": 0.02
+     },
+     {
+      "t": "acroform",
+      "info": true
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:fc-range--><div class="pg"><div class="lab">PROBE fc-range &lt;input type="range"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="range" value="70"/> AFTER</div></div><!--/probe:fc-range--><!--probe:fc-color--><div class="pg brk"><div class="lab">PROBE fc-color &lt;input type="color"&gt; (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <input type="color" value="#ff0000"/> AFTER</div></div><!--/probe:fc-color--><!--probe:fc-select--><div class="pg brk"><div class="lab">PROBE fc-select &lt;select&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <select><option>TARGET</option><option>OTHER</option></select> AFTER</div></div><!--/probe:fc-select--><!--probe:fc-select-multiple--><div class="pg brk"><div class="lab">PROBE fc-select-multiple &lt;select multiple size="3"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <select multiple="multiple" size="3"><option>TARGET</option><option>OTHER</option></select> AFTER</div></div><!--/probe:fc-select-multiple--><!--probe:fc-option-selected--><div class="pg brk"><div class="lab">PROBE fc-option-selected &lt;option selected&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <select><option>OTHER</option><option selected="selected">TARGET</option></select> AFTER</div></div><!--/probe:fc-option-selected--><!--probe:fc-optgroup--><div class="pg brk"><div class="lab">PROBE fc-optgroup &lt;optgroup label&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <select size="3"><optgroup label="GROUPLBL"><option>TARGET</option></optgroup></select> AFTER</div></div><!--/probe:fc-optgroup--><!--probe:fc-textarea--><div class="pg brk"><div class="lab">PROBE fc-textarea &lt;textarea&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <textarea rows="3" cols="20">TARGET</textarea> AFTER</div></div><!--/probe:fc-textarea--></body></html>

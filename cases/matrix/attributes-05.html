@@ -1,0 +1,139 @@
+<!--topdfcanary
+{
+ "title": "Matrix: Presentational and global attributes (5)",
+ "notes": "Support matrix group; <img vspace=\"48\">, <img border=\"4\">, <hr width=\"50%\" align=\"left\">, <hr size=\"10\">, <br clear=\"all\">, <p dir=\"rtl\">, hidden (HTML5), style attribute",
+ "render_pages": 8,
+ "matrix": {
+  "probes": [
+   {
+    "id": "at-img-vspace",
+    "area": "Presentational and global attributes",
+    "feature": "<img vspace=\"48\">",
+    "expects": "48px space above the image",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#dc2828",
+      "tol": 50,
+      "rel_top": [
+       0.6,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "at-img-border",
+    "area": "Presentational and global attributes",
+    "feature": "<img border=\"4\">",
+    "expects": "4px black border round the image",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "#000000",
+      "tol": 60,
+      "w": [
+       1.0,
+       1.15
+      ],
+      "h": [
+       1.0,
+       1.15
+      ]
+     }
+    ]
+   },
+   {
+    "id": "at-hr-width",
+    "area": "Presentational and global attributes",
+    "feature": "<hr width=\"50%\" align=\"left\">",
+    "expects": "rule half the line, at the left",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "ink",
+      "w": [
+       3.3,
+       4.1
+      ],
+      "left": [
+       0.4,
+       0.65
+      ]
+     }
+    ]
+   },
+   {
+    "id": "at-hr-size",
+    "area": "Presentational and global attributes",
+    "feature": "<hr size=\"10\">",
+    "expects": "rule 10px thick",
+    "checks": [
+     {
+      "t": "ink_box",
+      "color": "ink",
+      "h": [
+       0.08,
+       0.16
+      ]
+     }
+    ]
+   },
+   {
+    "id": "at-br-clear",
+    "area": "Presentational and global attributes",
+    "feature": "<br clear=\"all\">",
+    "expects": "next line starts below the floated image",
+    "checks": [
+     {
+      "t": "dy",
+      "a": "BEFORE",
+      "b": "TARGET",
+      "min": 0.85
+     }
+    ]
+   },
+   {
+    "id": "at-dir-rtl",
+    "area": "Presentational and global attributes",
+    "feature": "<p dir=\"rtl\">",
+    "expects": "paragraph aligned right",
+    "checks": [
+     {
+      "t": "right",
+      "tol": 0.35
+     }
+    ]
+   },
+   {
+    "id": "at-hidden",
+    "area": "Presentational and global attributes",
+    "feature": "hidden (HTML5)",
+    "expects": "not rendered",
+    "checks": [
+     {
+      "t": "text",
+      "re": "TARGET",
+      "present": false
+     }
+    ]
+   },
+   {
+    "id": "at-style",
+    "area": "Presentational and global attributes",
+    "feature": "style attribute",
+    "expects": "inline CSS applies",
+    "checks": [
+     {
+      "t": "color",
+      "color": "#ff0000",
+      "word": "TARGET",
+      "tol": 70
+     }
+    ]
+   }
+  ]
+ }
+}
+-->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><style type="text/css">@page { size: letter; margin: 0.5in; } body { margin: 0; } .lab { font-family: monospace; font-size: 8pt; color: #666666; white-space: nowrap; margin-bottom: 0.1in; } .ctl { margin-bottom: 0.15in; } .brk { page-break-before: always; } .ent { font-family: "Arial Unicode MS"; font-size: 9pt; }</style></head><body><!--probe:at-img-vspace--><div class="pg"><div class="lab">PROBE at-img-vspace &lt;img vspace="48"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <br/><img src="{{ASSETS}}/sample.png" vspace="48" width="96" height="96"/> AFTER</div></div><!--/probe:at-img-vspace--><!--probe:at-img-border--><div class="pg brk"><div class="lab">PROBE at-img-border &lt;img border="4"&gt;</div><div class="ctl">CTRL control</div><div class="slot"><img src="{{ASSETS}}/sample.png" border="4" width="96" height="96"/></div></div><!--/probe:at-img-border--><!--probe:at-hr-width--><div class="pg brk"><div class="lab">PROBE at-hr-width &lt;hr width="50%" align="left"&gt;</div><div class="ctl">CTRL control</div><div class="slot"><hr width="50%" align="left"/></div></div><!--/probe:at-hr-width--><!--probe:at-hr-size--><div class="pg brk"><div class="lab">PROBE at-hr-size &lt;hr size="10"&gt;</div><div class="ctl">CTRL control</div><div class="slot"><hr size="10"/></div></div><!--/probe:at-hr-size--><!--probe:at-br-clear--><div class="pg brk"><div class="lab">PROBE at-br-clear &lt;br clear="all"&gt;</div><div class="ctl">CTRL control</div><div class="slot"><img src="{{ASSETS}}/sample.png" align="left" width="96" height="96"/>BEFORE<br clear="all"/>TARGET</div></div><!--/probe:at-br-clear--><!--probe:at-dir-rtl--><div class="pg brk"><div class="lab">PROBE at-dir-rtl &lt;p dir="rtl"&gt;</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <p dir="rtl">TARGET</p> AFTER</div></div><!--/probe:at-dir-rtl--><!--probe:at-hidden--><div class="pg brk"><div class="lab">PROBE at-hidden hidden (HTML5)</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <span hidden="hidden">TARGET</span> AFTER</div></div><!--/probe:at-hidden--><!--probe:at-style--><div class="pg brk"><div class="lab">PROBE at-style style attribute</div><div class="ctl">CTRL control</div><div class="slot">BEFORE <span style="color:#ff0000">TARGET</span> AFTER</div></div><!--/probe:at-style--></body></html>

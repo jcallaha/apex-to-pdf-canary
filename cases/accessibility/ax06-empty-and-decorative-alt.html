@@ -1,0 +1,44 @@
+<!--topdfcanary
+{
+ "title": "Images with empty, missing, role=presentation and aria-hidden alt: which become Figures",
+ "notes": "Added from the engine comparison of 2026-12-07 (release update 'Render Visualforce Pages as Accessible (Tagged) PDFs (Beta)'). Five images, one with real alt text. Recorded, not scored: how many Figure elements and which /Alt texts appear (PDF/UA wants decorative images as artifacts, not Figures).",
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "AX-06",
+  "kind": "inventory",
+  "since": "accessible engine",
+  "date": "Winter '27 beta",
+  "guess": "unknown",
+  "checks": [
+   {
+    "type": "struct_tag",
+    "tag": "Figure",
+    "min": 0
+   },
+   {
+    "type": "struct_alt",
+    "pattern": "."
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "AX06",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>AX AX06</title>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p>AX06</p><img src="{{ASSETS}}/sample.png" style="width:0.5in;height:0.5in" alt="AX06 described"/><img src="{{ASSETS}}/sample.png" style="width:0.5in;height:0.5in" alt=""/><img src="{{ASSETS}}/sample.png" style="width:0.5in;height:0.5in"/><img src="{{ASSETS}}/sample.png" style="width:0.5in;height:0.5in" role="presentation" alt="AX06 presentation"/><img src="{{ASSETS}}/sample.png" style="width:0.5in;height:0.5in" aria-hidden="true" alt="AX06 hidden"/>
+</body>
+</html>

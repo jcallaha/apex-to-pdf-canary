@@ -1,0 +1,73 @@
+<!--topdfcanary
+{
+ "title": "A data: URI image is drawn (img src and CSS background-image)",
+ "notes": "Measured 2026-12-08: no data: URI image is drawn by either engine. Every <img> data: URI (PNG, JPEG, GIF, WebP, SVG, right or wrong MIME type, no MIME type, truncated, empty, not an image) draws the same 48x48 broken-image icon on both engines, and so does list-style-image. background-image draws that icon on Flying Saucer and nothing on the accessible engine; ::before content draws nothing on either. Unlike fonts, no data: URI image variant fails the render. Pass = the red PNG is drawn by <img> or by background-image. See also images/data-uri.",
+ "ideas": [
+  {
+   "url": "https://ideas.salesforce.com/s/idea/a0B8W00000GdhkhUAB",
+   "title": "Support inline (data: uri scheme) images for pdf output in VisualForce pages",
+   "status": "Open / Submitted",
+   "points": 1070,
+   "checked": "2026-12-06"
+  }
+ ],
+ "render_pages": 1,
+ "fingerprint": {
+  "id": "IDEA-06",
+  "kind": "idea",
+  "since": "none",
+  "date": "",
+  "guess": "fail",
+  "checks": [
+   {
+    "type": "any",
+    "checks": [
+     {
+      "type": "region",
+      "rect_in": [
+       0.85,
+       0.85,
+       1.65,
+       1.65
+      ],
+      "color": "#cc0000",
+      "tol": 70,
+      "min_frac": 0.5
+     },
+     {
+      "type": "region",
+      "rect_in": [
+       0.85,
+       2.1,
+       1.65,
+       2.9
+      ],
+      "color": "#cc0000",
+      "tol": 70,
+      "min_frac": 0.5
+     }
+    ]
+   }
+  ],
+  "sentinel": [
+   {
+    "type": "text",
+    "pattern": "IDEA06",
+    "present": true
+   }
+  ]
+ }
+}
+-->
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+body { margin: 0; }
+</style>
+</head>
+<body>
+<img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAF0lEQVR4nGM4w8BAEiJN9aiGUQ1DSgMAQWfMAdovJBMAAAAASUVORK5CYII=' style='display:block; width:1in; height:1in; margin:0'/><div style="width:1in; height:1in; margin-top:0.25in; background-image:url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAF0lEQVR4nGM4w8BAEiJN9aiGUQ1DSgMAQWfMAdovJBMAAAAASUVORK5CYII='); background-size:1in 1in"></div><p>IDEA06 data URI images</p>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<!--topdfcanary
+{
+  "title": "CDATA sections, processing instructions and comments in odd places",
+  "notes": "<![CDATA[ ]]> in <style> and in body text, an <?xml-stylesheet?> PI, comments between table cells and inside <head>.",
+  "render_pages": 3
+}
+-->
+<?xml-stylesheet type='text/css' href='nothing.css'?>
+<html><head><!-- c1 --><style><![CDATA[ .cd { color: #dc2828; } ]]></style><?custom-pi data?></head><body><p class='cd'>CDATASTYLE</p><p><![CDATA[CDATATEXT <not a tag>]]></p><table><tr><!-- between cells --><td>CELLA</td><!-- --><td>CELLB</td></tr></table><!-- end --></body></html>

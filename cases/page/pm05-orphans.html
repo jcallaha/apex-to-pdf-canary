@@ -1,0 +1,52 @@
+<!--topdfcanary
+{
+  "title": "orphans: 4 moves a paragraph whose first 3 lines would sit at the page foot",
+  "notes": "About 3 lines of 20pt fit under the spacer. With orphans:4 the whole paragraph starts on page 2. Validated: fails in earlier Flying Saucer releases, passes from 9.0.0, so it also feeds the version estimate.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-05",
+    "kind": "fingerprint",
+    "since": "9.0.0",
+    "date": "2012-07",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "ORL01",
+        "present": true
+      },
+      {
+        "type": "page_text",
+        "page": 1,
+        "pattern": "ORL0",
+        "present": false
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "SPACER",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "ORL08",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<div style='height:8.6in'>SPACER</div>
+<p style='orphans:4;widows:1;line-height:20pt;margin:0'>ORL01<br/>ORL02<br/>ORL03<br/>ORL04<br/>ORL05<br/>ORL06<br/>ORL07<br/>ORL08</p>
+</body>
+</html>

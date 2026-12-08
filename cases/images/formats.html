@@ -1,0 +1,18 @@
+<!--topdfcanary
+{
+  "title": "Image formats from a static resource (absolute org URL)",
+  "notes": "Docs: WebP, SVG and multipage TIFF are not supported."
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; }
+body { font-family: sans-serif; font-size: 11pt; }
+.i{display:inline-block;width:1.6in;text-align:center;font-size:8pt;margin:4px;border:1px solid #ddd}
+</style>
+</head>
+<body>
+<div class='i'><img src='{{ASSETS}}/sample.png' width='96' height='96'/><br/>sample.png</div><div class='i'><img src='{{ASSETS}}/sample-alpha.png' width='96' height='96'/><br/>sample-alpha.png</div><div class='i'><img src='{{ASSETS}}/sample.jpg' width='96' height='96'/><br/>sample.jpg</div><div class='i'><img src='{{ASSETS}}/sample.gif' width='96' height='96'/><br/>sample.gif</div><div class='i'><img src='{{ASSETS}}/sample.bmp' width='96' height='96'/><br/>sample.bmp</div><div class='i'><img src='{{ASSETS}}/sample.tiff' width='96' height='96'/><br/>sample.tiff</div><div class='i'><img src='{{ASSETS}}/sample-multipage.tiff' width='96' height='96'/><br/>sample-multipage.tiff</div><div class='i'><img src='{{ASSETS}}/sample.webp' width='96' height='96'/><br/>sample.webp</div><div class='i'><img src='{{ASSETS}}/sample.svg' width='96' height='96'/><br/>sample.svg</div>
+</body>
+</html>

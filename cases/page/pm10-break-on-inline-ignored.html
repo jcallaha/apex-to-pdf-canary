@@ -1,0 +1,38 @@
+<!--topdfcanary
+{
+  "title": "page-break-before on an inline element is ignored",
+  "notes": "CSS 2.1: page-break-* apply to block-level elements only. WPT pagination/page-break-before-inline.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-10",
+    "kind": "feature",
+    "since": "R8",
+    "date": "CSS 2.1",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "pages",
+        "max": 1
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "INLC",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<p>INLA <span style='page-break-before:always'>INLB</span> INLC</p>
+</body>
+</html>

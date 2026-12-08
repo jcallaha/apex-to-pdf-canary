@@ -1,0 +1,10 @@
+{
+  "title": "300-row table without -fs-table-paginate",
+  "generator": "LargeTable",
+  "params": {
+    "rows": 300,
+    "cols": 5,
+    "repeat_header": false
+  },
+  "render_pages": 3
+}

@@ -1,0 +1,44 @@
+<!--topdfcanary
+{
+  "title": "@page size: B5",
+  "notes": "Named size B5 (176 x 250 mm) added in 9.4.0.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FP-18",
+    "kind": "fingerprint",
+    "since": "9.4.0",
+    "date": "2023-12",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "page_size",
+        "size_pt": [
+          498.9,
+          708.66
+        ],
+        "tol": 3
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "B5PAGE",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: B5; margin: 1in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+
+</style>
+</head>
+<body>
+<p style="font-size:8pt;color:#666">FP-18 B5</p>
+<p>B5PAGE</p>
+</body>
+</html>

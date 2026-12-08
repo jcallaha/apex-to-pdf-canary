@@ -1,0 +1,45 @@
+<!--topdfcanary
+{
+  "title": "Line break after a zero-width space",
+  "notes": "Fixed in 10.8.0 (#753). A long word with U+200B every 10 letters must stay inside a 2in column. (Replaces <wbr>: older builds already break at any inline element boundary, so <wbr> could not tell versions apart.)",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FUT-16",
+    "kind": "future",
+    "since": "10.8.0",
+    "date": "2026-11",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "words",
+        "pattern": "ZW|abcdefghij",
+        "mode": "all",
+        "max_in": 3.15
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "words",
+        "pattern": "ZWSTART",
+        "mode": "all",
+        "min_in": 0
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">FUT-16 zero-width space</div>
+<div class='abs' style='left:1in;top:1in;width:2in;font-size:10pt'>ZWSTARTabcdefghij​abcdefghij​abcdefghij​abcdefghij​abcdefghij​abcdefghij​abcdefghij​abcdefghij​abcdefghij​abcdefghij​abcdefghij​abcdefghij​abcdefghij​abcdefghij​abcdefghij​ZWEND</div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "title": "Plain text, no markup at all",
+  "generator": "RawText",
+  "params": {
+    "text": "Plain text with no tags & an ampersand < and a less-than."
+  }
+}

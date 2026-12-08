@@ -1,0 +1,46 @@
+<!--topdfcanary
+{
+  "title": ":nth-child(3n+1)",
+  "notes": "Full an+b syntax added Jan 2013 (https://github.com/flyingsaucerproject/flyingsaucer/commit/89f06c2a). Paragraphs 1 and 4 are hidden when it works.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "FP-05",
+    "kind": "fingerprint",
+    "since": "9.0.2",
+    "date": "2013-04",
+    "guess": "fail",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "NTHA",
+        "present": false
+      },
+      {
+        "type": "text_count",
+        "pattern": "NTHB",
+        "min": 3
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "SENTINEL",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 1in; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+div.n p:nth-child(3n+1) { display: none; }
+</style>
+</head>
+<body>
+<p style="font-size:8pt;color:#666">FP-05 :nth-child(3n+1)</p>
+<div class='n'><p>NTHA1</p><p>NTHB2</p><p>NTHB3</p><p>NTHA4</p><p>NTHB5</p></div><p>SENTINEL</p>
+</body>
+</html>

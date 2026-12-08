@@ -1,0 +1,18 @@
+<!--topdfcanary
+{
+  "ideas": [{"url": "https://ideas.salesforce.com/s/idea/a0B8W00000GdeAdUAJ", "title": "Support for Right to Left text in PDF Generation: Hebrew and Arabic", "status": "Open / Submitted", "points": 510, "checked": "2026-12-06"}],
+  "title": "dir=rtl and direction CSS"
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; }
+body { font-family: sans-serif; font-size: 11pt; }
+
+</style>
+</head>
+<body>
+<p dir='rtl' style='font-family:"Arial Unicode MS"'>עברית with English mixed 123</p><p style='direction:rtl;font-family:"Arial Unicode MS"'>العربية with English 456</p><p style='unicode-bidi:bidi-override;direction:rtl'>override ltr text</p>
+</body>
+</html>

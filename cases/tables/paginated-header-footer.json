@@ -1,0 +1,10 @@
+{
+  "title": "300-row table paginated with repeating header",
+  "generator": "LargeTable",
+  "params": {
+    "rows": 300,
+    "cols": 5,
+    "repeat_header": true
+  },
+  "render_pages": 3
+}

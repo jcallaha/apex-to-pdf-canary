@@ -1,0 +1,52 @@
+<!--topdfcanary
+{
+  "title": "page-break-inside: avoid on a table row",
+  "notes": "The 1.7in row would straddle the page break; avoid moves it whole to page 2. WPT pagination/row-page-break-inside-avoid-*.",
+  "render_pages": 4,
+  "fingerprint": {
+    "id": "PM-08",
+    "kind": "feature",
+    "since": "R8",
+    "date": "CSS 2.1",
+    "guess": "unknown",
+    "checks": [
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "ROWTOP",
+        "present": true
+      },
+      {
+        "type": "page_text",
+        "page": 2,
+        "pattern": "ROWBOTTOM",
+        "present": true
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "SPACER",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "ROWBOTTOM",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+
+</style>
+</head>
+<body>
+<div style='height:8.5in'>SPACER</div>
+<table style='border-collapse:collapse'><tr style='page-break-inside:avoid'><td style='border:1px solid #888'>ROWTOP<div style='height:1.5in'></div>ROWBOTTOM</td></tr></table>
+</body>
+</html>

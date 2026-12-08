@@ -1,0 +1,7 @@
+<!--topdfcanary
+{
+  "title": "Running header/footer via position: running()",
+  "notes": "Flying Saucer extension: element() in margin boxes."
+}
+-->
+<html><head><style>@page { size: letter; margin: 1in; @top-center { content: element(hdr); } @bottom-center { content: element(ftr); } } #hdr { position: running(hdr); color: navy; } #ftr { position: running(ftr); } #ftr .pn:after { content: counter(page); } body{font-family:sans-serif}</style></head><body><div id='hdr'>Running <b>HTML</b> header</div><div id='ftr'>Footer page <span class='pn'></span></div><p>Page one.</p><p style='page-break-before:always'>Page two.</p></body></html>

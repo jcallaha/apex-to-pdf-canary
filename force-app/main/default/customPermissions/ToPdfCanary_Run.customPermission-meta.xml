@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Allows calling the Blob.toPdf() stress suite REST service (/services/apexrest/toPdfCanary/v1/*).</description>
+    <isLicensed>false</isLicensed>
+    <label>ToPdfCanary Run</label>
+</CustomPermission>

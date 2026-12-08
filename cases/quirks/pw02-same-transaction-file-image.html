@@ -1,0 +1,59 @@
+<!--topdfcanary
+{
+  "title": "Image saved to Files in the same transaction renders blank",
+  "notes": "Source: Portwood (https://github.com/Portwood-Global-Solutions/Portwood), CHANGELOG (#377 follow-up): Blob.toPdf's server-side image fetch cannot see a ContentVersion inserted in the same transaction; a committed one embeds. Left: pw-red.png inserted by ToPdfCanaryService just before Blob.toPdf ({{TXFILE:}}). Right: pw-blue.png uploaded earlier by the runner ({{FILE:}}, control). Pass = left is blank. Only runs against an org (local Flying Saucer cannot resolve these URLs).",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "PW-02",
+    "kind": "quirk",
+    "since": "none",
+    "date": "",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "region",
+        "rect_in": [
+          0.6,
+          1.1,
+          2.4,
+          2.9
+        ],
+        "color": "#ff0000",
+        "tol": 60,
+        "max_frac": 0.05
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "region",
+        "rect_in": [
+          4.1,
+          1.1,
+          5.9,
+          2.9
+        ],
+        "color": "#0000ff",
+        "tol": 60,
+        "min_frac": 0.8
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div class="label">PW-02 file inserted in the same transaction</div>
+<div class="abs" style="left:0.5in; top:1in"><img src="{{TXFILE:pw-red.png}}" style="width:2in; height:2in"/></div>
+<div class="abs" style="left:4in; top:1in"><img src="{{FILE:pw-blue.png}}" style="width:2in; height:2in"/></div>
+<div class="abs" style="left:0.5in; top:3.5in; font-size:9pt">TXFILE: left = inserted this transaction (red), right = committed earlier (blue).</div>
+</body>
+</html>

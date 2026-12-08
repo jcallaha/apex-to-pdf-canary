@@ -1,0 +1,46 @@
+<!--topdfcanary
+{
+  "title": "@media print vs screen, <style media>, <link media>",
+  "notes": "Flying Saucer lays out as the print medium. PRINTONLY should show, SCREENONLY should not.",
+  "render_pages": 3,
+  "fingerprint": {
+    "id": "MK-01",
+    "kind": "feature",
+    "since": "R8",
+    "date": "CSS 2.1",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "text",
+        "pattern": "PRINTONLY",
+        "present": true
+      },
+      {
+        "type": "text",
+        "pattern": "SCREENONLY",
+        "present": false
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "MEDIASENTINEL",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0.75in; } body { font-family: sans-serif; font-size: 12pt; margin: 0; }
+.p { display: none; } @media print { .p { display: block; } .s { display: none; } }
+</style>
+<style media='screen'>.m { display: none; }</style>
+<style media='print'>.m { color: #dc2828; }</style>
+</head>
+<body>
+<p class='p'>PRINTONLY</p><p class='s'>SCREENONLY</p><p class='m'>MEDIASCREENATTR</p><p>MEDIASENTINEL</p>
+</body>
+</html>

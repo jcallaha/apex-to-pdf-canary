@@ -1,0 +1,42 @@
+<!--topdfcanary
+{
+  "title": "Dingbat and named font families fall back to a built-in font",
+  "notes": "Source: Portwood (https://github.com/Portwood-Global-Solutions/Portwood), canvasModel.js and DocGenAiHtmlValidator: Wingdings, Webdings, Symbol, ZapfDingbats, Georgia, Verdana and other named families silently fall back to a base-14 face. Pass = no embedded or referenced font is named after any of them. Symbol and ZapfDingbats are base-14 PDF fonts, so a fail there could mean the renderer maps the name straight to them.",
+  "render_pages": 1,
+  "fingerprint": {
+    "id": "PW-10",
+    "kind": "quirk",
+    "since": "none",
+    "date": "",
+    "guess": "pass",
+    "checks": [
+      {
+        "type": "font",
+        "name": "(?i)wingding|webding|symbol|zapf|dingbat|georgia|verdana|tahoma|calibri",
+        "present": false
+      }
+    ],
+    "sentinel": [
+      {
+        "type": "text",
+        "pattern": "FAMILY-Verdana",
+        "present": true
+      }
+    ]
+  }
+}
+-->
+<html>
+<head>
+<style>
+@page { size: letter; margin: 0; }
+body { margin: 0; font-family: sans-serif; font-size: 11pt; }
+.abs { position: absolute; }
+.label { position: absolute; left: 0.5in; top: 0.3in; font-size: 8pt; color: #666; }
+
+</style>
+</head>
+<body>
+<div style="margin:1in"><p style="font-family:'Wingdings'; font-size:16pt">FAMILY-Wingdings abc ✓ ♥</p><p style="font-family:'Webdings'; font-size:16pt">FAMILY-Webdings abc ✓ ♥</p><p style="font-family:'Symbol'; font-size:16pt">FAMILY-Symbol abc ✓ ♥</p><p style="font-family:'ZapfDingbats'; font-size:16pt">FAMILY-ZapfDingbats abc ✓ ♥</p><p style="font-family:'Georgia'; font-size:16pt">FAMILY-Georgia abc ✓ ♥</p><p style="font-family:'Verdana'; font-size:16pt">FAMILY-Verdana abc ✓ ♥</p><p style="font-family:'Tahoma'; font-size:16pt">FAMILY-Tahoma abc ✓ ♥</p><p style="font-family:'Calibri'; font-size:16pt">FAMILY-Calibri abc ✓ ♥</p></div>
+</body>
+</html>
